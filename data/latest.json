@@ -1,35 +1,43 @@
 {
   "ok": true,
-  "new_count": 0,
+  "new_count": 14,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-11-30）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 7 篇\n1. [arXiv] N-Polar AlGaN/GaN Heterojunction Bipolar Transistor\n   关键词：transistor, GaN\n   日期：2026-11-24\n   Authors: Md Saklain Morshed, John Cobbinah, Ijaas Mohamed 等\n   https://arxiv.org/abs/2611.31646v1\n2. [IEEE Electron Device Letters] WSe <sub>2</sub> p-MOSFETs With Nb-Doped WS <sub>2</sub> Contacts Deposited Using Atomic La…\n   关键词：MOSFET, deposition\n   日期：2026-12-01\n   Authors: Shivanshu Mishra, Ruixue Li, Dongjea Seo 等\n   https://doi.org/10.1109/led.2026.3745334\n3. [IEEE Electron Device Letters] 3.0-W/mm Output Power Density at W-Band From Enhancement-Mode AlGaN/GaN HEMT With Free-Stan…\n   关键词：GaN\n   日期：2026-12-01\n   Authors: Zhentong Huang, Pengfei Wang, Minhan Mi 等\n   https://doi.org/10.1109/led.2026.3742422\n4. [IEEE Electron Device Letters] Impact of Scaling on the Temperature Dependence of GaN HEMTs\n   关键词：GaN\n   日期：2026-12-01\n   Authors: Biddut K. Sarker, Leonard A. Duncan, Shaikh S. Ahmed 等\n   https://doi.org/10.1109/led.2026.3739157\n5. [IEEE Electron Device Letters] N-Polar GaN HEMT Operating at 800 °C in Air for 1 h With Minimum <i> I <sub>ON</sub> </i> /…\n   关键词：GaN\n   日期：2026-12-01\n   Authors: Tanmay Chavan, Robert Hamwey, Boyu Wang 等\n   https://doi.org/10.1109/led.2026.3743418\n6. [IEEE Electron Device Letters] Demonstration of Nitrogen-Polar GaN HEMTs With ALD Regrown n <sup>+</sup> Contacts\n   关键词：GaN\n   日期：2026-12-01\n   Authors: Boyu Wang, Zhiyuan Ma, Robert Hamwey 等\n   https://doi.org/10.1109/led.2026.3739285\n7. [arXiv] Self-Assembled Triangular Sc-rich Nanodomains: The Orign of Anomalous Alloy Scattering in S…\n   关键词：GaN\n   日期：2026-11-25\n   Authors: Yuhao Yin, Shizhao Fan\n   https://arxiv.org/abs/2611.33868v1\n8. [IEEE Electron Device Letters] Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links\n   关键词：GaN\n   日期：2026-12-01\n   Authors: Abdelghany Abouelnagga, Zetai Liu, Johnathan Wright 等\n   https://doi.org/10.1109/led.2026.3745737",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-01）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 2 篇\n1. [Applied Physics Letters] The effect of post-deposition annealing on the Si-GaN integrated CMOS inverter with high- <…\n   关键词：CMOS, dielectric, deposition, GaN\n   日期：2026-11-30\n   Authors: Yutong Fan, Mingrui Qiu, Yibo Wang 等\n   https://doi.org/10.1063/5.0361422\n2. [Physical Review B] Coexistence of dual Dirac nodal loops, topological bands, and strain-tunable superconductiv…\n   关键词：nanosheets\n   日期：2026-11-30\n   Authors: Guang-ren Na, Meng-hui Wang, Hao-lin Song 等\n   https://doi.org/10.1103/9yr1-21zd\n3. [Applied Physics Letters] First-principles study of optoelectronic properties in FA1−xCsxPbBr3 perovskite light-emitt…\n   关键词：GaN\n   日期：2026-11-30\n   Authors: Jia-Ming Li, Kai-Feng Wang, Chen-Jie Gan 等\n   https://doi.org/10.1063/5.0353684\n4. [arXiv] Lattice softening and bandgap evolution in transition-metal-doped ferroelectric AlN: a syst…\n   关键词：ferroelectric\n   日期：2026-11-27\n   Authors: Elizaveta Kalika, Ilya Margolin, Anastasia Chouprik\n   https://arxiv.org/abs/2611.37086v1\n5. [Applied Physics Letters] Enhanced photothermal conversion and phase stability of 1T′-rich MoS2 via Er doping\n   日期：2026-11-30\n   Authors: Lei Wang, Enhai Song, Zitao Chen 等\n   https://doi.org/10.1063/5.0364098\n6. [Applied Physics Letters] Nonlocal spin transport in planar Pb0.66Sn0.34Te heterostructures\n   日期：2026-11-30\n   Authors: A. S. Petiakina, V. A. Golyashov, A. K. Kaveev 等\n   https://doi.org/10.1063/5.0354597\n7. [arXiv] Structural and electronic transport investigation of in situ grown InAs-ZnTe core-shell nan…\n   日期：2026-11-27\n   Authors: Danylo Mosiiets, Chung Wa Shum, Spencer Freeman 等\n   https://arxiv.org/abs/2611.36679v1\n8. [arXiv] Plasmon-phonon coupling from frequency-dependent density-functional perturbation theory\n   日期：2026-11-27\n   Authors: Guglielmo Marchese, Cyrus E. Dreyer, Massimiliano Stengel\n   https://arxiv.org/abs/2611.36308v1",
   "papers": [
     {
-      "source": "arXiv",
-      "uid": "arxiv:2611.31646v1",
-      "title": "N-Polar AlGaN/GaN Heterojunction Bipolar Transistor",
-      "url": "https://arxiv.org/abs/2611.31646v1",
-      "published": "2026-11-24",
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0361422",
+      "title": "The effect of post-deposition annealing on the Si-GaN integrated CMOS inverter with high- <b> <i>κ</i> </b> HfOx gate dielectric: Achieving low hysteresis and high-temperature stability",
+      "url": "https://doi.org/10.1063/5.0361422",
+      "published": "2026-11-30",
       "authors": [
-        "Md Saklain Morshed",
-        "John Cobbinah",
-        "Ijaas Mohamed",
-        "Jonathan Pratt",
-        "Akilesh Srikanth",
-        "Chandan Joishi",
-        "Siddharth Rajan"
+        "Yutong Fan",
+        "Mingrui Qiu",
+        "Yibo Wang",
+        "Yu Duan",
+        "Yuehong Jiao",
+        "Weihang Zhang",
+        "Yinhe Wu",
+        "Dazheng Chen",
+        "Zhizhe Wang",
+        "Ming Xiao",
+        "Zhihong Liu",
+        "Yue Hao",
+        "Jincheng Zhang"
       ],
-      "summary": "Heterojunction bipolar transistors based on the III-Nitride systems have significantly lower performance than field effect transistors due to challenges associated with p-type doping of the base. N-polar AlGaN/GaN HBTs can overcome these challenges by polarization-induced holes in the base and base-emitter interface. We experimentally demonstrate the first N-polar AlGaN/GaN heterojunction bipolar transistors (HBTs) grown by plasma-assisted molecular beam epitaxy on GaN substrate without emitter regrowth. The HBTs exhibit a peak current gain of approximately 15, peak differential current gain of approximately 18, and emitter-area-normalized peak current densities exceeding 20 kA/cm^2 and 66 kA/cm^2 for emitter areas of 10 x 10 um^2 and 3 x 10 um^2, respectively. The specific contact resistance for base is estimated 1.32 x 10^{-2} Ohm.cm^2. The open-base breakdown voltage is characterized ~63 V for a 300 nm collector without dielectric passivation. This work lays the foundation for future development of N-polar III-Nitride HBTs for next-generation RF applications.",
-      "score": 17,
-      "priority": 3,
+      "summary": "This work demonstrates a Si-GaN monolithic heterogeneous integrated CMOS inverter featuring low hysteresis and high-temperature stability, enabled by a high-κ HfOx gate dielectric integrated through a compatible process technology. The fabricated CMOS inverter with an optimized post-deposition annealing (PDA) process exhibits a maximum gain of 54.35 V/V with a voltage hysteresis of less than 0.05 V at 25 °C, compared to 41.65 V/V and 0.26 V for the device without PDA. At elevated temperatures up to 150 °C, the hysteresis and the switching threshold voltage (VM) shift of the optimized device remain below 0.15 and 0.06 V, respectively. The maximum gain shows a slight enhancement with increasing temperature, while the noise margin and voltage swing (100% of VDD) remain well preserved. These laudable results are based on the improved driving capability, reduced hysteresis, and enhanced high-temperature stability in the constituent Si PMOSFET and the E-mode GaN NMOS-HEMT. This is attributed to the synergistic combination of the high-κ HfOx dielectric and a suitable PDA process within the monolithic heterogeneous integration scheme, which promotes partial crystallization and atomic rearrangement at the gate dielectric/GaN interface, effectively passivating interfacial defects without excessive crystallization. This work confirms that the optimized monolithic heterogeneous integration technology effectively enhances both interface quality and circuit stability of Si-GaN monolithic heterogeneous integrated devices, establishing a technological foundation for high-temperature, high-stability integrated systems in the More-than-Moore era.",
+      "score": 18,
+      "priority": 4,
       "highlights": [
-        "transistor",
+        "CMOS",
+        "dielectric",
+        "deposition",
         "GaN"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、GaN方向，围绕“N-Polar AlGaN/GaN Heterojunction Bipolar Transistor”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、GaN方向，围绕“N-Polar AlGaN/GaN Heterojunction Bipolar Transistor”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 晶体管、GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: N-Polar AlGaN/GaN Heterojunction Bipolar Transistor.",
-      "reading_notes": "Focus: 晶体管、GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: N-Polar AlGaN/GaN Heterojunction Bipolar Transistor."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS、介电材料、deposition方向，围绕“The effect of post-deposition annealing on the Si-GaN integrated CMOS inverter …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、可靠性与稳定性、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS、介电材料、deposition方向，围绕“The effect of post-deposition annealing on the Si-GaN integrated CMOS inverter …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、可靠性与稳定性、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: CMOS、介电材料、deposition.\nWhat to check: 性能提升、可靠性与稳定性、与既有工艺平台的集成价值.\nContext: The effect of post-deposition annealing on the Si-GaN integrated CMOS inverter with high- <b> <….",
+      "reading_notes": "Focus: CMOS、介电材料、deposition.\nWhat to check: 性能提升、可靠性与稳定性、与既有工艺平台的集成价值.\nContext: The effect of post-deposition annealing on the Si-GaN integrated CMOS inverter with high- <b> <…."
     },
     {
       "source": "IEEE Electron Device Letters",
@@ -207,35 +215,40 @@
       "reading_notes": "Focus: GaN.\nWhat to check: 性能提升.\nContext: Self-Assembled Triangular Sc-rich Nanodomains: The Orign of Anomalous Alloy Scattering in ScAlN…."
     },
     {
-      "source": "IEEE Electron Device Letters",
-      "uid": "doi:10.1109/led.2026.3745737",
-      "title": "Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links",
-      "url": "https://doi.org/10.1109/led.2026.3745737",
-      "published": "2026-12-01",
+      "source": "Physical Review B",
+      "uid": "doi:10.1103/hjkb-2yq9",
+      "title": "Superconductivity in Fe-rich FeTe nanosheets grown by chemical vapor deposition",
+      "url": "https://doi.org/10.1103/hjkb-2yq9",
+      "published": "2026-11-30",
       "authors": [
-        "Abdelghany Abouelnagga",
-        "Zetai Liu",
-        "Johnathan Wright",
-        "Milton Feng",
-        "Peter Dragic",
-        "Patrick Fay",
-        "Can Bayram"
+        "Shaojie Liu",
+        "Shuxi Wang",
+        "Xuewei Wang",
+        "Yuanbin Qin",
+        "Xueyan Dong",
+        "Xiaoyu Wang",
+        "Lin Zou",
+        "Lei Zhang",
+        "Jie Pan",
+        "Qihong Chen",
+        "Zhe Wang"
       ],
-      "summary": "High-speed gallium-nitride-based blue micro-light-emitting diodes (micro-LEDs) with diameters scaled from $100~\\mu $ m to $2~\\mu $ m are designed, fabricated, and measured. At $5~\\mu $ m diameter, an optical modulation bandwidth exceeding 2.7 GHz is achieved at a current density of 15 kA cm ${}^{-{2}}$ . The effects of device scaling on the high-frequency optical response are investigated through electro-optical modulation and impedance measurements. Smith-chart analysis shows that the 100- $\\mu $ m micro-LED is primarily limited by junction capacitance, which decreases as the device diameter is reduced below $20~\\mu $ m. However, further miniaturization increases the contact and current-spreading resistances and results in a differential impedance mismatch with the 50- $\\Omega $ radio-frequency signal source. These results identify the trade-off between reduced junction capacitance and increased spreading resistance in scaled micro-LEDs and establish a pathway toward high-bandwidth, efficiently coupled micro-LED transmitters.",
-      "score": 8,
+      "summary": "",
+      "score": 9,
       "priority": 2,
       "highlights": [
-        "GaN"
+        "nanosheets",
+        "deposition"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看效率/耦合表现、先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看效率/耦合表现、先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 效率/耦合表现、先进尺度下的可扩展性、接触/互连相关指标.\nContext: Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links.",
-      "reading_notes": "Focus: GaN.\nWhat to check: 效率/耦合表现、先进尺度下的可扩展性、接触/互连相关指标.\nContext: Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links."
+      "abstract_cn": "该来源未提供英文摘要，因此暂时无法生成中文概述。",
+      "abstract_zh": "该来源未提供英文摘要，因此暂时无法生成中文概述。",
+      "overview_cn": "Focus: nanosheets、deposition.\nNote: no abstract available; infer from title only.",
+      "reading_notes": "Focus: nanosheets、deposition.\nNote: no abstract available; infer from title only."
     }
   ],
   "errors": [],
   "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
   "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
   "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
-  "generated_at": "2026-11-30T00:30:00+00:00"
+  "generated_at": "2026-12-01T00:30:00+00:00"
 }
