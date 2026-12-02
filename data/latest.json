@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "new_count": 14,
+  "new_count": 2,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-01）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 2 篇\n1. [Applied Physics Letters] The effect of post-deposition annealing on the Si-GaN integrated CMOS inverter with high- <…\n   关键词：CMOS, dielectric, deposition, GaN\n   日期：2026-11-30\n   Authors: Yutong Fan, Mingrui Qiu, Yibo Wang 等\n   https://doi.org/10.1063/5.0361422\n2. [Physical Review B] Coexistence of dual Dirac nodal loops, topological bands, and strain-tunable superconductiv…\n   关键词：nanosheets\n   日期：2026-11-30\n   Authors: Guang-ren Na, Meng-hui Wang, Hao-lin Song 等\n   https://doi.org/10.1103/9yr1-21zd\n3. [Applied Physics Letters] First-principles study of optoelectronic properties in FA1−xCsxPbBr3 perovskite light-emitt…\n   关键词：GaN\n   日期：2026-11-30\n   Authors: Jia-Ming Li, Kai-Feng Wang, Chen-Jie Gan 等\n   https://doi.org/10.1063/5.0353684\n4. [arXiv] Lattice softening and bandgap evolution in transition-metal-doped ferroelectric AlN: a syst…\n   关键词：ferroelectric\n   日期：2026-11-27\n   Authors: Elizaveta Kalika, Ilya Margolin, Anastasia Chouprik\n   https://arxiv.org/abs/2611.37086v1\n5. [Applied Physics Letters] Enhanced photothermal conversion and phase stability of 1T′-rich MoS2 via Er doping\n   日期：2026-11-30\n   Authors: Lei Wang, Enhai Song, Zitao Chen 等\n   https://doi.org/10.1063/5.0364098\n6. [Applied Physics Letters] Nonlocal spin transport in planar Pb0.66Sn0.34Te heterostructures\n   日期：2026-11-30\n   Authors: A. S. Petiakina, V. A. Golyashov, A. K. Kaveev 等\n   https://doi.org/10.1063/5.0354597\n7. [arXiv] Structural and electronic transport investigation of in situ grown InAs-ZnTe core-shell nan…\n   日期：2026-11-27\n   Authors: Danylo Mosiiets, Chung Wa Shum, Spencer Freeman 等\n   https://arxiv.org/abs/2611.36679v1\n8. [arXiv] Plasmon-phonon coupling from frequency-dependent density-functional perturbation theory\n   日期：2026-11-27\n   Authors: Guglielmo Marchese, Cyrus E. Dreyer, Massimiliano Stengel\n   https://arxiv.org/abs/2611.36308v1",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-02）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 2 篇；Intel/TSMC 重点 0 篇；GaN 关键词 0 篇\n1. [Nature Electronics] Semiconductor-induced gap states for hole doping in two-dimensional p-type semiconductors\n   关键词：semiconductor\n   日期：2026-12-01\n   https://www.nature.com/articles/s41928-026-01739-5\n2. [Applied Physics Letters] Giant tunneling electroresistance in a two-dimensional NbSe2/Ga2O3 ferroelectric tunnel jun…\n   关键词：ferroelectric\n   日期：2026-11-30\n   Authors: Wenjie Li, Luoling Zhong, Zhenkun Tang 等\n   https://doi.org/10.1063/5.0346265\n注：以下源本次抓取失败：arXiv",
   "papers": [
     {
       "source": "Applied Physics Letters",
@@ -194,61 +194,68 @@
       "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现、接触/互连相关指标.\nContext: Demonstration of Nitrogen-Polar GaN HEMTs With ALD Regrown n <sup>+</sup> Contacts."
     },
     {
-      "source": "arXiv",
-      "uid": "arxiv:2611.33868v1",
-      "title": "Self-Assembled Triangular Sc-rich Nanodomains: The Orign of Anomalous Alloy Scattering in ScAlN/GaN Heterostructures",
-      "url": "https://arxiv.org/abs/2611.33868v1",
-      "published": "2026-11-25",
+      "source": "IEEE Electron Device Letters",
+      "uid": "doi:10.1109/led.2026.3745737",
+      "title": "Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links",
+      "url": "https://doi.org/10.1109/led.2026.3745737",
+      "published": "2026-12-01",
       "authors": [
-        "Yuhao Yin",
-        "Shizhao Fan"
+        "Abdelghany Abouelnagga",
+        "Zetai Liu",
+        "Johnathan Wright",
+        "Milton Feng",
+        "Peter Dragic",
+        "Patrick Fay",
+        "Can Bayram"
       ],
-      "summary": "Wurtzite scandium aluminium nitride (ScAlN) alloys hold substantial potential for GaN heterostructure high-electron mobility transistors, owing to their large spontaneous polarization gradient and the ability to achieve precise lattice matching at heterointerface. Nevertheless, despite continuous advances in epitaxy and device fabrication, the two-dimensional electron gas (2DEG) mobility in ScAlN/GaN heterostructures remains persistently limited, and the underlying microscopic origin remains elusive. Here, we uncover an anomalous electron scattering mechanism from laterally correlated alloy disorder that spontaneously develops within the ScAlN barrier driven by strain-field undulations imposed by threading dislocations. Dislocation strain field partitions the growth front into nanoscale domains with distinct strain states, driving anisotropic diffusion of Sc adatoms and yielding crystallographically oriented triangular Sc-rich nanodomains. Reducing the threading dislocation density from 2.8E10 to 4.4E8 cm^-2 suppresses areal density of nanodomains by more than two orders of magnitude. As a result, low-temperature Hall mobility increases from 1800 to 11995 cm^2*V^-1*s^-1. These findings establish dislocation-mediated Sc-rich nanodomains as the dominant source of anomalously strong alloy scattering, resolving the mobility bottleneck for high-performance nitride electronics.",
-      "score": 10,
+      "summary": "High-speed gallium-nitride-based blue micro-light-emitting diodes (micro-LEDs) with diameters scaled from $100~\\mu $ m to $2~\\mu $ m are designed, fabricated, and measured. At $5~\\mu $ m diameter, an optical modulation bandwidth exceeding 2.7 GHz is achieved at a current density of 15 kA cm ${}^{-{2}}$ . The effects of device scaling on the high-frequency optical response are investigated through electro-optical modulation and impedance measurements. Smith-chart analysis shows that the 100- $\\mu $ m micro-LED is primarily limited by junction capacitance, which decreases as the device diameter is reduced below $20~\\mu $ m. However, further miniaturization increases the contact and current-spreading resistances and results in a differential impedance mismatch with the 50- $\\Omega $ radio-frequency signal source. These results identify the trade-off between reduced junction capacitance and increased spreading resistance in scaled micro-LEDs and establish a pathway toward high-bandwidth, efficiently coupled micro-LED transmitters.",
+      "score": 8,
       "priority": 2,
       "highlights": [
         "GaN"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Self-Assembled Triangular Sc-rich Nanodomains: The Orign of Anomalous Alloy Sca…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、机理分析或模型解释，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Self-Assembled Triangular Sc-rich Nanodomains: The Orign of Anomalous Alloy Sca…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、机理分析或模型解释，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升.\nContext: Self-Assembled Triangular Sc-rich Nanodomains: The Orign of Anomalous Alloy Scattering in ScAlN….",
-      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升.\nContext: Self-Assembled Triangular Sc-rich Nanodomains: The Orign of Anomalous Alloy Scattering in ScAlN…."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看效率/耦合表现、先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看效率/耦合表现、先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 效率/耦合表现、先进尺度下的可扩展性、接触/互连相关指标.\nContext: Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links.",
+      "reading_notes": "Focus: GaN.\nWhat to check: 效率/耦合表现、先进尺度下的可扩展性、接触/互连相关指标.\nContext: Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links."
     },
     {
-      "source": "Physical Review B",
-      "uid": "doi:10.1103/hjkb-2yq9",
-      "title": "Superconductivity in Fe-rich FeTe nanosheets grown by chemical vapor deposition",
-      "url": "https://doi.org/10.1103/hjkb-2yq9",
-      "published": "2026-11-30",
+      "source": "IEEE Electron Device Letters",
+      "uid": "doi:10.1109/led.2026.3742457",
+      "title": "High-Performance Compact Multifunctional Integration GaN HEMTs With 21.28-W/mm Output-Power Density and 41.95-dBm OIP3 at 8 GHz",
+      "url": "https://doi.org/10.1109/led.2026.3742457",
+      "published": "2026-12-01",
       "authors": [
-        "Shaojie Liu",
-        "Shuxi Wang",
-        "Xuewei Wang",
-        "Yuanbin Qin",
-        "Xueyan Dong",
-        "Xiaoyu Wang",
-        "Lin Zou",
-        "Lei Zhang",
-        "Jie Pan",
-        "Qihong Chen",
-        "Zhe Wang"
+        "Yutong Jiang",
+        "Xu Zou",
+        "Meng Zhang",
+        "Ling Yang",
+        "Bin Hou",
+        "Mei Wu",
+        "Hao Lu",
+        "Minhan Mi",
+        "Haiying Qin",
+        "Yang Shi",
+        "Xiaohua Ma",
+        "Yue Hao"
       ],
-      "summary": "",
-      "score": 9,
+      "summary": "This letter presents a high-linearity, high-power-density, compact multifunctional integrated (CMI) GaN HEMT, which realizes the function integration of power amplifier (PA) and radio frequency switch. By employing N 2 O pretreatment under the DC gate, the gate leakage current of the device is significantly reduced. In power amplifier mode, the HEMT exhibits substantial improvements in linearity and power density. Furthermore, in switch mode, the device demonstrates enhanced isolation performance. At 8 GHz and a drain voltage of 110V, the CMI-HEMT treated with N 2 O exhibits an output power of 21.28 W/mm and a power-added efficiency (PAE) of 52.06%. Additionally, the two-tone power level linearity of the CMI-HEMT with N 2 O pretreatment is characterized. The X-band output third-order intercept point (OIP3) is 41.95 dBm. Moreover, the CMI-HEMT achieves an excellent isolation (ISO) level of 36.85 dB. These results highlight the potential of the compact multifunctional integrated dual-gate HEMT for high-power, high-linearity RF front-end applications, offering a new option for future communication systems.",
+      "score": 8,
       "priority": 2,
       "highlights": [
-        "nanosheets",
-        "deposition"
+        "GaN"
       ],
-      "abstract_cn": "该来源未提供英文摘要，因此暂时无法生成中文概述。",
-      "abstract_zh": "该来源未提供英文摘要，因此暂时无法生成中文概述。",
-      "overview_cn": "Focus: nanosheets、deposition.\nNote: no abstract available; infer from title only.",
-      "reading_notes": "Focus: nanosheets、deposition.\nNote: no abstract available; infer from title only."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“High-Performance Compact Multifunctional Integration GaN HEMTs With 21.28-W/mm …”展开。摘要显示，文章重点涉及器件结构与设计思路，建议阅读时优先查看性能提升、效率/耦合表现、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“High-Performance Compact Multifunctional Integration GaN HEMTs With 21.28-W/mm …”展开。摘要显示，文章重点涉及器件结构与设计思路，建议阅读时优先查看性能提升、效率/耦合表现、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现、与既有工艺平台的集成价值.\nContext: High-Performance Compact Multifunctional Integration GaN HEMTs With 21.28-W/mm Output-Power Den….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现、与既有工艺平台的集成价值.\nContext: High-Performance Compact Multifunctional Integration GaN HEMTs With 21.28-W/mm Output-Power Den…."
     }
   ],
-  "errors": [],
+  "errors": [
+    "arXiv"
+  ],
   "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
   "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
   "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
-  "generated_at": "2026-12-01T00:30:00+00:00"
+  "generated_at": "2026-12-02T00:30:00+00:00"
 }
