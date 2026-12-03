@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "new_count": 2,
+  "new_count": 16,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-02）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 2 篇；Intel/TSMC 重点 0 篇；GaN 关键词 0 篇\n1. [Nature Electronics] Semiconductor-induced gap states for hole doping in two-dimensional p-type semiconductors\n   关键词：semiconductor\n   日期：2026-12-01\n   https://www.nature.com/articles/s41928-026-01739-5\n2. [Applied Physics Letters] Giant tunneling electroresistance in a two-dimensional NbSe2/Ga2O3 ferroelectric tunnel jun…\n   关键词：ferroelectric\n   日期：2026-11-30\n   Authors: Wenjie Li, Luoling Zhong, Zhenkun Tang 等\n   https://doi.org/10.1063/5.0346265\n注：以下源本次抓取失败：arXiv",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-03）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 3 篇\n1. [arXiv] Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering …\n   关键词：GaN\n   日期：2026-12-02\n   Authors: Tsung-Han Tsai, Xuanyu Zhou, Qingxiao Wang 等\n   https://arxiv.org/abs/2612.02384v1\n2. [arXiv] Significant and extremely fast sodium storage in graphite-beta-alumina composites via job-s…\n   关键词：GaN\n   日期：2026-11-28\n   Authors: Chuanhai Gan, Chuanlian Xiao, Yue Zhu 等\n   https://arxiv.org/abs/2611.38500v1\n3. [arXiv] Direct tracking finds no light-induced slowing of carbon nanotube diffusion in water\n   关键词：GaN\n   日期：2026-12-02\n   Authors: Yining Gan, Qi Pan, Steve Granick\n   https://arxiv.org/abs/2612.02339v1\n4. [Science Advances] Confined charge diffusion in lead-free perovskite heterojunction for high-resolution helica…\n   日期：2026-12-04\n   Authors: Yuhong He, Mingbian Li, Weijun Li 等\n   https://doi.org/10.1126/sciadv.aej1637\n5. [Applied Physics Letters] Proper ferroelectricity in a non-perovskite magnesium-based oxide Sr1−xBaxMg2V2O8\n   日期：2026-11-30\n   Authors: Peisen Yu, Takayuki Nagai, Akitoshi Nakano 等\n   https://doi.org/10.1063/5.0359129\n6. [Applied Physics Letters] AlOx-induced oxygen scavenging enabling enhanced interfacial Ge enrichment in GeO2/SiGe sta…\n   日期：2026-11-30\n   Authors: Yiran Lin, Tomonori Nishimura, Xiaoxia Han 等\n   https://doi.org/10.1063/5.0364759\n7. [arXiv] Shape-Engineered Field-Free Voltage-Controlled Magnetic Tunnel Junction Entropy Source\n   日期：2026-12-02\n   Authors: Jordan Athas, Eleonora Raimondo, Christian Duffee 等\n   https://arxiv.org/abs/2612.02180v1\n8. [arXiv] Separating Measurement Artifacts from Endurance Degradation in HfOx-Based FeFETs\n   日期：2026-12-01\n   Authors: Gilad Zilberman, Mor-Mordechai Dahan, Yair Keller 等\n   https://arxiv.org/abs/2612.01721v1",
   "papers": [
     {
       "source": "Applied Physics Letters",
@@ -194,6 +194,43 @@
       "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现、接触/互连相关指标.\nContext: Demonstration of Nitrogen-Polar GaN HEMTs With ALD Regrown n <sup>+</sup> Contacts."
     },
     {
+      "source": "arXiv",
+      "uid": "arxiv:2612.02384v1",
+      "title": "Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and Thermal Budget Optimization",
+      "url": "https://arxiv.org/abs/2612.02384v1",
+      "published": "2026-12-02",
+      "authors": [
+        "Tsung-Han Tsai",
+        "Xuanyu Zhou",
+        "Qingxiao Wang",
+        "Luke Suter",
+        "Chenyu Wang",
+        "Aaron Hardy",
+        "Tien Khee Ng",
+        "Yang Liu",
+        "Michael Eller",
+        "Stephanie Liu",
+        "Connor S. Bailey",
+        "Chunbo Zhang",
+        "Matthias Muehle",
+        "Jung-Hun Seo",
+        "Boon S. Ooi",
+        "Katherine Fountaine",
+        "Vincent Gambin",
+        "Zhenqiang Ma"
+      ],
+      "summary": "Diamond has attracted significant attention for high-performance electronic devices owing to its exceptional electrical and thermal properties. However, integrating diamond with other wide-bandgap semiconductors remains challenging due to lattice and thermal-expansion mismatches. Although diamond/GaN p-n diodes have previously been demonstrated through semiconductor grafting using an ultrathin Al2O3 interfacial layer, their performance was limited by significant elemental interdiffusion at the heterointerface and high on-resistance associated with a non-optimized p-type contact, accompanied by relatively low forward current density and pronounced J-V hysteresis. Here, we demonstrate enhanced diamond/GaN p-n diode performance through interfacial engineering using an ultrathin Al2O3/SiNx bilayer and a reduced bonding thermal budget. Compared with our previous work, the fabricated diodes exhibit a higher (22 times) rectification ratio, increased (29 times) forward current density, reduced (40 times) specific on-resistance, and negligible J-V hysteresis. Structural characterization further reveals a more clearly defined diamond/GaN interface with reduced elemental interdiffusion. These results demonstrate the importance of interfacial engineering for improving the performance of grafted diamond/GaN heterojunction devices.",
+      "score": 9,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and ….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and …."
+    },
+    {
       "source": "IEEE Electron Device Letters",
       "uid": "doi:10.1109/led.2026.3745737",
       "title": "Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links",
@@ -218,44 +255,11 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看效率/耦合表现、先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: GaN.\nWhat to check: 效率/耦合表现、先进尺度下的可扩展性、接触/互连相关指标.\nContext: Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links.",
       "reading_notes": "Focus: GaN.\nWhat to check: 效率/耦合表现、先进尺度下的可扩展性、接触/互连相关指标.\nContext: Scaling of GaN Micro-LEDs With a 2.75-GHz Bandwidth for High-Speed Optical Links."
-    },
-    {
-      "source": "IEEE Electron Device Letters",
-      "uid": "doi:10.1109/led.2026.3742457",
-      "title": "High-Performance Compact Multifunctional Integration GaN HEMTs With 21.28-W/mm Output-Power Density and 41.95-dBm OIP3 at 8 GHz",
-      "url": "https://doi.org/10.1109/led.2026.3742457",
-      "published": "2026-12-01",
-      "authors": [
-        "Yutong Jiang",
-        "Xu Zou",
-        "Meng Zhang",
-        "Ling Yang",
-        "Bin Hou",
-        "Mei Wu",
-        "Hao Lu",
-        "Minhan Mi",
-        "Haiying Qin",
-        "Yang Shi",
-        "Xiaohua Ma",
-        "Yue Hao"
-      ],
-      "summary": "This letter presents a high-linearity, high-power-density, compact multifunctional integrated (CMI) GaN HEMT, which realizes the function integration of power amplifier (PA) and radio frequency switch. By employing N 2 O pretreatment under the DC gate, the gate leakage current of the device is significantly reduced. In power amplifier mode, the HEMT exhibits substantial improvements in linearity and power density. Furthermore, in switch mode, the device demonstrates enhanced isolation performance. At 8 GHz and a drain voltage of 110V, the CMI-HEMT treated with N 2 O exhibits an output power of 21.28 W/mm and a power-added efficiency (PAE) of 52.06%. Additionally, the two-tone power level linearity of the CMI-HEMT with N 2 O pretreatment is characterized. The X-band output third-order intercept point (OIP3) is 41.95 dBm. Moreover, the CMI-HEMT achieves an excellent isolation (ISO) level of 36.85 dB. These results highlight the potential of the compact multifunctional integrated dual-gate HEMT for high-power, high-linearity RF front-end applications, offering a new option for future communication systems.",
-      "score": 8,
-      "priority": 2,
-      "highlights": [
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“High-Performance Compact Multifunctional Integration GaN HEMTs With 21.28-W/mm …”展开。摘要显示，文章重点涉及器件结构与设计思路，建议阅读时优先查看性能提升、效率/耦合表现、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“High-Performance Compact Multifunctional Integration GaN HEMTs With 21.28-W/mm …”展开。摘要显示，文章重点涉及器件结构与设计思路，建议阅读时优先查看性能提升、效率/耦合表现、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现、与既有工艺平台的集成价值.\nContext: High-Performance Compact Multifunctional Integration GaN HEMTs With 21.28-W/mm Output-Power Den….",
-      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现、与既有工艺平台的集成价值.\nContext: High-Performance Compact Multifunctional Integration GaN HEMTs With 21.28-W/mm Output-Power Den…."
     }
   ],
-  "errors": [
-    "arXiv"
-  ],
+  "errors": [],
   "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
   "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
   "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
-  "generated_at": "2026-12-02T00:30:00+00:00"
+  "generated_at": "2026-12-03T00:30:00+00:00"
 }
