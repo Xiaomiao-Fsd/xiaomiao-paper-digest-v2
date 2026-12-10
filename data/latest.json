@@ -1,9 +1,63 @@
 {
   "ok": true,
-  "new_count": 17,
+  "new_count": 8,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-09）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 6 篇\n1. [Applied Physics Letters] Ultrathin-barrier tunneling injection enables stable on-resistance from cryogenic to room t…\n   关键词：GaN\n   日期：2026-12-07\n   Authors: Wenwei Zhi, Sen Huang, Qimeng Jiang 等\n   https://doi.org/10.1063/5.0358938\n2. [Applied Physics Letters] Impact of diamond substrate on bias dependent Joule heating in AlGaN/GaN HEMTs via thermore…\n   关键词：GaN\n   日期：2026-12-07\n   Authors: F. Vasquez-Aza, J. S. Lundh, D. A. Francis 等\n   https://doi.org/10.1063/5.0354010\n3. [Applied Physics Letters] Epitaxially aligned ferroelectric Al0.7Sc0.3N films grown by sputtering on AlN/GaN heterost…\n   关键词：ferroelectric, GaN\n   日期：2026-12-07\n   Authors: Venkateswarlu Gaddam, Sihang Hui, Garrett Baucom 等\n   https://doi.org/10.1063/5.0360285\n4. [arXiv] TCAD Modeling of FinFET-based Silicon Hole Qubits\n   关键词：FinFET\n   日期：2026-12-07\n   Authors: Saurabh Sant, Qian Ding, Andreas Schenk 等\n   https://arxiv.org/abs/2612.09867v1\n5. [arXiv] A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Real-World Opt…\n   关键词：CMOS\n   日期：2026-12-07\n   Authors: Yihan He, Shuhan Yang, Yingna Huang 等\n   https://arxiv.org/abs/2612.10587v1\n6. [arXiv] Quasi-Static Approach to Solid-Solid Nucleation\n   关键词：GaN\n   日期：2026-12-07\n   Authors: Weijian Jiang, Hongyu Yu, Wan-Jian Yin\n   https://arxiv.org/abs/2612.10209v1\n7. [arXiv] Non-Equilibrium phonon transport across diamond heterostructure interfaces\n   关键词：GaN\n   日期：2026-12-07\n   Authors: Jinchen Han, Sangyeop Lee\n   https://arxiv.org/abs/2612.09927v1\n8. [arXiv] Thermal-fluid modeling and defect criteria for porosity prediction in laser powder bed fusi…\n   关键词：GaN\n   日期：2026-12-04\n   Authors: Mehrdad Zomorodiyan, Zhengtao Gan\n   https://arxiv.org/abs/2612.06987v1",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-10）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 3 篇\n1. [Applied Physics Letters] 1.2 kV vertical V-Groove GaN trench MOSFETs fabrication and characterization\n   关键词：MOSFET, GaN\n   日期：2026-12-07\n   Authors: Enrico Brusaterra, Martin Damian Cuallo, Frank Brunner 等\n   https://doi.org/10.1063/5.0346593\n2. [Applied Physics Letters] True vertical GaN-on-Si diodes enabled by TiN-on-Si buffer\n   关键词：GaN\n   日期：2026-12-07\n   Authors: Fabian Grossmann, Emine Kaynar, Florian Hörich 等\n   https://doi.org/10.1063/5.0323048\n3. [Applied Physics Letters] Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-coupled opti…\n   关键词：interconnect, GaN\n   日期：2026-12-07\n   Authors: Xiaolong Liu, Teng Zhan, Jin Lin 等\n   https://doi.org/10.1063/5.0361408\n4. [Applied Physics Letters] Dual-step oxygen source pulse sequence for defect modification in low-temperature ALD ZnO t…\n   关键词：transistor\n   日期：2026-12-07\n   Authors: Seung-Hun Lee, Ahyun Park, Jihun Ha 等\n   https://doi.org/10.1063/5.0355993\n5. [arXiv] Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Com…\n   日期：2026-12-08\n   Authors: O. Daoudi, J. Pelloux-Prayer, A. Comiti 等\n   https://arxiv.org/abs/2612.13110v1\n6. [Science Advances] Spatial liquid-metal programming in single fibers for junction-free electronic textiles\n   日期：2026-12-11\n   Authors: Xiangyang Qu, Ruozhang Li, Jiale Song 等\n   https://doi.org/10.1126/sciadv.aek3971\n7. [Science Advances] Cyclodextrin-scaffolded covalent organic framework membranes for efficient desalination\n   日期：2026-12-11\n   Authors: Xiaocui Wei, Yanan Liu, Shen Li 等\n   https://doi.org/10.1126/sciadv.aek9997\n8. [arXiv] Evidence for Size-Induced Ferroelectricity in Antiferroelectric DyScO3\n   日期：2026-12-08\n   Authors: Zhiyao Liang, Yi Wang, Hongwei Dai 等\n   https://arxiv.org/abs/2612.12360v1",
   "papers": [
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0346593",
+      "title": "1.2 kV vertical V-Groove GaN trench MOSFETs fabrication and characterization",
+      "url": "https://doi.org/10.1063/5.0346593",
+      "published": "2026-12-07",
+      "authors": [
+        "Enrico Brusaterra",
+        "Martin Damian Cuallo",
+        "Frank Brunner",
+        "Kornelius Tetzner",
+        "Andreas Renkewitz",
+        "Oliver Hilt"
+      ],
+      "summary": "In this work, we report on vertical gallium nitride (GaN) trench MOSFETs processed on 2 in. Halide vapour-phase epitaxy-GaN wafers with a V-Groove trench architecture that provides up to 1265 V breakdown voltage and down to 5.58 mΩ cm2 ON-state resistance, resulting in a power figure of merit of 286 MW/cm2. The transistors have been fabricated with and without the gate trench bottom insulation layer and with different Mg concentrations in the channel layer. Dynamic switching transients were measured up to 1000 V OFF-state drain bias. The transistors with the insulated trench show a 20% dynamic ON-state drain–source resistance increase due to high-voltage switching, 3× less than that of the uninsulated transistors. Transient Id–Vg characteristics have been measured under fixed gate bias stress at different temperatures, and the transistors with reduced Mg concentration show a reduced gate bias induced threshold voltage shift with 10× slower threshold voltage shift dynamics. The dominant trap state involved with the threshold voltage shift dynamics for transistors with a highly doped channel has been found to be ionized Mg, while for transistors with reduced channel doping, N vacancies are the dominant trap state. Repeated 700 V/2.1 A dynamic switching was demonstrated on V-Groove trench MOSFETs with 80 mm gate width.",
+      "score": 18,
+      "priority": 3,
+      "highlights": [
+        "MOSFET",
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注MOSFET、GaN方向，围绕“1.2 kV vertical V-Groove GaN trench MOSFETs fabrication and characterization”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注MOSFET、GaN方向，围绕“1.2 kV vertical V-Groove GaN trench MOSFETs fabrication and characterization”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: MOSFET、GaN.\nWhat to check: 接触/互连相关指标.\nContext: 1.2 kV vertical V-Groove GaN trench MOSFETs fabrication and characterization.",
+      "reading_notes": "Focus: MOSFET、GaN.\nWhat to check: 接触/互连相关指标.\nContext: 1.2 kV vertical V-Groove GaN trench MOSFETs fabrication and characterization."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0323048",
+      "title": "True vertical GaN-on-Si diodes enabled by TiN-on-Si buffer",
+      "url": "https://doi.org/10.1063/5.0323048",
+      "published": "2026-12-07",
+      "authors": [
+        "Fabian Grossmann",
+        "Emine Kaynar",
+        "Florian Hörich",
+        "Matthias Wieneke",
+        "Jürgen Bläsing",
+        "Anja Dempewolf",
+        "Jürgen Christen",
+        "André Strittmatter",
+        "Armin Dadgar"
+      ],
+      "summary": "GaN-on-Si devices play a key role in low-cost, high-power, and high-efficiency GaN electronics. Commonly, AlGaN/GaN high electron mobility transistors are realized with lateral device layouts, as vertical device geometries are performance-limited due to an insulating Al(Ga)N buffer layer structure required to grow high-quality GaN on Si. The lack of a highly conducting vertical layer structure demands for sophisticated post-growth processing technologies such as wafer bonding and selective substrate removal in order to facilitate vertical GaN device layouts. Here, we present a novel approach for vertical GaN device growth relying on conducting titanium-nitride (111) buffer layers directly grown on n-Si (111) surfaces, enabling high-quality GaN growth. This is realized by a hybrid growth approach combining reactive sputter epitaxy of TiN with GaN growth by metalorganic vapor phase epitaxy. We further demonstrate rectifying behavior of true vertical GaN-on-Si p–n diodes featuring simple front- and backside contact electrodes. Diodes with an 830 nm thick GaN layer exhibit series resistances of around 15 mΩ cm2.",
+      "score": 14,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“True vertical GaN-on-Si diodes enabled by TiN-on-Si buffer”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、效率/耦合表现、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“True vertical GaN-on-Si diodes enabled by TiN-on-Si buffer”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、效率/耦合表现、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现、接触/互连相关指标.\nContext: True vertical GaN-on-Si diodes enabled by TiN-on-Si buffer.",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现、接触/互连相关指标.\nContext: True vertical GaN-on-Si diodes enabled by TiN-on-Si buffer."
+    },
     {
       "source": "Applied Physics Letters",
       "uid": "doi:10.1063/5.0358938",
@@ -61,65 +115,6 @@
     },
     {
       "source": "Applied Physics Letters",
-      "uid": "doi:10.1063/5.0360285",
-      "title": "Epitaxially aligned ferroelectric Al0.7Sc0.3N films grown by sputtering on AlN/GaN heterostructure templates with robust polarization switching",
-      "url": "https://doi.org/10.1063/5.0360285",
-      "published": "2026-12-07",
-      "authors": [
-        "Venkateswarlu Gaddam",
-        "Sihang Hui",
-        "Garrett Baucom",
-        "Abdulfatai A. Faro",
-        "Fikadu Alema",
-        "Will Brand",
-        "Andrei Osinsky",
-        "Honggyu Kim",
-        "Jennifer K. Hite",
-        "Travis J. Anderson"
-      ],
-      "summary": "Ferroelectric aluminum scandium nitride (Al1−xScxN) offers a promising route toward nonvolatile memory and high-temperature electronic devices, but achieving high-quality crystalline films and robust polarization switching using scalable sputter deposition remains challenging. Here, we demonstrate epitaxially aligned ferroelectric Al0.7Sc0.3N films deposited by pulsed-DC sputtering at 350 °C on an AlN/GaN heterostructure template. A 100 nm thick Al0.7Sc0.3N layer was deposited on a 3 nm AlN interlayer and n+-GaN/sapphire substrate. High resolution x-ray diffraction and asymmetric reciprocal space mapping reveal strong crystallographic in-plane alignment between the Al0.7Sc0.3N and the underlaying n+-GaN layers, with an Al0.7Sc0.3N (0002) rocking curve full width at half maximum of approximately 0.38° (1389 arc sec) and extracted in-plane lattice parameters of 3.18 and 3.15 Å for Al0.7Sc0.3N and n+-GaN, respectively. High-resolution electron microscopy imaging further confirms the epitaxial nature of the Al0.7Sc0.3N/AlN/n+-GaN heterostructure, with well-defined interfaces and a clear crystallographic relationship between the layers. Dislocations are observed near the interfaces, consistent with the partial strain relaxation determined from the asymmetric reciprocal space map. Electrical measurements demonstrate robust ferroelectric polarization switching with distinct bipolar switching-current peaks. The polarization response exhibits systematic field and frequency-dependent switching behavior, while C–V measurements reveal pronounced capacitance modulation near the switching regime. The capacitors retain clear ferroelectric hysteresis and switching-current signatures after 10 000 electrical cycles. These results demonstrate epitaxially aligned ferroelectric Al0.7Sc0.3N on an AlN/GaN heterostructure by scalable sputter deposition, providing a platform for ferroelectric III-nitride devices.",
-      "score": 12,
-      "priority": 2,
-      "highlights": [
-        "ferroelectric",
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注铁电材料、GaN方向，围绕“Epitaxially aligned ferroelectric Al0.7Sc0.3N films grown by sputtering on AlN/…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注铁电材料、GaN方向，围绕“Epitaxially aligned ferroelectric Al0.7Sc0.3N films grown by sputtering on AlN/…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 铁电材料、GaN.\nWhat to check: 可靠性与稳定性.\nContext: Epitaxially aligned ferroelectric Al0.7Sc0.3N films grown by sputtering on AlN/GaN heterostruct….",
-      "reading_notes": "Focus: 铁电材料、GaN.\nWhat to check: 可靠性与稳定性.\nContext: Epitaxially aligned ferroelectric Al0.7Sc0.3N films grown by sputtering on AlN/GaN heterostruct…."
-    },
-    {
-      "source": "Applied Physics Letters",
-      "uid": "doi:10.1063/5.0353923",
-      "title": "Enabling optical encrypted communication via SnBi2Te4/GaN van der Waals heterojunctions",
-      "url": "https://doi.org/10.1063/5.0353923",
-      "published": "2026-12-07",
-      "authors": [
-        "Xuyang Ge",
-        "Bingjie Ye",
-        "Xinyi Shan",
-        "Huazhen Sun",
-        "Irina Nikolaevna Parkhomenko",
-        "Fadei Fadeevich Komarov",
-        "Jin Wang",
-        "Junjun Xue",
-        "Jun-Ge Liang",
-        "Guofeng Yang"
-      ],
-      "summary": "Conventional ultraviolet photodetectors typically generate linear square-wave photoresponses under illumination, creating a bottleneck for compact hardware-level optical encryption and waveform-based signal encoding. Developing optoelectronic architectures with customizable, nonlinear transient carrier dynamics is therefore essential for next-generation secure communications. Van der Waals (vdW) heterostructures assembled from distinct materials offer a rational design to meet these requirements. In this work, a mechanical exfoliation technique was employed to fabricate SnBi2Te4/p-GaN vdW heterojunction photodetectors to overcome traditional lattice mismatch constraints. From a physical mechanism perspective, the device exhibits an anomalous double positive transient current pulse under 355 nm illumination and a +6 V bias. This behavior originates from the energy band alignment and distinctive transient carrier transport properties. Regarding optoelectronic performance, the heterojunction achieves a steady-state responsivity of 7.25 A/W, an external quantum efficiency of 2532%, alongside an estimated theoretical shot-noise-limited upper-limit specific detectivity of 9.66 × 1011 Jones. Utilizing this bias-dependent transient photoresponse, we demonstrate a proof-of-concept waveform-based optical encryption, encoding, and decoding communication system. Overall, this study presents a viable strategy for exploiting vdW heterostructures combining two-dimensional materials and wide-bandgap semiconductors in secure optoelectronic communication systems.",
-      "score": 10,
-      "priority": 2,
-      "highlights": [
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Enabling optical encrypted communication via SnBi2Te4/GaN van der Waals heteroj…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、效率/耦合表现、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Enabling optical encrypted communication via SnBi2Te4/GaN van der Waals heteroj…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、效率/耦合表现、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现、功耗或能效表现.\nContext: Enabling optical encrypted communication via SnBi2Te4/GaN van der Waals heterojunctions.",
-      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现、功耗或能效表现.\nContext: Enabling optical encrypted communication via SnBi2Te4/GaN van der Waals heterojunctions."
-    },
-    {
-      "source": "Applied Physics Letters",
       "uid": "doi:10.1063/5.0349229",
       "title": "Atomistic mechanisms of temperature-dependent ion track formation in gallium nitride under swift heavy ion irradiation",
       "url": "https://doi.org/10.1063/5.0349229",
@@ -149,27 +144,62 @@
       "reading_notes": "Focus: GaN.\nWhat to check: 可靠性与稳定性.\nContext: Atomistic mechanisms of temperature-dependent ion track formation in gallium nitride under swif…."
     },
     {
-      "source": "arXiv",
-      "uid": "arxiv:2612.03772v1",
-      "title": "Effective Gate Voltage as a Framework for Modeling Transient Charge Transport in Electrolyte-Gated Transistors",
-      "url": "https://arxiv.org/abs/2612.03772v1",
-      "published": "2026-12-02",
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0361408",
+      "title": "Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-coupled optical interconnects",
+      "url": "https://doi.org/10.1063/5.0361408",
+      "published": "2026-12-07",
       "authors": [
-        "Keli Fabiana Seidel",
-        "Jéssica Nayara Patrzyk",
-        "Wesley Astudillo de Oliveira",
-        "José Pedro Mansueto Serbena"
+        "Xiaolong Liu",
+        "Teng Zhan",
+        "Jin Lin",
+        "Ruoxing Wang",
+        "Yiyun Zhang",
+        "Hua Yang",
+        "Zhengkai Jia",
+        "Jiahui Hu",
+        "Junxi Wang",
+        "Jinmin Li",
+        "Xiaoyan Yi"
       ],
-      "summary": "Understanding the interplay between ionic dynamics and electronic transport is essential for controlling device operation and reproducibility. This work introduces an effective gate voltage (VG,eff) as a phenomenological quantity describing transient coupling in electrolyte-gated transistors (EGTs). This interfacial coupling is characterized by relaxation times. Derived from the charging and/or discharging dynamics of an equivalent RC circuit, VG,eff accounts for finite ionic response times and represents the time-dependent voltage modulating the semiconductor channel. Single or double-exponential functions describe one or two effective ionic relaxation contributions, and VG,eff is incorporated into a conventional accumulation-mode field-effect transistor model. For suitable relaxation times, simulated output curves reproduce the absence of an initial linear regime at low drain-source voltages, even under ohmic contact conditions, owing to delayed ionic modulation. When competing processes have substantially different time constants, the curves exhibit humps near the linear to saturation transition, followed by decreasing current in the saturation region. Transfer curves exhibit hysteresis and/or current maxima during the backward sweep rather than at the maximum applied gate voltage. The framework is extended to competing contributions associated with cation and anion dynamics. Under square-wave gate excitation and constant drain-source bias, differences in their timescales generate transient current spikes resembling those observed in neuromorphic transistors. By linking ionic relaxation to electronic transport through a single effective quantity, this framework provides a unified phenomenological interpretation of transient waveforms, output characteristics, and transfer hysteresis, clarifying how ionic timescales and competing modulation processes shape EGT operation.",
-      "score": 10,
+      "summary": "Massively parallel GaN micro-LED arrays promise high-density optical interconnects; however, traditional LED chips suffer from intrinsic Lambertian emission with excessive divergence, causing severe inter-channel optical crosstalk and limiting integration density. In this study, we demonstrate optical interconnect coupling between 7-channel microscale resonant-cavity LED (micro-RCLED) arrays and 7-core optic bundles. Each micro-RCLED cell has an emission-scale diameter of 50 μm and integrates a dual Fabry–Pérot cavity formed by top and bottom distributed Bragg reflectors (DBRs) on a GaN/InGaN quantum-well-based epitaxial platform. By tailoring the DBR reflectance and cavity length, the resonant cavity reinforces on-axis vertical modes while suppressing off-axis spontaneous emission. In this structure, the far-field divergence angle narrows from over 135° to less than 110° at applied current densities of 30–50 A/cm2. At 30 A/cm2, the spectral-emitting peak wavelength and full width at half maximum are 450.4 and 14.34 nm, respectively. Optical-field simulations and multi-core fiber coupling measurements show that the dual-DBR configuration delays the onset of crosstalk and extends the minimum crosstalk-free spacing from 38.38 to 67.76 μm. Quantitative characterization further verifies that illuminating the central channel induces optical power crosstalk of −12.29 to −22.82 dB in the remaining six channels, whereas activating an edge channel results in power crosstalk of −21.02 to −33.53 dB. This demonstrates that the power crosstalk performance consistently surpasses that of the traditional reference. These results substantiate that the dual-resonant-cavity design effectively mitigates optical crosstalk and enhances coupling efficiency, establishing micro-RCLEDs as a promising low-crosstalk transmitter for next-generation high-density optical interconnection systems.",
+      "score": 13,
+      "priority": 1,
+      "highlights": [
+        "interconnect",
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注互连、GaN方向，围绕“Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、效率/耦合表现、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注互连、GaN方向，围绕“Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、效率/耦合表现、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 互连、GaN.\nWhat to check: 性能提升、效率/耦合表现、接触/互连相关指标.\nContext: Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-coupled optical ….",
+      "reading_notes": "Focus: 互连、GaN.\nWhat to check: 性能提升、效率/耦合表现、接触/互连相关指标.\nContext: Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-coupled optical …."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0355993",
+      "title": "Dual-step oxygen source pulse sequence for defect modification in low-temperature ALD ZnO thin-film transistors",
+      "url": "https://doi.org/10.1063/5.0355993",
+      "published": "2026-12-07",
+      "authors": [
+        "Seung-Hun Lee",
+        "Ahyun Park",
+        "Jihun Ha",
+        "Jae Woong Lee",
+        "Hae-In Hwang",
+        "Sungkyun Park",
+        "Chanyong Hwang",
+        "Jeong Hwan Kim"
+      ],
+      "summary": "Precise control of point defects and residual impurities in atomic layer deposition (ALD) grown oxide semiconductors is critical for optimizing the electrical characteristics of thin-film transistors (TFTs). However, conventional ALD processes using a single oxygen source suffer from an intrinsic trade-off between film growth and defect suppression under low-temperature conditions. Here, a dual-step oxygen source pulse sequence ALD strategy is introduced, in which water and ozone are sequentially pulsed within a single cycle to modulate the oxygen-related defect (OD) component and suppress carbon-related residuals in ZnO thin films grown at 120 °C. The water-based process affords a high growth rate but retains a relatively high OD contribution, whereas the ozone-based process suppresses OD formation while leaving carbon residues that degrade device performance. The dual-step sequence overcomes this trade-off by combining efficient surface reactions with enhanced removal of residual ligands and carbon byproducts. In particular, the water–ozone (WO) sequence achieves the most favorable balance among growth, densification, and defect modification. Relative to the water single-step process, WO-ZnO TFTs exhibit an ∼100% increase in saturation mobility (2.58–5.16 cm2/V s), with ∼59% reductions in subthreshold swing (1.53–0.63 V/dec) and ∼66% reductions in hysteresis window (2.70–0.93 V @1 nA). These findings establish that oxygen source pulse sequence, not oxygen source selection alone, governs defect chemistry in ALD oxide semiconductors, offering a new strategy for high-performance electronics.",
+      "score": 11,
       "priority": 1,
       "highlights": [
         "transistor"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Effective Gate Voltage as a Framework for Modeling Transient Charge Transport i…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、机理分析或模型解释，建议阅读时优先查看效率/耦合表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Effective Gate Voltage as a Framework for Modeling Transient Charge Transport i…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、机理分析或模型解释，建议阅读时优先查看效率/耦合表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 晶体管.\nWhat to check: 效率/耦合表现.\nContext: Effective Gate Voltage as a Framework for Modeling Transient Charge Transport in Electrolyte-Ga….",
-      "reading_notes": "Focus: 晶体管.\nWhat to check: 效率/耦合表现.\nContext: Effective Gate Voltage as a Framework for Modeling Transient Charge Transport in Electrolyte-Ga…."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Dual-step oxygen source pulse sequence for defect modification in low-temperatu…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Dual-step oxygen source pulse sequence for defect modification in low-temperatu…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 晶体管.\nWhat to check: 性能提升.\nContext: Dual-step oxygen source pulse sequence for defect modification in low-temperature ALD ZnO thin-….",
+      "reading_notes": "Focus: 晶体管.\nWhat to check: 性能提升.\nContext: Dual-step oxygen source pulse sequence for defect modification in low-temperature ALD ZnO thin-…."
     },
     {
       "source": "arXiv",
@@ -193,32 +223,11 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注FinFET方向，围绕“TCAD Modeling of FinFET-based Silicon Hole Qubits”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: FinFET.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: TCAD Modeling of FinFET-based Silicon Hole Qubits.",
       "reading_notes": "Focus: FinFET.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: TCAD Modeling of FinFET-based Silicon Hole Qubits."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.03865v1",
-      "title": "Electronic crossovers in configuration coordinate diagrams for nonradiative capture: four point defects in sp-bonded semiconductors",
-      "url": "https://arxiv.org/abs/2612.03865v1",
-      "published": "2026-12-02",
-      "authors": [
-        "Thi Ngoc Huyen Vu"
-      ],
-      "summary": "First-principles calculations of nonradiative carrier capture commonly rely on one-dimensional configuration coordinate diagrams (CCDs), built from the potential energy surfaces (PESs) of the initial, free-carrier configuration and the final, carrier-trapped configuration. At the crossing of the two PESs the two configurations have the same energy and, ideally, the Kohn-Sham (KS) level of the trapped carrier reaches the band edge. Near this point the carrier can move to a band-edge state, or to another state that has become lower in energy, and its electronic state changes. We call this change an electronic crossover. Which crossover occurs, and how it can be recognized, has not been discussed in detail. Using hybrid functional calculations, we identify and name four kinds of electronic crossover in defects in sp-bonded semiconductors. In the Si$_\\mathrm{Ga}$ DX center in GaAs the electrons move from the localized DX orbital to a delocalized conduction-band-like state; in the P vacancy in NaP the electron pair of a stretched bond changes from a spin-paired to a spin-polarized state; in the trivacancy V$_3$ in Si the electron moves from a localized orbital to an equivalent orbital; and in Be$_\\mathrm{Ga}$ in GaN the hole moves from a localized polaron to a shallow bound state. Depending on where another state becomes lower in energy than the carrier-trapped state, the crossover occurs before, at or after the CCD crossing. Following the KS level, the orbital and spin densities and the local moments of the carrier-trapped state at every CCD point shows where the crossover begins. The crossing is then read directly, extrapolated from the points before the crossover, or obtained from a spin-restricted or constrained-occupation ($Δ$SCF) calculation. Understanding what happens at the crossing is of fundamental interest and guides the later steps of a capture calculation.",
-      "score": 7,
-      "priority": 1,
-      "highlights": [
-        "semiconductor",
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体、GaN方向，围绕“Electronic crossovers in configuration coordinate diagrams for nonradiative cap…”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体、GaN方向，围绕“Electronic crossovers in configuration coordinate diagrams for nonradiative cap…”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 半导体、GaN.\nWhat to check: 功耗或能效表现.\nContext: Electronic crossovers in configuration coordinate diagrams for nonradiative capture: four point….",
-      "reading_notes": "Focus: 半导体、GaN.\nWhat to check: 功耗或能效表现.\nContext: Electronic crossovers in configuration coordinate diagrams for nonradiative capture: four point…."
     }
   ],
   "errors": [],
   "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
   "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
   "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
-  "generated_at": "2026-12-09T00:30:00+00:00"
+  "generated_at": "2026-12-10T00:30:00+00:00"
 }
