@@ -1,34 +1,33 @@
 {
   "ok": true,
-  "new_count": 8,
+  "new_count": 5,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-10）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 3 篇\n1. [Applied Physics Letters] 1.2 kV vertical V-Groove GaN trench MOSFETs fabrication and characterization\n   关键词：MOSFET, GaN\n   日期：2026-12-07\n   Authors: Enrico Brusaterra, Martin Damian Cuallo, Frank Brunner 等\n   https://doi.org/10.1063/5.0346593\n2. [Applied Physics Letters] True vertical GaN-on-Si diodes enabled by TiN-on-Si buffer\n   关键词：GaN\n   日期：2026-12-07\n   Authors: Fabian Grossmann, Emine Kaynar, Florian Hörich 等\n   https://doi.org/10.1063/5.0323048\n3. [Applied Physics Letters] Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-coupled opti…\n   关键词：interconnect, GaN\n   日期：2026-12-07\n   Authors: Xiaolong Liu, Teng Zhan, Jin Lin 等\n   https://doi.org/10.1063/5.0361408\n4. [Applied Physics Letters] Dual-step oxygen source pulse sequence for defect modification in low-temperature ALD ZnO t…\n   关键词：transistor\n   日期：2026-12-07\n   Authors: Seung-Hun Lee, Ahyun Park, Jihun Ha 等\n   https://doi.org/10.1063/5.0355993\n5. [arXiv] Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Com…\n   日期：2026-12-08\n   Authors: O. Daoudi, J. Pelloux-Prayer, A. Comiti 等\n   https://arxiv.org/abs/2612.13110v1\n6. [Science Advances] Spatial liquid-metal programming in single fibers for junction-free electronic textiles\n   日期：2026-12-11\n   Authors: Xiangyang Qu, Ruozhang Li, Jiale Song 等\n   https://doi.org/10.1126/sciadv.aek3971\n7. [Science Advances] Cyclodextrin-scaffolded covalent organic framework membranes for efficient desalination\n   日期：2026-12-11\n   Authors: Xiaocui Wei, Yanan Liu, Shen Li 等\n   https://doi.org/10.1126/sciadv.aek9997\n8. [arXiv] Evidence for Size-Induced Ferroelectricity in Antiferroelectric DyScO3\n   日期：2026-12-08\n   Authors: Zhiyao Liang, Yi Wang, Hongwei Dai 等\n   https://arxiv.org/abs/2612.12360v1",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-11）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 5 篇；Intel/TSMC 重点 0 篇；GaN 关键词 2 篇\n1. [arXiv] Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A M…\n   关键词：transistor, GaN\n   日期：2026-12-09\n   Authors: Amir Abdolhosseinzadeh, Ali Ghojavand, Cem Sevik 等\n   https://arxiv.org/abs/2612.13954v1\n2. [Applied Physics Letters] Physical mechanisms of threshold voltage instability in p-GaN/AlGaN/GaN HEMTs under MHz-ran…\n   关键词：GaN\n   日期：2026-12-07\n   Authors: Chih-Kang Chang, Jian-Jang Huang\n   https://doi.org/10.1063/5.0350753\n3. [Nature Electronics] Publisher Correction: Solution-processed wafer-scale indium selenide semiconductor thin fil…\n   关键词：semiconductor, wafer\n   日期：2026-12-10\n   https://www.nature.com/articles/s41928-026-01766-2\n4. [Applied Physics Letters] All-dry processing of 3C-SiC nanomechanical string resonators for extreme aspect ratios and…\n   关键词：SiC\n   日期：2026-12-07\n   Authors: Felix David, Philipp Bredol, Yannick S. Klaß 等\n   https://doi.org/10.1063/5.0361059\n5. [arXiv] Observation of superlubric sliding ferroelectricity\n   日期：2026-12-09\n   Authors: Zhen Yang, Lopa Bhatt, Lewis Holland 等\n   https://arxiv.org/abs/2612.13844v1",
   "papers": [
     {
-      "source": "Applied Physics Letters",
-      "uid": "doi:10.1063/5.0346593",
-      "title": "1.2 kV vertical V-Groove GaN trench MOSFETs fabrication and characterization",
-      "url": "https://doi.org/10.1063/5.0346593",
-      "published": "2026-12-07",
+      "source": "arXiv",
+      "uid": "arxiv:2612.13954v1",
+      "title": "Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A Multiscale Phonon Transport Framework",
+      "url": "https://arxiv.org/abs/2612.13954v1",
+      "published": "2026-12-09",
       "authors": [
-        "Enrico Brusaterra",
-        "Martin Damian Cuallo",
-        "Frank Brunner",
-        "Kornelius Tetzner",
-        "Andreas Renkewitz",
-        "Oliver Hilt"
+        "Amir Abdolhosseinzadeh",
+        "Ali Ghojavand",
+        "Cem Sevik",
+        "Milorad V. Milošević",
+        "Nazli Donmezer"
       ],
-      "summary": "In this work, we report on vertical gallium nitride (GaN) trench MOSFETs processed on 2 in. Halide vapour-phase epitaxy-GaN wafers with a V-Groove trench architecture that provides up to 1265 V breakdown voltage and down to 5.58 mΩ cm2 ON-state resistance, resulting in a power figure of merit of 286 MW/cm2. The transistors have been fabricated with and without the gate trench bottom insulation layer and with different Mg concentrations in the channel layer. Dynamic switching transients were measured up to 1000 V OFF-state drain bias. The transistors with the insulated trench show a 20% dynamic ON-state drain–source resistance increase due to high-voltage switching, 3× less than that of the uninsulated transistors. Transient Id–Vg characteristics have been measured under fixed gate bias stress at different temperatures, and the transistors with reduced Mg concentration show a reduced gate bias induced threshold voltage shift with 10× slower threshold voltage shift dynamics. The dominant trap state involved with the threshold voltage shift dynamics for transistors with a highly doped channel has been found to be ionized Mg, while for transistors with reduced channel doping, N vacancies are the dominant trap state. Repeated 700 V/2.1 A dynamic switching was demonstrated on V-Groove trench MOSFETs with 80 mm gate width.",
-      "score": 18,
+      "summary": "Accurate characterization of thermal transport at small scales is becoming increasingly important with the evolution of ever shrinking micro-nano scale devices with increased performance. Traditional Fourier-based models fail to predict heat transport at scales comparable to the phonon mean free path. Kinetic Collective Model (KCM) introduced to model this behaviour has advantages such as incorporating realistic ab-initio-based phonon properties and easy integration to finite element solvers that makes multiscale modeling of complex geometries. This study investigates the performance of KCM in assesment of ballistic-diffusive thermal transport in realistic devices, AlGaN/GaN HEMTs with localized heating. The results of KCM simulations performed with realistic heat generation profile are compared with the results from phonon BTE Finite Volume Discrete Ordinates Method (FVDOM). First, for the validation of KCM solution framework, thickness-dependent thermal conductivity values predicted by this method have been compared with those obtained by an FDTR measurement study from the literature. The ability of KCM to model realistic device behavior was then evaluated by comparing it with FVDOM simulations. Both approaches accurately capture temperature distributions, with FVDOM offering enhanced resolution of directional and non-equilibrium effects, and KCM providing an efficient and reliable description of predominantly diffusive thermal transport. The comparison highlights the importance of selecting appropriate thermal models when studying localized heating and transport in nanoscale devices. Moreover, when temperature-dependent phonon properties are included in the KCM framework, the peak temperature decreases by 9\\%, underscoring the importance of accounting for these effects.",
+      "score": 10,
       "priority": 3,
       "highlights": [
-        "MOSFET",
+        "transistor",
         "GaN"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注MOSFET、GaN方向，围绕“1.2 kV vertical V-Groove GaN trench MOSFETs fabrication and characterization”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注MOSFET、GaN方向，围绕“1.2 kV vertical V-Groove GaN trench MOSFETs fabrication and characterization”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: MOSFET、GaN.\nWhat to check: 接触/互连相关指标.\nContext: 1.2 kV vertical V-Groove GaN trench MOSFETs fabrication and characterization.",
-      "reading_notes": "Focus: MOSFET、GaN.\nWhat to check: 接触/互连相关指标.\nContext: 1.2 kV vertical V-Groove GaN trench MOSFETs fabrication and characterization."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、GaN方向，围绕“Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized …”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、GaN方向，围绕“Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized …”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 晶体管、GaN.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A Multi….",
+      "reading_notes": "Focus: 晶体管、GaN.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A Multi…."
     },
     {
       "source": "Applied Physics Letters",
@@ -112,6 +111,27 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Impact of diamond substrate on bias dependent Joule heating in AlGaN/GaN HEMTs …”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Impact of diamond substrate on bias dependent Joule heating in AlGaN/GaN HEMTs via thermoreflec….",
       "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Impact of diamond substrate on bias dependent Joule heating in AlGaN/GaN HEMTs via thermoreflec…."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0350753",
+      "title": "Physical mechanisms of threshold voltage instability in p-GaN/AlGaN/GaN HEMTs under MHz-range switching",
+      "url": "https://doi.org/10.1063/5.0350753",
+      "published": "2026-12-07",
+      "authors": [
+        "Chih-Kang Chang",
+        "Jian-Jang Huang"
+      ],
+      "summary": "In this work, the physical mechanisms governing threshold voltage (Vth) instability under high-frequency switching (up to 1 MHz) in p-GaN/AlGaN/GaN high-electron-mobility transistors are investigated by analyzing the post-stress recovery transients. The 1-h recovery was tracked after various dynamic stress conditions, including varying frequencies (100 kHz–1 MHz) and independently controlled on (TON) and off (TOFF) durations. Analysis of the Vth shift recovery transients using bi-exponential fitting attributes the total Vth shift to two distinct mechanisms: the hole-deficiency effect in the p-GaN layer and AlGaN barrier electron trapping. At higher switching frequencies, a shortened TON restricts hole refilling, thereby increasing the Vth shift. However, the stronger internal electric field induced by the severe hole deficiency also enhances the hole replenishment and electron detrapping rates, accelerating the Vth recovery.",
+      "score": 11,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Physical mechanisms of threshold voltage instability in p-GaN/AlGaN/GaN HEMTs u…”展开。摘要显示，文章重点涉及机理分析或模型解释，建议阅读时优先查看性能提升、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Physical mechanisms of threshold voltage instability in p-GaN/AlGaN/GaN HEMTs u…”展开。摘要显示，文章重点涉及机理分析或模型解释，建议阅读时优先查看性能提升、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Physical mechanisms of threshold voltage instability in p-GaN/AlGaN/GaN HEMTs under MHz-range s….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Physical mechanisms of threshold voltage instability in p-GaN/AlGaN/GaN HEMTs under MHz-range s…."
     },
     {
       "source": "Applied Physics Letters",
@@ -200,34 +220,11 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Dual-step oxygen source pulse sequence for defect modification in low-temperatu…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: 晶体管.\nWhat to check: 性能提升.\nContext: Dual-step oxygen source pulse sequence for defect modification in low-temperature ALD ZnO thin-….",
       "reading_notes": "Focus: 晶体管.\nWhat to check: 性能提升.\nContext: Dual-step oxygen source pulse sequence for defect modification in low-temperature ALD ZnO thin-…."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.09867v1",
-      "title": "TCAD Modeling of FinFET-based Silicon Hole Qubits",
-      "url": "https://arxiv.org/abs/2612.09867v1",
-      "published": "2026-12-07",
-      "authors": [
-        "Saurabh Sant",
-        "Qian Ding",
-        "Andreas Schenk",
-        "Mathieu Luisier"
-      ],
-      "summary": "The Silicon CMOS technology provides a viable pathway for the large scale integration (LSI) of qubits, which is necessary to develop practical quantum computers. Hole spin qubits in gate-controlled quantum dots (QDs) and operating at ultra-low-temperature (1 K) are among the most promising candidates for that. To support the on-going experimental effort, we have developed a suite of TCAD models capable of mimicking the discrete charging and current transport behavior of quantum dots at 1 K within a classical drift-diffusion environment. These models have been implemented in a commercial tool through the C++ physical model interface (PMI) it offers. The effectiveness of our approach is demonstrated with a previously reported two-qubit 5-gate FinFET device. Simulations show that our TCAD models can reproduce the step-like charging behavior of the QDs as well as the current peaks observed at the onset of the charging step. Additionally, we present a post-processing method to calculate the Rabi frequency from the AC E-field response of the device considered. The calculated Rabi frequency turns out to be 60 MHz, in close agreement with the measured range of 30 to 40 MHz, thus validating our approach. In this way, our models enable realistic performance analysis of hole spin qubit device operations, paving the way for multi-qubit large-scale systems.",
-      "score": 8,
-      "priority": 1,
-      "highlights": [
-        "FinFET"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注FinFET方向，围绕“TCAD Modeling of FinFET-based Silicon Hole Qubits”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注FinFET方向，围绕“TCAD Modeling of FinFET-based Silicon Hole Qubits”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: FinFET.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: TCAD Modeling of FinFET-based Silicon Hole Qubits.",
-      "reading_notes": "Focus: FinFET.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: TCAD Modeling of FinFET-based Silicon Hole Qubits."
     }
   ],
   "errors": [],
   "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
   "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
   "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
-  "generated_at": "2026-12-10T00:30:00+00:00"
+  "generated_at": "2026-12-11T00:30:00+00:00"
 }
