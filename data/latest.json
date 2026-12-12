@@ -1,9 +1,28 @@
 {
   "ok": true,
-  "new_count": 5,
+  "new_count": 6,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-11）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 5 篇；Intel/TSMC 重点 0 篇；GaN 关键词 2 篇\n1. [arXiv] Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A M…\n   关键词：transistor, GaN\n   日期：2026-12-09\n   Authors: Amir Abdolhosseinzadeh, Ali Ghojavand, Cem Sevik 等\n   https://arxiv.org/abs/2612.13954v1\n2. [Applied Physics Letters] Physical mechanisms of threshold voltage instability in p-GaN/AlGaN/GaN HEMTs under MHz-ran…\n   关键词：GaN\n   日期：2026-12-07\n   Authors: Chih-Kang Chang, Jian-Jang Huang\n   https://doi.org/10.1063/5.0350753\n3. [Nature Electronics] Publisher Correction: Solution-processed wafer-scale indium selenide semiconductor thin fil…\n   关键词：semiconductor, wafer\n   日期：2026-12-10\n   https://www.nature.com/articles/s41928-026-01766-2\n4. [Applied Physics Letters] All-dry processing of 3C-SiC nanomechanical string resonators for extreme aspect ratios and…\n   关键词：SiC\n   日期：2026-12-07\n   Authors: Felix David, Philipp Bredol, Yannick S. Klaß 等\n   https://doi.org/10.1063/5.0361059\n5. [arXiv] Observation of superlubric sliding ferroelectricity\n   日期：2026-12-09\n   Authors: Zhen Yang, Lopa Bhatt, Lewis Holland 等\n   https://arxiv.org/abs/2612.13844v1",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-12）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 6 篇；Intel/TSMC 重点 1 篇；GaN 关键词 0 篇\n1. ⭐ [Nature Electronics] TSMC’s A14 platform extends scaling beyond the transistor level\n   关键词：TSMC, transistor\n   日期：2026-12-11\n   https://www.nature.com/articles/s41928-026-01754-6\n2. [Nature Electronics] Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transistors\n   关键词：transistor, GAA, dielectric\n   日期：2026-12-11\n   https://www.nature.com/articles/s41928-026-01762-6\n3. [Nature Electronics] Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide tran…\n   关键词：transistor\n   日期：2026-12-11\n   https://www.nature.com/articles/s41928-026-01770-6\n4. [arXiv] Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor\n   关键词：semiconductor\n   日期：2026-12-10\n   Authors: Michael D. Randle, Omar Concepción, Patrick Zellekens 等\n   https://arxiv.org/abs/2612.16474v1\n5. [arXiv] Metallic Thermoelectrics: Scattering back to the metal age\n   日期：2026-12-11\n   Authors: Andrej Pustogow, Fabian Garmroudi\n   https://arxiv.org/abs/2612.17268v1\n6. [arXiv] Experimental Bias-tunable Thermal Rectification in an Al/Mo/n-Si Schottky Heterostructure\n   日期：2026-12-10\n   Authors: Ali Sarikhani, Gregory E. Hilmas, David W. Lipke 等\n   https://arxiv.org/abs/2612.16164v1",
   "papers": [
+    {
+      "source": "Nature Electronics",
+      "uid": "Nature Electronics:10.1038/s41928-026-01754-6",
+      "title": "TSMC’s A14 platform extends scaling beyond the transistor level",
+      "url": "https://www.nature.com/articles/s41928-026-01754-6",
+      "published": "2026-12-11",
+      "authors": [],
+      "summary": "Nature Electronics, Published online: 11 December 2026; doi:10.1038/s41928-026-01754-6 The A14 platform, which is the successor to the company’s 2-nm technology, combines advances in nanosheet transistors, circuit layout and interconnects to improve logic and memory density, and highlights how controlling the electrical penalties of dimensional scaling has become central to further progress in CMOS technology.",
+      "score": 25,
+      "priority": 3,
+      "highlights": [
+        "TSMC",
+        "transistor"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“TSMC’s A14 platform extends scaling beyond the transistor level”展开。摘要显示，文章重点涉及电学/光学表征与测试结果，建议阅读时优先查看性能提升、先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“TSMC’s A14 platform extends scaling beyond the transistor level”展开。摘要显示，文章重点涉及电学/光学表征与测试结果，建议阅读时优先查看性能提升、先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 晶体管.\nWhat to check: 性能提升、先进尺度下的可扩展性、接触/互连相关指标.\nContext: TSMC’s A14 platform extends scaling beyond the transistor level.",
+      "reading_notes": "Focus: 晶体管.\nWhat to check: 性能提升、先进尺度下的可扩展性、接触/互连相关指标.\nContext: TSMC’s A14 platform extends scaling beyond the transistor level."
+    },
     {
       "source": "arXiv",
       "uid": "arxiv:2612.13954v1",
@@ -28,6 +47,26 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、GaN方向，围绕“Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized …”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: 晶体管、GaN.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A Multi….",
       "reading_notes": "Focus: 晶体管、GaN.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A Multi…."
+    },
+    {
+      "source": "Nature Electronics",
+      "uid": "Nature Electronics:10.1038/s41928-026-01762-6",
+      "title": "Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transistors",
+      "url": "https://www.nature.com/articles/s41928-026-01762-6",
+      "published": "2026-12-11",
+      "authors": [],
+      "summary": "Nature Electronics, Published online: 11 December 2026; doi:10.1038/s41928-026-01762-6 Interfacing MoS 2 with oxide dielectrics in gate-all-around transistors",
+      "score": 16,
+      "priority": 2,
+      "highlights": [
+        "transistor",
+        "GAA",
+        "dielectric"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、GAA / 全环栅、介电材料方向，围绕“Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transisto…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、GAA / 全环栅、介电材料方向，围绕“Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transisto…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 晶体管、GAA / 全环栅、介电材料.\nWhat to check: 先进尺度下的可扩展性.\nContext: Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transistors.",
+      "reading_notes": "Focus: 晶体管、GAA / 全环栅、介电材料.\nWhat to check: 先进尺度下的可扩展性.\nContext: Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transistors."
     },
     {
       "source": "Applied Physics Letters",
@@ -162,69 +201,11 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Atomistic mechanisms of temperature-dependent ion track formation in gallium ni…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: GaN.\nWhat to check: 可靠性与稳定性.\nContext: Atomistic mechanisms of temperature-dependent ion track formation in gallium nitride under swif….",
       "reading_notes": "Focus: GaN.\nWhat to check: 可靠性与稳定性.\nContext: Atomistic mechanisms of temperature-dependent ion track formation in gallium nitride under swif…."
-    },
-    {
-      "source": "Applied Physics Letters",
-      "uid": "doi:10.1063/5.0361408",
-      "title": "Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-coupled optical interconnects",
-      "url": "https://doi.org/10.1063/5.0361408",
-      "published": "2026-12-07",
-      "authors": [
-        "Xiaolong Liu",
-        "Teng Zhan",
-        "Jin Lin",
-        "Ruoxing Wang",
-        "Yiyun Zhang",
-        "Hua Yang",
-        "Zhengkai Jia",
-        "Jiahui Hu",
-        "Junxi Wang",
-        "Jinmin Li",
-        "Xiaoyan Yi"
-      ],
-      "summary": "Massively parallel GaN micro-LED arrays promise high-density optical interconnects; however, traditional LED chips suffer from intrinsic Lambertian emission with excessive divergence, causing severe inter-channel optical crosstalk and limiting integration density. In this study, we demonstrate optical interconnect coupling between 7-channel microscale resonant-cavity LED (micro-RCLED) arrays and 7-core optic bundles. Each micro-RCLED cell has an emission-scale diameter of 50 μm and integrates a dual Fabry–Pérot cavity formed by top and bottom distributed Bragg reflectors (DBRs) on a GaN/InGaN quantum-well-based epitaxial platform. By tailoring the DBR reflectance and cavity length, the resonant cavity reinforces on-axis vertical modes while suppressing off-axis spontaneous emission. In this structure, the far-field divergence angle narrows from over 135° to less than 110° at applied current densities of 30–50 A/cm2. At 30 A/cm2, the spectral-emitting peak wavelength and full width at half maximum are 450.4 and 14.34 nm, respectively. Optical-field simulations and multi-core fiber coupling measurements show that the dual-DBR configuration delays the onset of crosstalk and extends the minimum crosstalk-free spacing from 38.38 to 67.76 μm. Quantitative characterization further verifies that illuminating the central channel induces optical power crosstalk of −12.29 to −22.82 dB in the remaining six channels, whereas activating an edge channel results in power crosstalk of −21.02 to −33.53 dB. This demonstrates that the power crosstalk performance consistently surpasses that of the traditional reference. These results substantiate that the dual-resonant-cavity design effectively mitigates optical crosstalk and enhances coupling efficiency, establishing micro-RCLEDs as a promising low-crosstalk transmitter for next-generation high-density optical interconnection systems.",
-      "score": 13,
-      "priority": 1,
-      "highlights": [
-        "interconnect",
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注互连、GaN方向，围绕“Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、效率/耦合表现、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注互连、GaN方向，围绕“Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、效率/耦合表现、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 互连、GaN.\nWhat to check: 性能提升、效率/耦合表现、接触/互连相关指标.\nContext: Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-coupled optical ….",
-      "reading_notes": "Focus: 互连、GaN.\nWhat to check: 性能提升、效率/耦合表现、接触/互连相关指标.\nContext: Low-crosstalk resonant-cavity structured micro-LED arrays for multi-core fiber-coupled optical …."
-    },
-    {
-      "source": "Applied Physics Letters",
-      "uid": "doi:10.1063/5.0355993",
-      "title": "Dual-step oxygen source pulse sequence for defect modification in low-temperature ALD ZnO thin-film transistors",
-      "url": "https://doi.org/10.1063/5.0355993",
-      "published": "2026-12-07",
-      "authors": [
-        "Seung-Hun Lee",
-        "Ahyun Park",
-        "Jihun Ha",
-        "Jae Woong Lee",
-        "Hae-In Hwang",
-        "Sungkyun Park",
-        "Chanyong Hwang",
-        "Jeong Hwan Kim"
-      ],
-      "summary": "Precise control of point defects and residual impurities in atomic layer deposition (ALD) grown oxide semiconductors is critical for optimizing the electrical characteristics of thin-film transistors (TFTs). However, conventional ALD processes using a single oxygen source suffer from an intrinsic trade-off between film growth and defect suppression under low-temperature conditions. Here, a dual-step oxygen source pulse sequence ALD strategy is introduced, in which water and ozone are sequentially pulsed within a single cycle to modulate the oxygen-related defect (OD) component and suppress carbon-related residuals in ZnO thin films grown at 120 °C. The water-based process affords a high growth rate but retains a relatively high OD contribution, whereas the ozone-based process suppresses OD formation while leaving carbon residues that degrade device performance. The dual-step sequence overcomes this trade-off by combining efficient surface reactions with enhanced removal of residual ligands and carbon byproducts. In particular, the water–ozone (WO) sequence achieves the most favorable balance among growth, densification, and defect modification. Relative to the water single-step process, WO-ZnO TFTs exhibit an ∼100% increase in saturation mobility (2.58–5.16 cm2/V s), with ∼59% reductions in subthreshold swing (1.53–0.63 V/dec) and ∼66% reductions in hysteresis window (2.70–0.93 V @1 nA). These findings establish that oxygen source pulse sequence, not oxygen source selection alone, governs defect chemistry in ALD oxide semiconductors, offering a new strategy for high-performance electronics.",
-      "score": 11,
-      "priority": 1,
-      "highlights": [
-        "transistor"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Dual-step oxygen source pulse sequence for defect modification in low-temperatu…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Dual-step oxygen source pulse sequence for defect modification in low-temperatu…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 晶体管.\nWhat to check: 性能提升.\nContext: Dual-step oxygen source pulse sequence for defect modification in low-temperature ALD ZnO thin-….",
-      "reading_notes": "Focus: 晶体管.\nWhat to check: 性能提升.\nContext: Dual-step oxygen source pulse sequence for defect modification in low-temperature ALD ZnO thin-…."
     }
   ],
   "errors": [],
   "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
   "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
   "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
-  "generated_at": "2026-12-11T00:30:00+00:00"
+  "generated_at": "2026-12-12T00:30:00+00:00"
 }
