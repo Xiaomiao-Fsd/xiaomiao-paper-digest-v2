@@ -2,7 +2,7 @@
   "ok": true,
   "new_count": 0,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-13）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 1 篇；GaN 关键词 6 篇\n1. ⭐ [Nature Electronics] TSMC’s A14 platform extends scaling beyond the transistor level\n   关键词：TSMC, transistor\n   日期：2026-12-11\n   https://www.nature.com/articles/s41928-026-01754-6\n2. [arXiv] Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A M…\n   关键词：transistor, GaN\n   日期：2026-12-09\n   Authors: Amir Abdolhosseinzadeh, Ali Ghojavand, Cem Sevik 等\n   https://arxiv.org/abs/2612.13954v1\n3. [Nature Electronics] Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transistors\n   关键词：transistor, GAA, dielectric\n   日期：2026-12-11\n   https://www.nature.com/articles/s41928-026-01762-6\n4. [Applied Physics Letters] True vertical GaN-on-Si diodes enabled by TiN-on-Si buffer\n   关键词：GaN\n   日期：2026-12-07\n   Authors: Fabian Grossmann, Emine Kaynar, Florian Hörich 等\n   https://doi.org/10.1063/5.0323048\n5. [Applied Physics Letters] Ultrathin-barrier tunneling injection enables stable on-resistance from cryogenic to room t…\n   关键词：GaN\n   日期：2026-12-07\n   Authors: Wenwei Zhi, Sen Huang, Qimeng Jiang 等\n   https://doi.org/10.1063/5.0358938\n6. [Applied Physics Letters] Impact of diamond substrate on bias dependent Joule heating in AlGaN/GaN HEMTs via thermore…\n   关键词：GaN\n   日期：2026-12-07\n   Authors: F. Vasquez-Aza, J. S. Lundh, D. A. Francis 等\n   https://doi.org/10.1063/5.0354010\n7. [Applied Physics Letters] Physical mechanisms of threshold voltage instability in p-GaN/AlGaN/GaN HEMTs under MHz-ran…\n   关键词：GaN\n   日期：2026-12-07\n   Authors: Chih-Kang Chang, Jian-Jang Huang\n   https://doi.org/10.1063/5.0350753\n8. [Applied Physics Letters] Atomistic mechanisms of temperature-dependent ion track formation in gallium nitride under …\n   关键词：GaN\n   日期：2026-12-07\n   Authors: Jiayu Liang, Shaowei He, Wenlong Liao 等\n   https://doi.org/10.1063/5.0349229",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-14）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 1 篇；GaN 关键词 2 篇\n1. ⭐ [Nature Electronics] TSMC’s A14 platform extends scaling beyond the transistor level\n   关键词：TSMC, transistor\n   日期：2026-12-11\n   https://www.nature.com/articles/s41928-026-01754-6\n2. [arXiv] Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A M…\n   关键词：transistor, GaN\n   日期：2026-12-09\n   Authors: Amir Abdolhosseinzadeh, Ali Ghojavand, Cem Sevik 等\n   https://arxiv.org/abs/2612.13954v1\n3. [Nature Electronics] Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transistors\n   关键词：transistor, GAA, dielectric\n   日期：2026-12-11\n   https://www.nature.com/articles/s41928-026-01762-6\n4. [Nature Electronics] Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide tran…\n   关键词：transistor\n   日期：2026-12-11\n   https://www.nature.com/articles/s41928-026-01770-6\n5. [arXiv] A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Real-World Opt…\n   关键词：CMOS\n   日期：2026-12-07\n   Authors: Yihan He, Shuhan Yang, Yingna Huang 等\n   https://arxiv.org/abs/2612.10587v1\n6. [arXiv] Quasi-Static Approach to Solid-Solid Nucleation\n   关键词：GaN\n   日期：2026-12-07\n   Authors: Weijian Jiang, Hongyu Yu, Wan-Jian Yin\n   https://arxiv.org/abs/2612.10209v1\n7. [arXiv] Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Com…\n   日期：2026-12-08\n   Authors: O. Daoudi, J. Pelloux-Prayer, A. Comiti 等\n   https://arxiv.org/abs/2612.13110v1\n8. [Nature Electronics] Publisher Correction: Solution-processed wafer-scale indium selenide semiconductor thin fil…\n   关键词：semiconductor, wafer\n   日期：2026-12-10\n   https://www.nature.com/articles/s41928-026-01766-2",
   "papers": [
     {
       "source": "Nature Electronics",
@@ -69,143 +69,120 @@
       "reading_notes": "Focus: 晶体管、GAA / 全环栅、介电材料.\nWhat to check: 先进尺度下的可扩展性.\nContext: Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transistors."
     },
     {
-      "source": "Applied Physics Letters",
-      "uid": "doi:10.1063/5.0323048",
-      "title": "True vertical GaN-on-Si diodes enabled by TiN-on-Si buffer",
-      "url": "https://doi.org/10.1063/5.0323048",
-      "published": "2026-12-07",
-      "authors": [
-        "Fabian Grossmann",
-        "Emine Kaynar",
-        "Florian Hörich",
-        "Matthias Wieneke",
-        "Jürgen Bläsing",
-        "Anja Dempewolf",
-        "Jürgen Christen",
-        "André Strittmatter",
-        "Armin Dadgar"
-      ],
-      "summary": "GaN-on-Si devices play a key role in low-cost, high-power, and high-efficiency GaN electronics. Commonly, AlGaN/GaN high electron mobility transistors are realized with lateral device layouts, as vertical device geometries are performance-limited due to an insulating Al(Ga)N buffer layer structure required to grow high-quality GaN on Si. The lack of a highly conducting vertical layer structure demands for sophisticated post-growth processing technologies such as wafer bonding and selective substrate removal in order to facilitate vertical GaN device layouts. Here, we present a novel approach for vertical GaN device growth relying on conducting titanium-nitride (111) buffer layers directly grown on n-Si (111) surfaces, enabling high-quality GaN growth. This is realized by a hybrid growth approach combining reactive sputter epitaxy of TiN with GaN growth by metalorganic vapor phase epitaxy. We further demonstrate rectifying behavior of true vertical GaN-on-Si p–n diodes featuring simple front- and backside contact electrodes. Diodes with an 830 nm thick GaN layer exhibit series resistances of around 15 mΩ cm2.",
-      "score": 14,
-      "priority": 2,
-      "highlights": [
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“True vertical GaN-on-Si diodes enabled by TiN-on-Si buffer”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、效率/耦合表现、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“True vertical GaN-on-Si diodes enabled by TiN-on-Si buffer”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、效率/耦合表现、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现、接触/互连相关指标.\nContext: True vertical GaN-on-Si diodes enabled by TiN-on-Si buffer.",
-      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现、接触/互连相关指标.\nContext: True vertical GaN-on-Si diodes enabled by TiN-on-Si buffer."
-    },
-    {
-      "source": "Applied Physics Letters",
-      "uid": "doi:10.1063/5.0358938",
-      "title": "Ultrathin-barrier tunneling injection enables stable on-resistance from cryogenic to room temperature in enhancement-mode GaN MIS-HEMTs",
-      "url": "https://doi.org/10.1063/5.0358938",
-      "published": "2026-12-07",
-      "authors": [
-        "Wenwei Zhi",
-        "Sen Huang",
-        "Qimeng Jiang",
-        "Mingyan Wang",
-        "Xinhua Wang",
-        "Xinguo Gao",
-        "Baikai Zhang",
-        "Yi Pei",
-        "Ke Wei",
-        "Xinyu Liu"
-      ],
-      "summary": "Cryogenic gallium nitride (GaN) electronics require stable and predictable on-resistance (RON), whereas conventional channel-dominated GaN high-electron-mobility transistors (HEMTs) often exhibit pronounced temperature-dependent conduction. Here, we demonstrate an enhancement-mode (E-mode) GaN metal–insulator–semiconductor HEMT featuring an n+-GaN/ultrathin-AlGaN/AlN tunneling-injection structure with highly stable RON. The ultrathin graded AlGaN barrier enables field-assisted direct tunneling of carriers from the n+-GaN region into the GaN channel, forming a weakly temperature-dependent carrier-injection path that suppresses the temperature dependence of RON. The device exhibits normally-off operation with VTH ∼0.5 V and an ION/IOFF ratio of ∼108. The RON variation is less than 3% over 10–250 K and approximately 8% over 10–300 K. This tunneling-injection strategy provides a route to a stable RON in cryogenic GaN electronics.",
-      "score": 13,
-      "priority": 2,
-      "highlights": [
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Ultrathin-barrier tunneling injection enables stable on-resistance from cryogen…”展开。摘要显示，文章重点涉及器件结构与设计思路，建议阅读时优先查看性能提升、可靠性与稳定性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Ultrathin-barrier tunneling injection enables stable on-resistance from cryogen…”展开。摘要显示，文章重点涉及器件结构与设计思路，建议阅读时优先查看性能提升、可靠性与稳定性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、可靠性与稳定性、接触/互连相关指标.\nContext: Ultrathin-barrier tunneling injection enables stable on-resistance from cryogenic to room tempe….",
-      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、可靠性与稳定性、接触/互连相关指标.\nContext: Ultrathin-barrier tunneling injection enables stable on-resistance from cryogenic to room tempe…."
-    },
-    {
-      "source": "Applied Physics Letters",
-      "uid": "doi:10.1063/5.0354010",
-      "title": "Impact of diamond substrate on bias dependent Joule heating in AlGaN/GaN HEMTs via thermoreflectance imaging",
-      "url": "https://doi.org/10.1063/5.0354010",
-      "published": "2026-12-07",
-      "authors": [
-        "F. Vasquez-Aza",
-        "J. S. Lundh",
-        "D. A. Francis",
-        "Ethan A. Scott",
-        "Patrick E. Hopkins",
-        "M. J. Tadjer",
-        "G. Pavlidis"
-      ],
-      "summary": "As GaN-based transistors are pushed toward higher powers, the efficient removal of heat becomes the fundamental bottleneck for device miniaturization. Previous studies have demonstrated the superior thermal performance of diamond substrates (4× greater than SiC) when integrated in AlGaN/GaN high electron mobility transistors (HEMTs). The thermal resistance, however, is typically benchmarked under a fully open channel bias, which does not always correspond to the true heating profile. This study leverages wide-field thermoreflectance imaging to experimentally quantify the thermal resistance of GaN HEMTs on SiC and diamond substrates. In contrast to single point measurements, thermoreflectance enables thermal mapping of the entire channel to directly locate and quantify the peak temperature. While the GaN-on-diamond HEMT remains superior under all biasing modes, the thermal advantage is attenuated by ≈10 points when transitioning from an open channel (90% of ID,Sat) to partial pinch-off (30% of ID,Sat). The results demonstrate that the substrate thermal conductivity has less impact on the thermal resistance when the heat source is confined and causes the peak temperature to significantly increase. Furthermore, the thermoreflectance results are compared to gate resistance thermometry and reveal that the gate temperature can underpredict the peak temperature by 79.4% under partial pinch-off (due to a lateral shift in the hotspot). The discrepancy between the peak temperature and gate metal can further exacerbate the benchmarking of the device's transient thermal performance. Overall, thermoreflectance imaging offers excellent spatial resolution to detect changes in the Joule heating profile of GaN HEMTs when biased under extreme fields.",
-      "score": 13,
-      "priority": 2,
-      "highlights": [
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Impact of diamond substrate on bias dependent Joule heating in AlGaN/GaN HEMTs …”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Impact of diamond substrate on bias dependent Joule heating in AlGaN/GaN HEMTs …”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Impact of diamond substrate on bias dependent Joule heating in AlGaN/GaN HEMTs via thermoreflec….",
-      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Impact of diamond substrate on bias dependent Joule heating in AlGaN/GaN HEMTs via thermoreflec…."
-    },
-    {
-      "source": "Applied Physics Letters",
-      "uid": "doi:10.1063/5.0350753",
-      "title": "Physical mechanisms of threshold voltage instability in p-GaN/AlGaN/GaN HEMTs under MHz-range switching",
-      "url": "https://doi.org/10.1063/5.0350753",
-      "published": "2026-12-07",
-      "authors": [
-        "Chih-Kang Chang",
-        "Jian-Jang Huang"
-      ],
-      "summary": "In this work, the physical mechanisms governing threshold voltage (Vth) instability under high-frequency switching (up to 1 MHz) in p-GaN/AlGaN/GaN high-electron-mobility transistors are investigated by analyzing the post-stress recovery transients. The 1-h recovery was tracked after various dynamic stress conditions, including varying frequencies (100 kHz–1 MHz) and independently controlled on (TON) and off (TOFF) durations. Analysis of the Vth shift recovery transients using bi-exponential fitting attributes the total Vth shift to two distinct mechanisms: the hole-deficiency effect in the p-GaN layer and AlGaN barrier electron trapping. At higher switching frequencies, a shortened TON restricts hole refilling, thereby increasing the Vth shift. However, the stronger internal electric field induced by the severe hole deficiency also enhances the hole replenishment and electron detrapping rates, accelerating the Vth recovery.",
-      "score": 11,
-      "priority": 2,
-      "highlights": [
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Physical mechanisms of threshold voltage instability in p-GaN/AlGaN/GaN HEMTs u…”展开。摘要显示，文章重点涉及机理分析或模型解释，建议阅读时优先查看性能提升、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Physical mechanisms of threshold voltage instability in p-GaN/AlGaN/GaN HEMTs u…”展开。摘要显示，文章重点涉及机理分析或模型解释，建议阅读时优先查看性能提升、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Physical mechanisms of threshold voltage instability in p-GaN/AlGaN/GaN HEMTs under MHz-range s….",
-      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Physical mechanisms of threshold voltage instability in p-GaN/AlGaN/GaN HEMTs under MHz-range s…."
-    },
-    {
-      "source": "Applied Physics Letters",
-      "uid": "doi:10.1063/5.0349229",
-      "title": "Atomistic mechanisms of temperature-dependent ion track formation in gallium nitride under swift heavy ion irradiation",
-      "url": "https://doi.org/10.1063/5.0349229",
-      "published": "2026-12-07",
-      "authors": [
-        "Jiayu Liang",
-        "Shaowei He",
-        "Wenlong Liao",
-        "Tan Shi",
-        "Hang Zang",
-        "Yonghong Li",
-        "Xiaojun Fu",
-        "Chuanjian Yao",
-        "Huan He",
-        "Jianan Wei",
-        "Chaohui He"
-      ],
-      "summary": "The radiation tolerance of gallium nitride under extreme conditions is critical for its deployment in next-generation electronic and optoelectronic devices, yet the microscopic mechanisms governing swift-heavy-ion-induced damage at elevated temperatures remain poorly understood. Therefore, this study employs a coupled multiscale approach to resolve the entire processes of ion track generation induced by swift heavy ion irradiation across a wide temperature range. A temperature-driven morphological transition of ion tracks, evolving from discontinuous segments to continuous tracks composed of discrete nanobubbles, and ultimately to fully continuous channels, is observed. Under lower electronic stopping loss of 430 MeV Kr irradiation, increasing temperature expands the retained amorphous core radius and promotes nanobubble formation. For higher electronic stopping conditions of 1171 MeV Ta irradiation, continuous ion tracks consisting of discontinuous nanobubbles (∼1.5 nm radius) emerge already at 300 K, followed by a thermally activated transition into continuous channels with further radial expansion. At the atomic scale, SHI irradiation induces decomposition of wurtzite GaN into Ga clusters and N2 molecules along the ion trajectory, with Ga-rich regions and recrystallized wurtzite phases accumulating near bubble interfaces, while N2 preferentially segregates within bubble cores. Additionally, zinc blende nanodomains nucleate around ion tracks and spatially coincide with radiation-induced dislocation networks, particularly screw dislocations. This structural overlap is hypothesized to provide a microstructural basis for localized electrical instability and macroscopic single-event burnout susceptibility. These findings establish a comprehensive atomistic picture of temperature-dependent track evolution in GaN, offering critical insights into radiation-induced structural degradation in GaN devices.",
+      "source": "Nature Electronics",
+      "uid": "Nature Electronics:10.1038/s41928-026-01770-6",
+      "title": "Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transistors using metallic layered Nb<sub>0.3</sub>W<sub>0.7</sub>Se<sub>2</sub>",
+      "url": "https://www.nature.com/articles/s41928-026-01770-6",
+      "published": "2026-12-11",
+      "authors": [],
+      "summary": "Nature Electronics, Published online: 11 December 2026; doi:10.1038/s41928-026-01770-6 Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transistors using metallic layered Nb 0.3 W 0.7 Se 2",
       "score": 8,
-      "priority": 2,
+      "priority": 1,
+      "highlights": [
+        "transistor"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Publisher Correction: Low-resistance contacts for p-type monolayer tungsten dis…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Publisher Correction: Low-resistance contacts for p-type monolayer tungsten dis…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 晶体管.\nWhat to check: 接触/互连相关指标.\nContext: Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transist….",
+      "reading_notes": "Focus: 晶体管.\nWhat to check: 接触/互连相关指标.\nContext: Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transist…."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.10587v1",
+      "title": "A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Real-World Optimization in Computational Biology",
+      "url": "https://arxiv.org/abs/2612.10587v1",
+      "published": "2026-12-07",
+      "authors": [
+        "Yihan He",
+        "Shuhan Yang",
+        "Yingna Huang",
+        "Chao Fang",
+        "Youwei Bao",
+        "Xiao Gong",
+        "Jerald Yoo",
+        "Hyunsoo Yang",
+        "Gengchiau Liang"
+      ],
+      "summary": "Probabilistic computing based on stochastic nanodevices has emerged as a promising approach for solving complex combinatorial optimization problems by exploiting intrinsic physical randomness. However, experimental probabilistic Ising machines (PIMs) have predominantly been validated using synthetic benchmarks, leaving their capability for solving real-world optimization problems largely unexplored. Here, we demonstrate a programmable spin-transfer-torque magnetic tunnel junction (STT-MTJ)-based PIM for hardware acceleration of RNA secondary-structure (RNA-SS) prediction. We formulate RNA-SS folding as a maximum-weight independent set problem using a stem-graph representation and directly implement it on an FPGA-controlled STT-MTJ PIM, where intrinsic stochastic magnetization switching enables probabilistic exploration of the energy landscape. The system experimentally solves a short RNA folding instance with exhaustive ground?state verification and predicts the secondary structure of a 73-nucleotide alanine tRNA with 37 candidate vertices at a dynamic power consumption of 0.2W. The predicted structure fully agrees with the reference structure from RNA 2D Templates, successfully reproducing the characteristic cloverleaf architecture of tRNA. This work establishes a direct link between physical probabilistic computing and biologically meaningful optimization, highlightng the potential of STT-MTJ-based PIMs as scalable hardware platforms for solving real-world interdisciplinary scientific problems.",
+      "score": 5,
+      "priority": 1,
+      "highlights": [
+        "CMOS"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS方向，围绕“A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Re…”展开。摘要显示，文章重点涉及器件结构与设计思路，建议阅读时优先查看功耗或能效表现、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS方向，围绕“A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Re…”展开。摘要显示，文章重点涉及器件结构与设计思路，建议阅读时优先查看功耗或能效表现、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: CMOS.\nWhat to check: 功耗或能效表现、与既有工艺平台的集成价值.\nContext: A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Real-World Optimiz….",
+      "reading_notes": "Focus: CMOS.\nWhat to check: 功耗或能效表现、与既有工艺平台的集成价值.\nContext: A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Real-World Optimiz…."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.10209v1",
+      "title": "Quasi-Static Approach to Solid-Solid Nucleation",
+      "url": "https://arxiv.org/abs/2612.10209v1",
+      "published": "2026-12-07",
+      "authors": [
+        "Weijian Jiang",
+        "Hongyu Yu",
+        "Wan-Jian Yin"
+      ],
+      "summary": "Resolving atomic-scale nucleation in solid-solid phase transitions is a formidable challenge that typically relies on computationally expensive dynamical simulations. Here, we introduce an efficient quasi-static approach that extends classical nucleation theory by explicitly incorporating both the concerted energy barrier at the nucleus core and the interfacial strain energy. Our framework accurately predicts critical sizes, nucleation barriers, and transition pathways for benchmark systems like GaN and NaCl, achieving remarkable agreement with metadynamics while being three orders of magnitude more computationally efficient. By applying an adiabatic spin-lattice method to the martensitic transformation in iron, we discover new near-Kurdjumov-Sachs (K-S) mechanisms with lower barriers that closely align with experimental orientation relationships. This work establishes an efficient approach for resolving atomic-level mechanisms in solid-solid nucleation without relying on enhanced-sampling dynamical simulations for mechanism identification.",
+      "score": 4,
+      "priority": 1,
       "highlights": [
         "GaN"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Atomistic mechanisms of temperature-dependent ion track formation in gallium ni…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Atomistic mechanisms of temperature-dependent ion track formation in gallium ni…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 可靠性与稳定性.\nContext: Atomistic mechanisms of temperature-dependent ion track formation in gallium nitride under swif….",
-      "reading_notes": "Focus: GaN.\nWhat to check: 可靠性与稳定性.\nContext: Atomistic mechanisms of temperature-dependent ion track formation in gallium nitride under swif…."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Quasi-Static Approach to Solid-Solid Nucleation”展开。摘要显示，文章重点涉及机理分析或模型解释，建议阅读时优先查看性能提升、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Quasi-Static Approach to Solid-Solid Nucleation”展开。摘要显示，文章重点涉及机理分析或模型解释，建议阅读时优先查看性能提升、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、功耗或能效表现.\nContext: Quasi-Static Approach to Solid-Solid Nucleation.",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、功耗或能效表现.\nContext: Quasi-Static Approach to Solid-Solid Nucleation."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.13110v1",
+      "title": "Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Computing Platforms",
+      "url": "https://arxiv.org/abs/2612.13110v1",
+      "published": "2026-12-08",
+      "authors": [
+        "O. Daoudi",
+        "J. Pelloux-Prayer",
+        "A. Comiti",
+        "R. Lethiecq",
+        "E. Nowak",
+        "B. Cardoso Paz",
+        "G. A. Elbaz"
+      ],
+      "summary": "We present for the first time a direct comparison between the Hall Effect and Split C-V by performing Split C-V directly on Hall bars. Using a commercially available FD-SOI (Fully Depleted Silicon-On-Insulator) platform, we study a common, industrial, high-k/metal gate stack and confirm that the differences typically observed between the two techniques at room temperature are not related to device design but that wafer-level Split C-V performed on Hall bars reproduce the results of standard MOSFETs (Metal-Oxide-Semiconductor Field-Effect Transistors) co-integrated in-die on the same wafer. We further show that, contrary to room temperature, the two methods converge at cryogenic temperatures, even at low carrier densities (0.5 - 3 x 10^12 cm^-2), irrespective of the device type studied. Moreover, variable-temperature Split C-V on the die-level not only correctly reproduces information about the gate stack that is observable via the Hall Effect but can also be extended to provide a close estimation of cryogenic 300 mm wafer-level carrier mobility vs. inversion carrier density as a function of back-gate bias. Together, these results provide a path towards a viable process monitor for both Si-qubit and cryoelectronic gate-stack engineering, where improvements in current POR (Process Of Record) MOSFET material quality and interfaces will be crucial to reliable performance.",
+      "score": 11,
+      "priority": 0,
+      "highlights": [],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Computi….",
+      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Computi…."
+    },
+    {
+      "source": "Nature Electronics",
+      "uid": "Nature Electronics:10.1038/s41928-026-01766-2",
+      "title": "Publisher Correction: Solution-processed wafer-scale indium selenide semiconductor thin films with high mobilities",
+      "url": "https://www.nature.com/articles/s41928-026-01766-2",
+      "published": "2026-12-10",
+      "authors": [],
+      "summary": "Nature Electronics, Published online: 10 December 2026; doi:10.1038/s41928-026-01766-2 Publisher Correction: Solution-processed wafer-scale indium selenide semiconductor thin films with high mobilities",
+      "score": 9,
+      "priority": 0,
+      "highlights": [
+        "semiconductor",
+        "wafer"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体、wafer方向，围绕“Publisher Correction: Solution-processed wafer-scale indium selenide semiconduc…”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看器件性能、实验结果和潜在应用价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体、wafer方向，围绕“Publisher Correction: Solution-processed wafer-scale indium selenide semiconduc…”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看器件性能、实验结果和潜在应用价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 半导体、wafer.\nWhat to check: 器件性能、实验结果和潜在应用价值.\nContext: Publisher Correction: Solution-processed wafer-scale indium selenide semiconductor thin films w….",
+      "reading_notes": "Focus: 半导体、wafer.\nWhat to check: 器件性能、实验结果和潜在应用价值.\nContext: Publisher Correction: Solution-processed wafer-scale indium selenide semiconductor thin films w…."
     }
   ],
   "errors": [],
   "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
   "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
   "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
-  "generated_at": "2026-12-13T00:30:00+00:00"
+  "generated_at": "2026-12-14T00:30:00+00:00"
 }
