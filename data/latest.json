@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "new_count": 0,
+  "new_count": 10,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-14）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 1 篇；GaN 关键词 2 篇\n1. ⭐ [Nature Electronics] TSMC’s A14 platform extends scaling beyond the transistor level\n   关键词：TSMC, transistor\n   日期：2026-12-11\n   https://www.nature.com/articles/s41928-026-01754-6\n2. [arXiv] Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A M…\n   关键词：transistor, GaN\n   日期：2026-12-09\n   Authors: Amir Abdolhosseinzadeh, Ali Ghojavand, Cem Sevik 等\n   https://arxiv.org/abs/2612.13954v1\n3. [Nature Electronics] Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transistors\n   关键词：transistor, GAA, dielectric\n   日期：2026-12-11\n   https://www.nature.com/articles/s41928-026-01762-6\n4. [Nature Electronics] Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide tran…\n   关键词：transistor\n   日期：2026-12-11\n   https://www.nature.com/articles/s41928-026-01770-6\n5. [arXiv] A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Real-World Opt…\n   关键词：CMOS\n   日期：2026-12-07\n   Authors: Yihan He, Shuhan Yang, Yingna Huang 等\n   https://arxiv.org/abs/2612.10587v1\n6. [arXiv] Quasi-Static Approach to Solid-Solid Nucleation\n   关键词：GaN\n   日期：2026-12-07\n   Authors: Weijian Jiang, Hongyu Yu, Wan-Jian Yin\n   https://arxiv.org/abs/2612.10209v1\n7. [arXiv] Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Com…\n   日期：2026-12-08\n   Authors: O. Daoudi, J. Pelloux-Prayer, A. Comiti 等\n   https://arxiv.org/abs/2612.13110v1\n8. [Nature Electronics] Publisher Correction: Solution-processed wafer-scale indium selenide semiconductor thin fil…\n   关键词：semiconductor, wafer\n   日期：2026-12-10\n   https://www.nature.com/articles/s41928-026-01766-2",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-15）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 4 篇\n1. [Applied Physics Letters] Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interfaces by crystal…\n   关键词：wafer, GaN\n   日期：2026-12-14\n   Authors: Justin F. Melkun, Keith Markham, Mohammad Rabbani 等\n   https://doi.org/10.1063/5.0359992\n2. [Applied Physics Letters] Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrystalline diam…\n   关键词：epitaxy, GaN\n   日期：2026-12-14\n   Authors: Yisen Luo, Haidi Wu, Ke Qin 等\n   https://doi.org/10.1063/5.0353834\n3. [Applied Physics Letters] TMAH crystallographic etching: A post-lithographic geometry-engineering method for high-per…\n   关键词：GaN\n   日期：2026-12-14\n   Authors: Amirhossein Esteghamat, Mohammad Rezaei, Mounir Driss Mensi 等\n   https://doi.org/10.1063/5.0358190\n4. [Applied Physics Letters] A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne detector wit…\n   关键词：GaN\n   日期：2026-12-14\n   Authors: Chenyang Qin, Lanyong Xiang, Zhu You 等\n   https://doi.org/10.1063/5.0354904\n5. [Applied Physics Letters] Mini-band assisted three-dimensional hole injection via MIS-based p-type contact on rod-sha…\n   日期：2026-12-14\n   Authors: Aixin Sun, Xuliang Wei, Chunshuang Chu 等\n   https://doi.org/10.1063/5.0361862\n6. [arXiv] The Simplex Potts Machine for Combinatorial Optimization\n   日期：2026-12-11\n   Authors: Robbe De Prins, Siebe Arnout, Karim Khalil 等\n   https://arxiv.org/abs/2612.18439v1\n7. [arXiv] Controlled Nucleation and Growth of Buried Ferroelectric Domains Using Silicon-Compatible T…\n   关键词：ferroelectric\n   日期：2026-12-11\n   Authors: Joachim Montouss{é}, Micka Bah, Kevin Alhada-Lahbabi 等\n   https://arxiv.org/abs/2612.18262v1\n8. [Nature Materials] Low-energy in-memory computing with high-resistance and low-current memristor arrays\n   日期：2026-12-14\n   https://www.nature.com/articles/s41563-026-02821-1",
   "papers": [
     {
       "source": "Nature Electronics",
@@ -69,6 +69,117 @@
       "reading_notes": "Focus: 晶体管、GAA / 全环栅、介电材料.\nWhat to check: 先进尺度下的可扩展性.\nContext: Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transistors."
     },
     {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0359992",
+      "title": "Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interfaces by crystal heterogeneous integration (CHI)",
+      "url": "https://doi.org/10.1063/5.0359992",
+      "published": "2026-12-14",
+      "authors": [
+        "Justin F. Melkun",
+        "Keith Markham",
+        "Mohammad Rabbani",
+        "Brian Little",
+        "Fu-Chen Hsiao",
+        "Dennis C. DeFevere",
+        "Dave A. Vanderwater",
+        "Chris R. Winkler",
+        "Jonathan J. Wierer",
+        "Fred Kish"
+      ],
+      "summary": "Crystal heterogeneous integration (CHI) is a recently developed advanced direct wafer bonding technique, where a column V overpressure is provided in addition to elevated temperature and pressure during bonding. CHI has demonstrated substantially improved capability for direct wafer bonding of a variety of III–V compound semiconductors, including III-nitrides. In this paper, the CHI technique is employed to realize low-resistance n-type GaN–GaN bonded interfaces. Additionally, the impact of crystal polarity and misalignment on the electrical properties of these interfaces is reported. N-type GaN–GaN bonded interfaces with Ga–Ga and Ga–N interfacial polarities are demonstrated with wafer-bonded interfacial resistivities of 1 × 10−4 and 4 × 10−5 Ω cm2, respectively.",
+      "score": 13,
+      "priority": 2,
+      "highlights": [
+        "wafer",
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注wafer、GaN方向，围绕“Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interface…”展开。摘要显示，文章重点涉及制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注wafer、GaN方向，围绕“Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interface…”展开。摘要显示，文章重点涉及制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: wafer、GaN.\nWhat to check: 性能提升、接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interfaces by crystal het….",
+      "reading_notes": "Focus: wafer、GaN.\nWhat to check: 性能提升、接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interfaces by crystal het…."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0353834",
+      "title": "Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrystalline diamond",
+      "url": "https://doi.org/10.1063/5.0353834",
+      "published": "2026-12-14",
+      "authors": [
+        "Yisen Luo",
+        "Haidi Wu",
+        "Ke Qin",
+        "Lechen Zhang",
+        "Zizhi Ban",
+        "Dong Wang",
+        "Jing Ning"
+      ],
+      "summary": "Polycrystalline diamond is an ideal substrate for GaN-based power devices owing to its high thermal conductivity. However, the large lattice mismatch between GaN and diamond, together with the random crystallographic orientations of polycrystalline diamond, leads to critical challenges in GaN epitaxy. This study proposes a van der Waals-enhanced AlN nucleation strategy that utilizes the characteristic of two-dimensional materials without dangling bonds to shield the influence of polycrystalline substrates, facilitating ordered and uniform nucleation of AlN and improving the crystalline quality of the epitaxially grown GaN thin films. Results reveal that when four layers of h-BN are inserted on a polycrystalline diamond substrate, it can facilitate the ordered nucleation of AlN along the c-axis. The surface roughness is reduced from 40.3 nm for direct epitaxy to 3.96 nm, and the full width at half maximum of the XRD rocking curve for the AlN (002) plane is only 1.52°, substantially suppressing dislocation defects within the nucleation layer. Finally, a single-crystalline GaN thin film was epitaxially grown on this nucleation layer, with an internal biaxial stress of merely 0.078 GPa and full widths at half maximum of 0.86° and 1.27° for the (002) and (102) XRD rocking curves, respectively. This strategy breaks through the inherent limitations of polycrystalline diamond substrates for GaN epitaxy, providing a novel technical route for the scalable fabrication of high-performance GaN-on-diamond devices.",
+      "score": 11,
+      "priority": 2,
+      "highlights": [
+        "epitaxy",
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy、GaN方向，围绕“Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrys…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy、GaN方向，围绕“Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrys…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: epitaxy、GaN.\nWhat to check: 性能提升.\nContext: Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrystalline diamond.",
+      "reading_notes": "Focus: epitaxy、GaN.\nWhat to check: 性能提升.\nContext: Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrystalline diamond."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0358190",
+      "title": "TMAH crystallographic etching: A post-lithographic geometry-engineering method for high-performance GaN devices",
+      "url": "https://doi.org/10.1063/5.0358190",
+      "published": "2026-12-14",
+      "authors": [
+        "Amirhossein Esteghamat",
+        "Mohammad Rezaei",
+        "Mounir Driss Mensi",
+        "Elison Matioli"
+      ],
+      "summary": "Tetramethylammonium hydroxide (TMAH) has been widely employed in GaN processing for surface treatment, plasma-damage removal, and crystallographically selective etching, but its application to post-lithographic geometry engineering of complex three-dimensional GaN devices has not been systematically investigated. In this work, we investigate the crystallographic etching behavior of TMAH on GaN and establish the influence of crystallographic orientation, temperature, and transport-limited etching on the geometry evolution of nanoscale GaN structures. Transmission electron microscopy and x-ray photoelectron spectroscopy further reveal the formation of a thin Ga–O(N)-rich interfacial layer during TMAH treatment, demonstrating that the crystallographic etching process simultaneously provides self-passivation of the newly formed GaN surfaces. The practical utility of the developed methodology is demonstrated through the fabrication of enhancement-mode multichannel GaN HEMTs, starting from lithographically defined fin widths substantially larger than those required by the final device geometry and crystallographically trimming them to the dimensions required for E-mode operation. This approach preserves low on-resistance and high breakdown voltage, providing a more manufacturable route toward next-generation multichannel GaN power HEMTs. In addition, the simultaneous self-passivation of the evolved fins results in a subthreshold swing of 60 mV/dec and negligible threshold-voltage hysteresis of 0.05 V. These results establish TMAH as a deterministic post-lithographic geometry- and interface-engineering methodology for advanced GaN device fabrication.",
+      "score": 8,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“TMAH crystallographic etching: A post-lithographic geometry-engineering method …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“TMAH crystallographic etching: A post-lithographic geometry-engineering method …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: TMAH crystallographic etching: A post-lithographic geometry-engineering method for high-perform….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: TMAH crystallographic etching: A post-lithographic geometry-engineering method for high-perform…."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0354904",
+      "title": "A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne detector with 40-GHz intermediate-frequency bandwidth",
+      "url": "https://doi.org/10.1063/5.0354904",
+      "published": "2026-12-14",
+      "authors": [
+        "Chenyang Qin",
+        "Lanyong Xiang",
+        "Zhu You",
+        "Boyang Xu",
+        "Shang Jiao",
+        "Xinxing Li",
+        "Dong Li",
+        "Lu Liu",
+        "Yang Shangguan",
+        "Lele Wang",
+        "Jiandong Sun",
+        "Hua Qin"
+      ],
+      "summary": "We establish a nonlinear transmission line (NLTL) mixing model that quantifies local-oscillator-induced capacitance modulation in heterojunction Schottky barrier diodes (SBDs) and the resulting distributed radio-frequency-to-intermediate-frequency (IF) conversion. A quasi-one-dimensional SBD structure is introduced to address the key challenge of simultaneously achieving high-sensitivity detection and wideband IF output in capacitive diodes. Furthermore, the characteristic impedance of the NLTL is engineered to approximately 50 Ω for broadband IF power delivery, while an efficient waveguide-coupling structure is employed to enhance terahertz coupling efficiency for high-sensitivity detection. Then, we develop an AlGaN/GaN NLTL detector that achieves a noise-equivalent power of −154 dBm/Hz at 110.88 GHz and exhibits a single-sideband IF bandwidth of 40 GHz at room temperature. These results offer a promising route toward high-sensitivity heterodyne receivers with wide IF bandwidth.",
+      "score": 8,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne …”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看性能提升、效率/耦合表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne …”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看性能提升、效率/耦合表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现.\nContext: A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne detector with 40….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现.\nContext: A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne detector with 40…."
+    },
+    {
       "source": "Nature Electronics",
       "uid": "Nature Electronics:10.1038/s41928-026-01770-6",
       "title": "Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transistors using metallic layered Nb<sub>0.3</sub>W<sub>0.7</sub>Se<sub>2</sub>",
@@ -85,104 +196,11 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Publisher Correction: Low-resistance contacts for p-type monolayer tungsten dis…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: 晶体管.\nWhat to check: 接触/互连相关指标.\nContext: Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transist….",
       "reading_notes": "Focus: 晶体管.\nWhat to check: 接触/互连相关指标.\nContext: Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transist…."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.10587v1",
-      "title": "A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Real-World Optimization in Computational Biology",
-      "url": "https://arxiv.org/abs/2612.10587v1",
-      "published": "2026-12-07",
-      "authors": [
-        "Yihan He",
-        "Shuhan Yang",
-        "Yingna Huang",
-        "Chao Fang",
-        "Youwei Bao",
-        "Xiao Gong",
-        "Jerald Yoo",
-        "Hyunsoo Yang",
-        "Gengchiau Liang"
-      ],
-      "summary": "Probabilistic computing based on stochastic nanodevices has emerged as a promising approach for solving complex combinatorial optimization problems by exploiting intrinsic physical randomness. However, experimental probabilistic Ising machines (PIMs) have predominantly been validated using synthetic benchmarks, leaving their capability for solving real-world optimization problems largely unexplored. Here, we demonstrate a programmable spin-transfer-torque magnetic tunnel junction (STT-MTJ)-based PIM for hardware acceleration of RNA secondary-structure (RNA-SS) prediction. We formulate RNA-SS folding as a maximum-weight independent set problem using a stem-graph representation and directly implement it on an FPGA-controlled STT-MTJ PIM, where intrinsic stochastic magnetization switching enables probabilistic exploration of the energy landscape. The system experimentally solves a short RNA folding instance with exhaustive ground?state verification and predicts the secondary structure of a 73-nucleotide alanine tRNA with 37 candidate vertices at a dynamic power consumption of 0.2W. The predicted structure fully agrees with the reference structure from RNA 2D Templates, successfully reproducing the characteristic cloverleaf architecture of tRNA. This work establishes a direct link between physical probabilistic computing and biologically meaningful optimization, highlightng the potential of STT-MTJ-based PIMs as scalable hardware platforms for solving real-world interdisciplinary scientific problems.",
-      "score": 5,
-      "priority": 1,
-      "highlights": [
-        "CMOS"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS方向，围绕“A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Re…”展开。摘要显示，文章重点涉及器件结构与设计思路，建议阅读时优先查看功耗或能效表现、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS方向，围绕“A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Re…”展开。摘要显示，文章重点涉及器件结构与设计思路，建议阅读时优先查看功耗或能效表现、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: CMOS.\nWhat to check: 功耗或能效表现、与既有工艺平台的集成价值.\nContext: A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Real-World Optimiz….",
-      "reading_notes": "Focus: CMOS.\nWhat to check: 功耗或能效表现、与既有工艺平台的集成价值.\nContext: A Programmable CMOS-Magnetic Tunnel Junction Probabilistic Ising Machine for Real-World Optimiz…."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.10209v1",
-      "title": "Quasi-Static Approach to Solid-Solid Nucleation",
-      "url": "https://arxiv.org/abs/2612.10209v1",
-      "published": "2026-12-07",
-      "authors": [
-        "Weijian Jiang",
-        "Hongyu Yu",
-        "Wan-Jian Yin"
-      ],
-      "summary": "Resolving atomic-scale nucleation in solid-solid phase transitions is a formidable challenge that typically relies on computationally expensive dynamical simulations. Here, we introduce an efficient quasi-static approach that extends classical nucleation theory by explicitly incorporating both the concerted energy barrier at the nucleus core and the interfacial strain energy. Our framework accurately predicts critical sizes, nucleation barriers, and transition pathways for benchmark systems like GaN and NaCl, achieving remarkable agreement with metadynamics while being three orders of magnitude more computationally efficient. By applying an adiabatic spin-lattice method to the martensitic transformation in iron, we discover new near-Kurdjumov-Sachs (K-S) mechanisms with lower barriers that closely align with experimental orientation relationships. This work establishes an efficient approach for resolving atomic-level mechanisms in solid-solid nucleation without relying on enhanced-sampling dynamical simulations for mechanism identification.",
-      "score": 4,
-      "priority": 1,
-      "highlights": [
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Quasi-Static Approach to Solid-Solid Nucleation”展开。摘要显示，文章重点涉及机理分析或模型解释，建议阅读时优先查看性能提升、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Quasi-Static Approach to Solid-Solid Nucleation”展开。摘要显示，文章重点涉及机理分析或模型解释，建议阅读时优先查看性能提升、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、功耗或能效表现.\nContext: Quasi-Static Approach to Solid-Solid Nucleation.",
-      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、功耗或能效表现.\nContext: Quasi-Static Approach to Solid-Solid Nucleation."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.13110v1",
-      "title": "Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Computing Platforms",
-      "url": "https://arxiv.org/abs/2612.13110v1",
-      "published": "2026-12-08",
-      "authors": [
-        "O. Daoudi",
-        "J. Pelloux-Prayer",
-        "A. Comiti",
-        "R. Lethiecq",
-        "E. Nowak",
-        "B. Cardoso Paz",
-        "G. A. Elbaz"
-      ],
-      "summary": "We present for the first time a direct comparison between the Hall Effect and Split C-V by performing Split C-V directly on Hall bars. Using a commercially available FD-SOI (Fully Depleted Silicon-On-Insulator) platform, we study a common, industrial, high-k/metal gate stack and confirm that the differences typically observed between the two techniques at room temperature are not related to device design but that wafer-level Split C-V performed on Hall bars reproduce the results of standard MOSFETs (Metal-Oxide-Semiconductor Field-Effect Transistors) co-integrated in-die on the same wafer. We further show that, contrary to room temperature, the two methods converge at cryogenic temperatures, even at low carrier densities (0.5 - 3 x 10^12 cm^-2), irrespective of the device type studied. Moreover, variable-temperature Split C-V on the die-level not only correctly reproduces information about the gate stack that is observable via the Hall Effect but can also be extended to provide a close estimation of cryogenic 300 mm wafer-level carrier mobility vs. inversion carrier density as a function of back-gate bias. Together, these results provide a path towards a viable process monitor for both Si-qubit and cryoelectronic gate-stack engineering, where improvements in current POR (Process Of Record) MOSFET material quality and interfaces will be crucial to reliable performance.",
-      "score": 11,
-      "priority": 0,
-      "highlights": [],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Computi….",
-      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Computi…."
-    },
-    {
-      "source": "Nature Electronics",
-      "uid": "Nature Electronics:10.1038/s41928-026-01766-2",
-      "title": "Publisher Correction: Solution-processed wafer-scale indium selenide semiconductor thin films with high mobilities",
-      "url": "https://www.nature.com/articles/s41928-026-01766-2",
-      "published": "2026-12-10",
-      "authors": [],
-      "summary": "Nature Electronics, Published online: 10 December 2026; doi:10.1038/s41928-026-01766-2 Publisher Correction: Solution-processed wafer-scale indium selenide semiconductor thin films with high mobilities",
-      "score": 9,
-      "priority": 0,
-      "highlights": [
-        "semiconductor",
-        "wafer"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体、wafer方向，围绕“Publisher Correction: Solution-processed wafer-scale indium selenide semiconduc…”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看器件性能、实验结果和潜在应用价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体、wafer方向，围绕“Publisher Correction: Solution-processed wafer-scale indium selenide semiconduc…”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看器件性能、实验结果和潜在应用价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 半导体、wafer.\nWhat to check: 器件性能、实验结果和潜在应用价值.\nContext: Publisher Correction: Solution-processed wafer-scale indium selenide semiconductor thin films w….",
-      "reading_notes": "Focus: 半导体、wafer.\nWhat to check: 器件性能、实验结果和潜在应用价值.\nContext: Publisher Correction: Solution-processed wafer-scale indium selenide semiconductor thin films w…."
     }
   ],
   "errors": [],
   "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
   "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
   "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
-  "generated_at": "2026-12-14T00:30:00+00:00"
+  "generated_at": "2026-12-15T00:30:00+00:00"
 }
