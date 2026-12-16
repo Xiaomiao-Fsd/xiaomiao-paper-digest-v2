@@ -1,28 +1,9 @@
 {
   "ok": true,
-  "new_count": 5,
+  "new_count": 10,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-15）\nSources: arXiv / Science Advances / Nature Electronics / Nature Materials / IEEE EDL / PRL\n命中 5 篇；Intel/TSMC 重点 0 篇\n1. [arXiv] The Simplex Potts Machine for Combinatorial Optimization\n   日期：2026-12-11\n   Authors: Robbe De Prins, Siebe Arnout, Karim Khalil 等\n   https://arxiv.org/abs/2612.18439v1\n2. [arXiv] Controlled Nucleation and Growth of Buried Ferroelectric Domains Using Silicon-Compatible T…\n   关键词：ferroelectric\n   日期：2026-12-11\n   Authors: Joachim Montouss{é}, Micka Bah, Kevin Alhada-Lahbabi 等\n   https://arxiv.org/abs/2612.18262v1\n3. [Nature Materials] Low-energy in-memory computing with high-resistance and low-current memristor arrays\n   日期：2026-12-14\n   https://www.nature.com/articles/s41563-026-02821-1\n4. [arXiv] Impact of gate stacks on 2D electron transport and electrostatic stability in Si/SiGe heter…\n   日期：2026-12-11\n   Authors: Alberto Mistroni, Yi-Xian Wu, Yuji Yamamoto 等\n   https://arxiv.org/abs/2612.18344v1\n5. [arXiv] Designing cryo-compatible ferroelectric hafnia devices through electrode and interface cont…\n   关键词：ferroelectric\n   日期：2026-12-11\n   Authors: Chaehyeong Ha, Jeongmin Han, Jeong Hwan Han 等\n   https://arxiv.org/abs/2612.17906v1",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-16）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 2 篇\n1. [arXiv] Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of AlGaN/GaN HEMTs\n   关键词：GaN\n   日期：2026-12-14\n   Authors: Daosheng Tang, Rui Hu, Wenhui Li\n   https://arxiv.org/abs/2612.22539v1\n2. [arXiv] Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heterointerfaces\n   关键词：GaN\n   日期：2026-12-12\n   Authors: Yuwen Zhang, Zhipeng Tang, Tao Ouyang 等\n   https://arxiv.org/abs/2612.19957v1\n3. [arXiv] A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic …\n   关键词：transistor\n   日期：2026-12-12\n   Authors: Shaan Sidhwani, Utkarsh Misra, Philip Varkey 等\n   https://arxiv.org/abs/2612.19609v1\n4. [Nature Electronics] Scalable edge contacts for two-dimensional semiconductors using atomic layer deposition\n   关键词：semiconductor, deposition\n   日期：2026-12-15\n   https://www.nature.com/articles/s41928-026-01736-8\n5. [Applied Physics Letters] Charge localization is the key to designing wurtzite ferroelectrics through heterovalent al…\n   日期：2026-12-14\n   Authors: Rinkumoni Chaliha, Thi Nguyen, Geoff L. Brennecka 等\n   https://doi.org/10.1063/5.0349642\n6. [arXiv] Texture Control for Uniform Ferroelectric Switching at the Nanoscale\n   关键词：ferroelectric\n   日期：2026-12-12\n   Authors: Zoe Y. Jacobs, Áshildur Friðriksdóttir, JeongWoo Jeon 等\n   https://arxiv.org/abs/2612.19466v1\n7. [arXiv] Cross-Validated Charge Noise Analysis in FD-SOI Quantum Dots at Millikelvin Temperatures\n   日期：2026-12-14\n   Authors: Sounak Samanta, Abhinav Bijlani, Arnav Jain 等\n   https://arxiv.org/abs/2612.21052v1\n8. [arXiv] Screened Coulomb interactions in deformed semiconductor nanotubes: a boundary integral appr…\n   关键词：semiconductor\n   日期：2026-12-13\n   Authors: D. Felbacq, E. Rousseau\n   https://arxiv.org/abs/2612.20804v1",
   "papers": [
-    {
-      "source": "Nature Electronics",
-      "uid": "Nature Electronics:10.1038/s41928-026-01754-6",
-      "title": "TSMC’s A14 platform extends scaling beyond the transistor level",
-      "url": "https://www.nature.com/articles/s41928-026-01754-6",
-      "published": "2026-12-11",
-      "authors": [],
-      "summary": "Nature Electronics, Published online: 11 December 2026; doi:10.1038/s41928-026-01754-6 The A14 platform, which is the successor to the company’s 2-nm technology, combines advances in nanosheet transistors, circuit layout and interconnects to improve logic and memory density, and highlights how controlling the electrical penalties of dimensional scaling has become central to further progress in CMOS technology.",
-      "score": 25,
-      "priority": 3,
-      "highlights": [
-        "TSMC",
-        "transistor"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“TSMC’s A14 platform extends scaling beyond the transistor level”展开。摘要显示，文章重点涉及电学/光学表征与测试结果，建议阅读时优先查看性能提升、先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“TSMC’s A14 platform extends scaling beyond the transistor level”展开。摘要显示，文章重点涉及电学/光学表征与测试结果，建议阅读时优先查看性能提升、先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 晶体管.\nWhat to check: 性能提升、先进尺度下的可扩展性、接触/互连相关指标.\nContext: TSMC’s A14 platform extends scaling beyond the transistor level.",
-      "reading_notes": "Focus: 晶体管.\nWhat to check: 性能提升、先进尺度下的可扩展性、接触/互连相关指标.\nContext: TSMC’s A14 platform extends scaling beyond the transistor level."
-    },
     {
       "source": "Nature Electronics",
       "uid": "Nature Electronics:10.1038/s41928-026-01762-6",
@@ -44,158 +25,189 @@
       "reading_notes": "Focus: 晶体管、GAA / 全环栅、介电材料.\nWhat to check: 先进尺度下的可扩展性.\nContext: Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transistors."
     },
     {
-      "source": "arXiv",
-      "uid": "arxiv:2612.13954v1",
-      "title": "Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A Multiscale Phonon Transport Framework",
-      "url": "https://arxiv.org/abs/2612.13954v1",
-      "published": "2026-12-09",
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0359992",
+      "title": "Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interfaces by crystal heterogeneous integration (CHI)",
+      "url": "https://doi.org/10.1063/5.0359992",
+      "published": "2026-12-14",
       "authors": [
-        "Amir Abdolhosseinzadeh",
-        "Ali Ghojavand",
-        "Cem Sevik",
-        "Milorad V. Milošević",
-        "Nazli Donmezer"
+        "Justin F. Melkun",
+        "Keith Markham",
+        "Mohammad Rabbani",
+        "Brian Little",
+        "Fu-Chen Hsiao",
+        "Dennis C. DeFevere",
+        "Dave A. Vanderwater",
+        "Chris R. Winkler",
+        "Jonathan J. Wierer",
+        "Fred Kish"
       ],
-      "summary": "Accurate characterization of thermal transport at small scales is becoming increasingly important with the evolution of ever shrinking micro-nano scale devices with increased performance. Traditional Fourier-based models fail to predict heat transport at scales comparable to the phonon mean free path. Kinetic Collective Model (KCM) introduced to model this behaviour has advantages such as incorporating realistic ab-initio-based phonon properties and easy integration to finite element solvers that makes multiscale modeling of complex geometries. This study investigates the performance of KCM in assesment of ballistic-diffusive thermal transport in realistic devices, AlGaN/GaN HEMTs with localized heating. The results of KCM simulations performed with realistic heat generation profile are compared with the results from phonon BTE Finite Volume Discrete Ordinates Method (FVDOM). First, for the validation of KCM solution framework, thickness-dependent thermal conductivity values predicted by this method have been compared with those obtained by an FDTR measurement study from the literature. The ability of KCM to model realistic device behavior was then evaluated by comparing it with FVDOM simulations. Both approaches accurately capture temperature distributions, with FVDOM offering enhanced resolution of directional and non-equilibrium effects, and KCM providing an efficient and reliable description of predominantly diffusive thermal transport. The comparison highlights the importance of selecting appropriate thermal models when studying localized heating and transport in nanoscale devices. Moreover, when temperature-dependent phonon properties are included in the KCM framework, the peak temperature decreases by 9\\%, underscoring the importance of accounting for these effects.",
+      "summary": "Crystal heterogeneous integration (CHI) is a recently developed advanced direct wafer bonding technique, where a column V overpressure is provided in addition to elevated temperature and pressure during bonding. CHI has demonstrated substantially improved capability for direct wafer bonding of a variety of III–V compound semiconductors, including III-nitrides. In this paper, the CHI technique is employed to realize low-resistance n-type GaN–GaN bonded interfaces. Additionally, the impact of crystal polarity and misalignment on the electrical properties of these interfaces is reported. N-type GaN–GaN bonded interfaces with Ga–Ga and Ga–N interfacial polarities are demonstrated with wafer-bonded interfacial resistivities of 1 × 10−4 and 4 × 10−5 Ω cm2, respectively.",
+      "score": 13,
+      "priority": 2,
+      "highlights": [
+        "wafer",
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注wafer、GaN方向，围绕“Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interface…”展开。摘要显示，文章重点涉及制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注wafer、GaN方向，围绕“Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interface…”展开。摘要显示，文章重点涉及制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: wafer、GaN.\nWhat to check: 性能提升、接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interfaces by crystal het….",
+      "reading_notes": "Focus: wafer、GaN.\nWhat to check: 性能提升、接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interfaces by crystal het…."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0353834",
+      "title": "Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrystalline diamond",
+      "url": "https://doi.org/10.1063/5.0353834",
+      "published": "2026-12-14",
+      "authors": [
+        "Yisen Luo",
+        "Haidi Wu",
+        "Ke Qin",
+        "Lechen Zhang",
+        "Zizhi Ban",
+        "Dong Wang",
+        "Jing Ning"
+      ],
+      "summary": "Polycrystalline diamond is an ideal substrate for GaN-based power devices owing to its high thermal conductivity. However, the large lattice mismatch between GaN and diamond, together with the random crystallographic orientations of polycrystalline diamond, leads to critical challenges in GaN epitaxy. This study proposes a van der Waals-enhanced AlN nucleation strategy that utilizes the characteristic of two-dimensional materials without dangling bonds to shield the influence of polycrystalline substrates, facilitating ordered and uniform nucleation of AlN and improving the crystalline quality of the epitaxially grown GaN thin films. Results reveal that when four layers of h-BN are inserted on a polycrystalline diamond substrate, it can facilitate the ordered nucleation of AlN along the c-axis. The surface roughness is reduced from 40.3 nm for direct epitaxy to 3.96 nm, and the full width at half maximum of the XRD rocking curve for the AlN (002) plane is only 1.52°, substantially suppressing dislocation defects within the nucleation layer. Finally, a single-crystalline GaN thin film was epitaxially grown on this nucleation layer, with an internal biaxial stress of merely 0.078 GPa and full widths at half maximum of 0.86° and 1.27° for the (002) and (102) XRD rocking curves, respectively. This strategy breaks through the inherent limitations of polycrystalline diamond substrates for GaN epitaxy, providing a novel technical route for the scalable fabrication of high-performance GaN-on-diamond devices.",
+      "score": 11,
+      "priority": 2,
+      "highlights": [
+        "epitaxy",
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy、GaN方向，围绕“Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrys…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy、GaN方向，围绕“Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrys…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: epitaxy、GaN.\nWhat to check: 性能提升.\nContext: Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrystalline diamond.",
+      "reading_notes": "Focus: epitaxy、GaN.\nWhat to check: 性能提升.\nContext: Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrystalline diamond."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.22539v1",
+      "title": "Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of AlGaN/GaN HEMTs",
+      "url": "https://arxiv.org/abs/2612.22539v1",
+      "published": "2026-12-14",
+      "authors": [
+        "Daosheng Tang",
+        "Rui Hu",
+        "Wenhui Li"
+      ],
+      "summary": "The ultrathin AlN layer at the AlGaN/GaN interface of a high-electron-mobility transistor (HEMT) lies beside the narrow two-dimensional electron channel, whose thermal resistance is dominated by lateral heat spreading rather than one-dimensional (1D) cross-plane conduction. Using harmonic atomistic Green's functions with Buttiker probes that switch phase memory at fixed geometry and force constants, we combine a 1D cross-plane model with a two-dimensional (2D) x-z model in which the interface coupling blocks are taken from first-principles calculations. In 1D, a single AlN cavity drives the coherence indicator from near unity to about 0.3 through destructive Fabry-Perot interference, with little systematic thickness trend beyond the first block. In 2D, the spreading resistance accounts for 26% of the total; removing phase memory lowers it by 47.5% and the total by 10.0% while the 1D term is nearly unchanged. The fields conserve energy at machine precision. A self-consistent anharmonic calculation from the bulk third-order force constants lowers the spreading resistance by less than 2%, so the coherent mechanism survives at the operating temperature. The results identify interface phase memory as a tunable design degree of freedom governing wave-like near-junction heat spreading, fixing the local mechanism and its sign rather than the full device-level temperature drop.",
       "score": 8,
       "priority": 2,
       "highlights": [
-        "transistor",
         "GaN"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、GaN方向，围绕“Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized …”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、GaN方向，围绕“Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized …”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 晶体管、GaN.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A Multi….",
-      "reading_notes": "Focus: 晶体管、GaN.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Thermal Size Effects in GaN High-Electron-Mobility Transistors Under Localized Heating: A Multi…."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of Al…”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看效率/耦合表现、功耗或能效表现、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of Al…”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看效率/耦合表现、功耗或能效表现、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 效率/耦合表现、功耗或能效表现、接触/互连相关指标.\nContext: Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of AlGaN/GaN HEMTs.",
+      "reading_notes": "Focus: GaN.\nWhat to check: 效率/耦合表现、功耗或能效表现、接触/互连相关指标.\nContext: Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of AlGaN/GaN HEMTs."
     },
     {
-      "source": "Nature Electronics",
-      "uid": "Nature Electronics:10.1038/s41928-026-01770-6",
-      "title": "Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transistors using metallic layered Nb<sub>0.3</sub>W<sub>0.7</sub>Se<sub>2</sub>",
-      "url": "https://www.nature.com/articles/s41928-026-01770-6",
-      "published": "2026-12-11",
-      "authors": [],
-      "summary": "Nature Electronics, Published online: 11 December 2026; doi:10.1038/s41928-026-01770-6 Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transistors using metallic layered Nb 0.3 W 0.7 Se 2",
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0358190",
+      "title": "TMAH crystallographic etching: A post-lithographic geometry-engineering method for high-performance GaN devices",
+      "url": "https://doi.org/10.1063/5.0358190",
+      "published": "2026-12-14",
+      "authors": [
+        "Amirhossein Esteghamat",
+        "Mohammad Rezaei",
+        "Mounir Driss Mensi",
+        "Elison Matioli"
+      ],
+      "summary": "Tetramethylammonium hydroxide (TMAH) has been widely employed in GaN processing for surface treatment, plasma-damage removal, and crystallographically selective etching, but its application to post-lithographic geometry engineering of complex three-dimensional GaN devices has not been systematically investigated. In this work, we investigate the crystallographic etching behavior of TMAH on GaN and establish the influence of crystallographic orientation, temperature, and transport-limited etching on the geometry evolution of nanoscale GaN structures. Transmission electron microscopy and x-ray photoelectron spectroscopy further reveal the formation of a thin Ga–O(N)-rich interfacial layer during TMAH treatment, demonstrating that the crystallographic etching process simultaneously provides self-passivation of the newly formed GaN surfaces. The practical utility of the developed methodology is demonstrated through the fabrication of enhancement-mode multichannel GaN HEMTs, starting from lithographically defined fin widths substantially larger than those required by the final device geometry and crystallographically trimming them to the dimensions required for E-mode operation. This approach preserves low on-resistance and high breakdown voltage, providing a more manufacturable route toward next-generation multichannel GaN power HEMTs. In addition, the simultaneous self-passivation of the evolved fins results in a subthreshold swing of 60 mV/dec and negligible threshold-voltage hysteresis of 0.05 V. These results establish TMAH as a deterministic post-lithographic geometry- and interface-engineering methodology for advanced GaN device fabrication.",
+      "score": 8,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“TMAH crystallographic etching: A post-lithographic geometry-engineering method …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“TMAH crystallographic etching: A post-lithographic geometry-engineering method …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: TMAH crystallographic etching: A post-lithographic geometry-engineering method for high-perform….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: TMAH crystallographic etching: A post-lithographic geometry-engineering method for high-perform…."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0354904",
+      "title": "A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne detector with 40-GHz intermediate-frequency bandwidth",
+      "url": "https://doi.org/10.1063/5.0354904",
+      "published": "2026-12-14",
+      "authors": [
+        "Chenyang Qin",
+        "Lanyong Xiang",
+        "Zhu You",
+        "Boyang Xu",
+        "Shang Jiao",
+        "Xinxing Li",
+        "Dong Li",
+        "Lu Liu",
+        "Yang Shangguan",
+        "Lele Wang",
+        "Jiandong Sun",
+        "Hua Qin"
+      ],
+      "summary": "We establish a nonlinear transmission line (NLTL) mixing model that quantifies local-oscillator-induced capacitance modulation in heterojunction Schottky barrier diodes (SBDs) and the resulting distributed radio-frequency-to-intermediate-frequency (IF) conversion. A quasi-one-dimensional SBD structure is introduced to address the key challenge of simultaneously achieving high-sensitivity detection and wideband IF output in capacitive diodes. Furthermore, the characteristic impedance of the NLTL is engineered to approximately 50 Ω for broadband IF power delivery, while an efficient waveguide-coupling structure is employed to enhance terahertz coupling efficiency for high-sensitivity detection. Then, we develop an AlGaN/GaN NLTL detector that achieves a noise-equivalent power of −154 dBm/Hz at 110.88 GHz and exhibits a single-sideband IF bandwidth of 40 GHz at room temperature. These results offer a promising route toward high-sensitivity heterodyne receivers with wide IF bandwidth.",
+      "score": 8,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne …”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看性能提升、效率/耦合表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne …”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看性能提升、效率/耦合表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现.\nContext: A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne detector with 40….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现.\nContext: A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne detector with 40…."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.19957v1",
+      "title": "Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heterointerfaces",
+      "url": "https://arxiv.org/abs/2612.19957v1",
+      "published": "2026-12-12",
+      "authors": [
+        "Yuwen Zhang",
+        "Zhipeng Tang",
+        "Tao Ouyang",
+        "Wu Li"
+      ],
+      "summary": "Understanding the microscopic mechanisms of thermal transport across Si/GaN heterointerfaces is critical to the development of high-performance and reliable Si-based GaN electronic devices. Here, we systematically investigate the interfacial thermal conductance (ITC) of Si/GaN heterostructures with different interface configurations using a neuroevolution machine learning potential in conjunction with nonequilibrium molecular dynamics simulations. The results show that interfacial bonding type plays the dominant role in determining the ITC. Si-N-bonded interfaces exhibit substantially higher ITC, ranging from 456 to 670 $\\mathrm{MW m^{-2}K^{-1}}$, compared with 272-387 $\\mathrm{MW m^{-2}K^{-1}}$ for Si-Ga-bonded interfaces, with a 73 % higher maximum value. By comparison, the effects of polarity and surface orientation are comparatively modest. The superior ITC of Si-N-bonded interfaces originates from stronger low-frequency phonon transmission and stronger interfacial bonding. We further examine the influence of interlayers and find that, in contrast to the GaN/SiC interface, neither an amorphous interlayer nor an AlN buffer layer improves the effective ITC of the pristine Si/GaN interface over the investigated thickness range. The amorphous interlayer progressively suppresses ITC with increasing thickness through disorder-induced scattering, whereas the AlN buffer layer reduces ITC primarily through the serial thermal resistances of the Si/AlN and AlN/GaN interfaces. These results provide atomistic insight into interfacial heat transport in Si/GaN heterostructures and offer useful guidance for thermal-interface design in Si-based GaN devices.",
+      "score": 7,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heteroi…”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heteroi…”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heterointerfaces.",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heterointerfaces."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.19609v1",
+      "title": "A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Transistors",
+      "url": "https://arxiv.org/abs/2612.19609v1",
+      "published": "2026-12-12",
+      "authors": [
+        "Shaan Sidhwani",
+        "Utkarsh Misra",
+        "Philip Varkey",
+        "Deji Akinwande",
+        "Jean Anne C. Incorvia"
+      ],
+      "summary": "Ionically gated graphene electrochemical random-access memory (ECRAM) devices are in development as synaptic elements for neuromorphic computing and biosensing, but their integration into larger circuits requires compact models that capture their transient, history-dependent conductance. Existing graphene field-effect transistor and ECRAM models are quasi-static and do not address pulse-driven potentiation, depression, and retention. In this work, we develop an equivalent electrical model for graphene-ionic ECRAM synaptic elements and validate it against experimentally measured device behavior. A physics-based compact circuit model is implemented in Keysight Advanced Design System, and model parameters are fit to devices fabricated using two ionic polymer membranes of different thickness to validate the model's ability to reproduce thickness-dependent changes in conductance modulation and temporal response. Rather than explicitly modeling ion transport at the microscopic or atomistic level, the model provides an electrical equivalent of the experimentally observed device dynamics. These results establish a practical framework for incorporating graphene-ionic synaptic devices into circuit simulations and evaluating their integration into larger computing and sensing architectures. In addition to enabling system level analysis of the synaptic elements, the model also provides design guidance by predicting how changes in device geometry affect conductance modulation during programming.",
       "score": 8,
       "priority": 1,
       "highlights": [
         "transistor"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Publisher Correction: Low-resistance contacts for p-type monolayer tungsten dis…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Publisher Correction: Low-resistance contacts for p-type monolayer tungsten dis…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 晶体管.\nWhat to check: 接触/互连相关指标.\nContext: Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transist….",
-      "reading_notes": "Focus: 晶体管.\nWhat to check: 接触/互连相关指标.\nContext: Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transist…."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.13110v1",
-      "title": "Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Computing Platforms",
-      "url": "https://arxiv.org/abs/2612.13110v1",
-      "published": "2026-12-08",
-      "authors": [
-        "O. Daoudi",
-        "J. Pelloux-Prayer",
-        "A. Comiti",
-        "R. Lethiecq",
-        "E. Nowak",
-        "B. Cardoso Paz",
-        "G. A. Elbaz"
-      ],
-      "summary": "We present for the first time a direct comparison between the Hall Effect and Split C-V by performing Split C-V directly on Hall bars. Using a commercially available FD-SOI (Fully Depleted Silicon-On-Insulator) platform, we study a common, industrial, high-k/metal gate stack and confirm that the differences typically observed between the two techniques at room temperature are not related to device design but that wafer-level Split C-V performed on Hall bars reproduce the results of standard MOSFETs (Metal-Oxide-Semiconductor Field-Effect Transistors) co-integrated in-die on the same wafer. We further show that, contrary to room temperature, the two methods converge at cryogenic temperatures, even at low carrier densities (0.5 - 3 x 10^12 cm^-2), irrespective of the device type studied. Moreover, variable-temperature Split C-V on the die-level not only correctly reproduces information about the gate stack that is observable via the Hall Effect but can also be extended to provide a close estimation of cryogenic 300 mm wafer-level carrier mobility vs. inversion carrier density as a function of back-gate bias. Together, these results provide a path towards a viable process monitor for both Si-qubit and cryoelectronic gate-stack engineering, where improvements in current POR (Process Of Record) MOSFET material quality and interfaces will be crucial to reliable performance.",
-      "score": 11,
-      "priority": 0,
-      "highlights": [],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Computi….",
-      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Computi…."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.16474v1",
-      "title": "Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor",
-      "url": "https://arxiv.org/abs/2612.16474v1",
-      "published": "2026-12-10",
-      "authors": [
-        "Michael D. Randle",
-        "Omar Concepción",
-        "Patrick Zellekens",
-        "Marti Cabre Crawford",
-        "Prateek Kaul",
-        "Ambrishkumar J. Devaiya",
-        "Jonas Buchhorn",
-        "Koji Ishibashi",
-        "Thomas Schäpers",
-        "Detlev Grützmacher",
-        "Norio Kumada",
-        "Dan Buca"
-      ],
-      "summary": "Integration of chiral transport phenomena into the CMOS platform underlying modern computation has the potential to transform information processing. However, transport signatures associated with the chiral-anomaly have remained confined largely to low-symmetry, difficult to process materials and have been essentially unexplored in conventional CMOS-compatible semiconductors. Here we show that dilute carbon alloying drives the group-IV semiconductor germanium-tin (GeSn) into a distinct magnetotransport regime. Carbon-alloyed GeSn (CGeSn) films exhibit pronounced negative longitudinal magnetoresistance together with a robust planar Hall effect. The magnetic field, angular, temperature, and composition dependence of these responses follow the transport phenomenology of the chiral-anomaly and closely mirror that reported for established topological materials. Remarkably, these signatures emerge in a material whose global topological electronic structure is as of yet unexplored, revealing an unexpected transport regime beyond current theoretical descriptions of GeSn based alloys. The systematic evolution of this behavior with carbon incorporation demonstrates that material design approaches focused on dilute alloy engineering provide a powerful route to realizing chiral-anomaly transport signatures in conventional semiconductors. These results establish CGeSn as a CMOS-compatible platform for exploring emergent chiral transport phenomena and motivate the development of a microscopic theory capable of explaining their origin.",
-      "score": 8,
-      "priority": 0,
-      "highlights": [
-        "semiconductor"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体方向，围绕“Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semico…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看可靠性与稳定性、接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体方向，围绕“Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semico…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看可靠性与稳定性、接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 半导体.\nWhat to check: 可靠性与稳定性、接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor.",
-      "reading_notes": "Focus: 半导体.\nWhat to check: 可靠性与稳定性、接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.18439v1",
-      "title": "The Simplex Potts Machine for Combinatorial Optimization",
-      "url": "https://arxiv.org/abs/2612.18439v1",
-      "published": "2026-12-11",
-      "authors": [
-        "Robbe De Prins",
-        "Siebe Arnout",
-        "Karim Khalil",
-        "Gertjan Coudyzer",
-        "Thomas Van Vaerenbergh",
-        "Peter Bienstman"
-      ],
-      "summary": "Combinatorial optimization (CO) lies at the core of numerous scientific and industrial challenges. Ising machines (IMs) are promising hardware accelerators for CO, but they rely on binary decision variables. In contrast, many complex CO problems are naturally expressed with variables that take on $k>2$ categorical states. Typical examples are scheduling, resource allocation, and the traveling salesperson problem. This mismatch motivated the introduction of Potts machines (PMs) as multi-state extensions of IMs. Yet, our earlier study showed that existing analog PMs underperform IMs, even for multi-state CO problems. Here we show that the cause lies in how these machines represent the $k$ states, making some state transitions easier than others. We introduce the simplex Potts machine (SPM), which removes this bias through a symmetric state geometry and discretized variable interactions. On the standard Gset benchmark for Max-$k$-Cut (up to 20,000 variables), the SPM reaches all proven optima and improves 98 of the best known solutions, surpassing not only IMs but even dedicated software heuristics, with an advantage that grows with $k$. Importantly, the SPM is well suited for dedicated hardware. Unlike probabilistic PMs, it updates all variables simultaneously, even on densely connected problems. Moreover, it avoids the multi-bit data converters that dominate the cost of many analog in-memory solvers. We first implement the SPM on a digital FPGA, solving problems orders of magnitude faster and more energy-efficiently than on a CPU. We then design a continuous-time analog CMOS circuit with potential for even larger gains, and verify it at the transistor level. Using analog variables that communicate digitally, the SPM pairs energy efficiency with scalability while reaching state-of-the-art solution quality, opening a path to multi-state hardware accelerators for real-world CO.",
-      "score": 6,
-      "priority": 0,
-      "highlights": [],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“The Simplex Potts Machine for Combinatorial Optimization”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看性能提升、效率/耦合表现、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“The Simplex Potts Machine for Combinatorial Optimization”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看性能提升、效率/耦合表现、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 性能提升、效率/耦合表现、功耗或能效表现.\nContext: The Simplex Potts Machine for Combinatorial Optimization.",
-      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 性能提升、效率/耦合表现、功耗或能效表现.\nContext: The Simplex Potts Machine for Combinatorial Optimization."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.18262v1",
-      "title": "Controlled Nucleation and Growth of Buried Ferroelectric Domains Using Silicon-Compatible Technology",
-      "url": "https://arxiv.org/abs/2612.18262v1",
-      "published": "2026-12-11",
-      "authors": [
-        "Joachim Montouss{é}",
-        "Micka Bah",
-        "Kevin Alhada-Lahbabi",
-        "Kevin Nadaud",
-        "Silvana Mercone",
-        "Alexis Drouin",
-        "Brice Gautier",
-        "Didier Landru",
-        "Guillaume F Nataf"
-      ],
-      "summary": "Ferroelectrics have become essential for next-generation energy-efficient oxide electronics. Their functionality is intricately linked to their ferroelectric domain structure, highlighting the critical role of domain engineering. However, with current techniques, domains must nucleate first at the surface before propagating toward the inside of the ferroelectric, limiting the accessible device designs and hence performances. Here, we achieve the nucleation and growth of buried ferroelectric domains in lithium tantalate, a prototypical ferroelectric material widely used in industry. We combine light-ion hydrogen implantation and annealing to create an artificial interface deep within the ferroelectric, which acts as a nucleation plane, and thus achieve precise control over the depth and thickness of subsurface ferroelectric domains. Using secondary ion mass spectrometry, piezoresponse force microscopy, and phase-field simulations, we unravel the central role of ion migration in the process. Our results indicate that the formation of buried ferroelectric domains with opposite ferroelectric polarization could be driven by an induced electric field arising from fixed lithium vacancies, initially suppressed by hydrogen ions. Our strategy, using processes compatible with CMOS technology, paves the way for three-dimensional engineering of ferroelectric domains, enabling advanced electronic and acoustic functionalities, such as high-frequency acoustic filters.",
-      "score": 6,
-      "priority": 0,
-      "highlights": [
-        "ferroelectric"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注铁电材料方向，围绕“Controlled Nucleation and Growth of Buried Ferroelectric Domains Using Silicon-…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、机理分析或模型解释，建议阅读时优先查看性能提升、功耗或能效表现、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注铁电材料方向，围绕“Controlled Nucleation and Growth of Buried Ferroelectric Domains Using Silicon-…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、机理分析或模型解释，建议阅读时优先查看性能提升、功耗或能效表现、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 铁电材料.\nWhat to check: 性能提升、功耗或能效表现、与既有工艺平台的集成价值.\nContext: Controlled Nucleation and Growth of Buried Ferroelectric Domains Using Silicon-Compatible Techn….",
-      "reading_notes": "Focus: 铁电材料.\nWhat to check: 性能提升、功耗或能效表现、与既有工艺平台的集成价值.\nContext: Controlled Nucleation and Growth of Buried Ferroelectric Domains Using Silicon-Compatible Techn…."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artifici…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artifici…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 晶体管.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Tran….",
+      "reading_notes": "Focus: 晶体管.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Tran…."
     }
   ],
   "errors": [],
-  "report_url": "/index.html",
-  "report_url_pc": "/desktop.html",
-  "report_url_mobile": "/mobile.html",
-  "generated_at": "2026-12-15T00:30:00+00:00"
+  "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
+  "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
+  "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
+  "generated_at": "2026-12-16T00:30:00+00:00"
 }
