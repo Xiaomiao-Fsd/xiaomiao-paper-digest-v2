@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "new_count": 10,
+  "new_count": 6,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-16）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 2 篇\n1. [arXiv] Phonon Coherence Suppresses Lateral Heat Spreading in the AlN Space Layer of AlGaN/GaN HEMTs\n   关键词：GaN\n   日期：2026-12-14\n   Authors: Daosheng Tang, Rui Hu, Wenhui Li\n   https://arxiv.org/abs/2612.22539v1\n2. [arXiv] Strong Impact of Interfacial Bonding on Thermal Transport across Si/GaN Heterointerfaces\n   关键词：GaN\n   日期：2026-12-12\n   Authors: Yuwen Zhang, Zhipeng Tang, Tao Ouyang 等\n   https://arxiv.org/abs/2612.19957v1\n3. [arXiv] A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic …\n   关键词：transistor\n   日期：2026-12-12\n   Authors: Shaan Sidhwani, Utkarsh Misra, Philip Varkey 等\n   https://arxiv.org/abs/2612.19609v1\n4. [Nature Electronics] Scalable edge contacts for two-dimensional semiconductors using atomic layer deposition\n   关键词：semiconductor, deposition\n   日期：2026-12-15\n   https://www.nature.com/articles/s41928-026-01736-8\n5. [Applied Physics Letters] Charge localization is the key to designing wurtzite ferroelectrics through heterovalent al…\n   日期：2026-12-14\n   Authors: Rinkumoni Chaliha, Thi Nguyen, Geoff L. Brennecka 等\n   https://doi.org/10.1063/5.0349642\n6. [arXiv] Texture Control for Uniform Ferroelectric Switching at the Nanoscale\n   关键词：ferroelectric\n   日期：2026-12-12\n   Authors: Zoe Y. Jacobs, Áshildur Friðriksdóttir, JeongWoo Jeon 等\n   https://arxiv.org/abs/2612.19466v1\n7. [arXiv] Cross-Validated Charge Noise Analysis in FD-SOI Quantum Dots at Millikelvin Temperatures\n   日期：2026-12-14\n   Authors: Sounak Samanta, Abhinav Bijlani, Arnav Jain 等\n   https://arxiv.org/abs/2612.21052v1\n8. [arXiv] Screened Coulomb interactions in deformed semiconductor nanotubes: a boundary integral appr…\n   关键词：semiconductor\n   日期：2026-12-13\n   Authors: D. Felbacq, E. Rousseau\n   https://arxiv.org/abs/2612.20804v1",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-17）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 6 篇；Intel/TSMC 重点 0 篇；GaN 关键词 1 篇\n1. [arXiv] Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalable Graphene …\n   关键词：transistor\n   日期：2026-12-15\n   Authors: Anni Virta, Miika Soikkeli, Anton Murros 等\n   https://arxiv.org/abs/2612.24362v1\n2. [Science Advances] A 10-pl autonomous CMOS mote for intracellular bioelectronics\n   关键词：CMOS\n   日期：2026-12-16\n   Authors: Girish Ramakrishnan, Filipe Cardoso, William Stoy 等\n   https://doi.org/10.1126/sciadv.adw1292\n3. [arXiv] Parity-Time Symmetric Brewster Metasurfaces\n   关键词：GaN\n   日期：2026-12-15\n   Authors: Baiyu Gan, Boyuan Chang, Xiangyi Duan 等\n   https://arxiv.org/abs/2612.24150v1\n4. [Applied Physics Letters] Giant enhancement in spin-to-charge conversion in Bi2Se3/NiFe heterostructure via interface…\n   日期：2026-12-14\n   Authors: Sourav Rajat Subhra Maitra, Poulami Manna, Ravi Prakash Singh 等\n   https://doi.org/10.1063/5.0361002\n5. [arXiv] Rethinking the amplified spontaneous emission threshold in semiconductor thin films\n   关键词：semiconductor\n   日期：2026-12-15\n   Authors: Georg Merklin, Enzo Jean-Woldemar, Isabelle Hantonne 等\n   https://arxiv.org/abs/2612.24453v1\n6. [arXiv] Two-dimensional coherent spectroscopy of semiconductor Rydberg excitons\n   关键词：semiconductor\n   日期：2026-12-15\n   Authors: Mariam Harati, Lukas Fiene, Marc Aßmann 等\n   https://arxiv.org/abs/2612.23377v1",
   "papers": [
     {
       "source": "Nature Electronics",
@@ -182,32 +182,35 @@
     },
     {
       "source": "arXiv",
-      "uid": "arxiv:2612.19609v1",
-      "title": "A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Transistors",
-      "url": "https://arxiv.org/abs/2612.19609v1",
-      "published": "2026-12-12",
+      "uid": "arxiv:2612.24362v1",
+      "title": "Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalable Graphene Field-Effect Transistor Fabrication",
+      "url": "https://arxiv.org/abs/2612.24362v1",
+      "published": "2026-12-15",
       "authors": [
-        "Shaan Sidhwani",
-        "Utkarsh Misra",
-        "Philip Varkey",
-        "Deji Akinwande",
-        "Jean Anne C. Incorvia"
+        "Anni Virta",
+        "Miika Soikkeli",
+        "Anton Murros",
+        "Leire Morillo",
+        "Alba Centeno",
+        "Amaia Rebollo",
+        "Amaia Zurutuza",
+        "Olli-Pekka Kilpi"
       ],
-      "summary": "Ionically gated graphene electrochemical random-access memory (ECRAM) devices are in development as synaptic elements for neuromorphic computing and biosensing, but their integration into larger circuits requires compact models that capture their transient, history-dependent conductance. Existing graphene field-effect transistor and ECRAM models are quasi-static and do not address pulse-driven potentiation, depression, and retention. In this work, we develop an equivalent electrical model for graphene-ionic ECRAM synaptic elements and validate it against experimentally measured device behavior. A physics-based compact circuit model is implemented in Keysight Advanced Design System, and model parameters are fit to devices fabricated using two ionic polymer membranes of different thickness to validate the model's ability to reproduce thickness-dependent changes in conductance modulation and temporal response. Rather than explicitly modeling ion transport at the microscopic or atomistic level, the model provides an electrical equivalent of the experimentally observed device dynamics. These results establish a practical framework for incorporating graphene-ionic synaptic devices into circuit simulations and evaluating their integration into larger computing and sensing architectures. In addition to enabling system level analysis of the synaptic elements, the model also provides design guidance by predicting how changes in device geometry affect conductance modulation during programming.",
-      "score": 8,
+      "summary": "Graphene field-effect transistors (GFETs) are highly sensitive to surface adsorbates, making device performance susceptible to extrinsic doping, hysteresis, and carrier mobility degradation. While encapsulation can mitigate the influence of these adsorbates, the chemically inert surface of graphene limits dielectric nucleation, complicating the deposition and often requiring surface modification. Here, we present a systematic comparison of atomic layer deposited (ALD) Al2O3 encapsulation strategies, investigating the impact of metal seeding and pre-deposition annealing on the electrical performance of GFETs. Three distinct encapsulation approaches are applied on an identical device platform, allowing for a statistical analysis of Dirac voltage, hysteresis, and carrier mobility. Metal-seeded encapsulation yields near-zero Dirac voltages (~0.2 V) with reduced device-to-device variability and significantly decreased hysteresis compared to direct ALD. The improved electrical performance, however, is accompanied by reduced carrier mobility likely due to increased graphene-dielectric interface scattering. An additional annealing step restores the carrier mobility while preserving the improved charge-neutrality-point stability offered by metal seeding. Mobilities exceeding 2000 cm2 V-1 s-1 are maintained across all encapsulation strategies. These findings provide quantitative insight into scalable GFET encapsulation strategies.",
+      "score": 11,
       "priority": 1,
       "highlights": [
         "transistor"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artifici…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artifici…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 晶体管.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Tran….",
-      "reading_notes": "Focus: 晶体管.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Tran…."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalab…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalab…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 晶体管.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalable Graphene Fiel….",
+      "reading_notes": "Focus: 晶体管.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalable Graphene Fiel…."
     }
   ],
   "errors": [],
   "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
   "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
   "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
-  "generated_at": "2026-12-16T00:30:00+00:00"
+  "generated_at": "2026-12-17T00:30:00+00:00"
 }
