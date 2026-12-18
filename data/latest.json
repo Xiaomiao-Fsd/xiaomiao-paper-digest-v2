@@ -1,28 +1,26 @@
 {
   "ok": true,
-  "new_count": 4,
+  "new_count": 6,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-17）\nSources: arXiv / Science Advances / Nature Electronics / Nature Materials / IEEE EDL / PRL\n命中 4 篇；Intel/TSMC 重点 0 篇\n1. [arXiv] Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalable Graphene …\n   关键词：transistor\n   日期：2026-12-15\n   Authors: Anni Virta, Miika Soikkeli, Anton Murros 等\n   https://arxiv.org/abs/2612.24362v1\n2. [Science Advances] A 10-pl autonomous CMOS mote for intracellular bioelectronics\n   关键词：CMOS\n   日期：2026-12-16\n   Authors: Girish Ramakrishnan, Filipe Cardoso, William Stoy 等\n   https://doi.org/10.1126/sciadv.adw1292\n3. [arXiv] Rethinking the amplified spontaneous emission threshold in semiconductor thin films\n   关键词：semiconductor\n   日期：2026-12-15\n   Authors: Georg Merklin, Enzo Jean-Woldemar, Isabelle Hantonne 等\n   https://arxiv.org/abs/2612.24453v1\n4. [arXiv] Two-dimensional coherent spectroscopy of semiconductor Rydberg excitons\n   关键词：semiconductor\n   日期：2026-12-15\n   Authors: Mariam Harati, Lukas Fiene, Marc Aßmann 等\n   https://arxiv.org/abs/2612.23377v1",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-18）\nSources: arXiv / Science Advances / Nature Electronics / Nature Materials / IEEE EDL / PRL\n命中 6 篇；Intel/TSMC 重点 0 篇\n1. [Nature Electronics] A five-core CMOS-based Ising computing chip\n   关键词：CMOS\n   日期：2026-12-17\n   https://www.nature.com/articles/s41928-026-01744-8\n2. [arXiv] Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analy…\n   关键词：semiconductor\n   日期：2026-12-16\n   Authors: Liankai Zheng, Haowen Zhang, Gangping Yan 等\n   https://arxiv.org/abs/2612.26161v1\n3. [Nature Electronics] An automated transfer platform for two-dimensional device integration\n   日期：2026-12-17\n   https://www.nature.com/articles/s41928-026-01749-3\n4. [arXiv] Spatial Wave Coherence in the AlN Space Layer of AlGaN/GaN HEMTs: Present in the Wave Field…\n   关键词：GaN\n   日期：2026-12-14\n   Authors: Daosheng Tang, Rui Hu\n   https://arxiv.org/abs/2612.22539v2\n5. [arXiv] Electronic Screening, Interfacial Bond Softening, and Thermal Transport in Al(111)/AlN(0001…\n   关键词：SiC\n   日期：2026-12-16\n   Authors: Raid Mohammed, Michael R. von Spakovsky, William T. Reynolds\n   https://arxiv.org/abs/2612.25720v1\n6. [arXiv] Epitaxial heterostructures combining 2D and 3D chalcogenides\n   日期：2026-12-16\n   Authors: A. K. Szczerba, B. Tronowicz, J. Kucharek 等\n   https://arxiv.org/abs/2612.26216v1",
   "papers": [
     {
       "source": "Nature Electronics",
-      "uid": "Nature Electronics:10.1038/s41928-026-01762-6",
-      "title": "Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transistors",
-      "url": "https://www.nature.com/articles/s41928-026-01762-6",
-      "published": "2026-12-11",
+      "uid": "Nature Electronics:10.1038/s41928-026-01744-8",
+      "title": "A five-core CMOS-based Ising computing chip",
+      "url": "https://www.nature.com/articles/s41928-026-01744-8",
+      "published": "2026-12-17",
       "authors": [],
-      "summary": "Nature Electronics, Published online: 11 December 2026; doi:10.1038/s41928-026-01762-6 Interfacing MoS 2 with oxide dielectrics in gate-all-around transistors",
-      "score": 16,
-      "priority": 2,
+      "summary": "Nature Electronics, Published online: 17 December 2026; doi:10.1038/s41928-026-01744-8 An Ising solver chip that is based on complementary metal–oxide–semiconductor oscillators and contains five independent Ising cores with 46 all-to-all coupled oscillators per core can solve a random 45-spin problem in approximately 0.3 ms.",
+      "score": 11,
+      "priority": 1,
       "highlights": [
-        "transistor",
-        "GAA",
-        "dielectric"
+        "CMOS"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、GAA / 全环栅、介电材料方向，围绕“Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transisto…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、GAA / 全环栅、介电材料方向，围绕“Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transisto…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 晶体管、GAA / 全环栅、介电材料.\nWhat to check: 先进尺度下的可扩展性.\nContext: Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transistors.",
-      "reading_notes": "Focus: 晶体管、GAA / 全环栅、介电材料.\nWhat to check: 先进尺度下的可扩展性.\nContext: Interfacing MoS<sub>2</sub> with oxide dielectrics in gate-all-around transistors."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS方向，围绕“A five-core CMOS-based Ising computing chip”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS方向，围绕“A five-core CMOS-based Ising computing chip”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: CMOS.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A five-core CMOS-based Ising computing chip.",
+      "reading_notes": "Focus: CMOS.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A five-core CMOS-based Ising computing chip."
     },
     {
       "source": "arXiv",
@@ -101,72 +99,54 @@
       "reading_notes": "Focus: 晶体管.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Tran…."
     },
     {
-      "source": "Nature Electronics",
-      "uid": "Nature Electronics:10.1038/s41928-026-01770-6",
-      "title": "Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transistors using metallic layered Nb<sub>0.3</sub>W<sub>0.7</sub>Se<sub>2</sub>",
-      "url": "https://www.nature.com/articles/s41928-026-01770-6",
-      "published": "2026-12-11",
-      "authors": [],
-      "summary": "Nature Electronics, Published online: 11 December 2026; doi:10.1038/s41928-026-01770-6 Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transistors using metallic layered Nb 0.3 W 0.7 Se 2",
-      "score": 8,
-      "priority": 1,
-      "highlights": [
-        "transistor"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Publisher Correction: Low-resistance contacts for p-type monolayer tungsten dis…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Publisher Correction: Low-resistance contacts for p-type monolayer tungsten dis…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 晶体管.\nWhat to check: 接触/互连相关指标.\nContext: Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transist….",
-      "reading_notes": "Focus: 晶体管.\nWhat to check: 接触/互连相关指标.\nContext: Publisher Correction: Low-resistance contacts for p-type monolayer tungsten diselenide transist…."
-    },
-    {
-      "source": "Nature Electronics",
-      "uid": "Nature Electronics:10.1038/s41928-026-01736-8",
-      "title": "Scalable edge contacts for two-dimensional semiconductors using atomic layer deposition",
-      "url": "https://www.nature.com/articles/s41928-026-01736-8",
-      "published": "2026-12-15",
-      "authors": [],
-      "summary": "Nature Electronics, Published online: 15 December 2026; doi:10.1038/s41928-026-01736-8 The edges of two-dimensional semiconductors can be used as the nucleation site for atomic layer deposition of metal contacts, creating self-aligning edge contacts for stacked or gate-all-around transistor architectures.",
-      "score": 14,
-      "priority": 0,
-      "highlights": [
-        "semiconductor",
-        "deposition"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体、deposition方向，围绕“Scalable edge contacts for two-dimensional semiconductors using atomic layer de…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体、deposition方向，围绕“Scalable edge contacts for two-dimensional semiconductors using atomic layer de…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 半导体、deposition.\nWhat to check: 先进尺度下的可扩展性.\nContext: Scalable edge contacts for two-dimensional semiconductors using atomic layer deposition.",
-      "reading_notes": "Focus: 半导体、deposition.\nWhat to check: 先进尺度下的可扩展性.\nContext: Scalable edge contacts for two-dimensional semiconductors using atomic layer deposition."
-    },
-    {
       "source": "arXiv",
-      "uid": "arxiv:2612.16474v1",
-      "title": "Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor",
-      "url": "https://arxiv.org/abs/2612.16474v1",
-      "published": "2026-12-10",
+      "uid": "arxiv:2612.26161v1",
+      "title": "Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis",
+      "url": "https://arxiv.org/abs/2612.26161v1",
+      "published": "2026-12-16",
       "authors": [
-        "Michael D. Randle",
-        "Omar Concepción",
-        "Patrick Zellekens",
-        "Marti Cabre Crawford",
-        "Prateek Kaul",
-        "Ambrishkumar J. Devaiya",
-        "Jonas Buchhorn",
-        "Koji Ishibashi",
-        "Thomas Schäpers",
-        "Detlev Grützmacher",
-        "Norio Kumada",
-        "Dan Buca"
+        "Liankai Zheng",
+        "Haowen Zhang",
+        "Gangping Yan",
+        "Zikang Mei",
+        "Yu Huang",
+        "Yaoxu Meng",
+        "Kai Jiang",
+        "Haoran Zhao",
+        "Zhiyu Lin",
+        "Xiuyan Li",
+        "Xueli Ma",
+        "Guilei Wang",
+        "Hao Meng",
+        "Xiaojun Guo",
+        "Mengwei Si"
       ],
-      "summary": "Integration of chiral transport phenomena into the CMOS platform underlying modern computation has the potential to transform information processing. However, transport signatures associated with the chiral-anomaly have remained confined largely to low-symmetry, difficult to process materials and have been essentially unexplored in conventional CMOS-compatible semiconductors. Here we show that dilute carbon alloying drives the group-IV semiconductor germanium-tin (GeSn) into a distinct magnetotransport regime. Carbon-alloyed GeSn (CGeSn) films exhibit pronounced negative longitudinal magnetoresistance together with a robust planar Hall effect. The magnetic field, angular, temperature, and composition dependence of these responses follow the transport phenomenology of the chiral-anomaly and closely mirror that reported for established topological materials. Remarkably, these signatures emerge in a material whose global topological electronic structure is as of yet unexplored, revealing an unexpected transport regime beyond current theoretical descriptions of GeSn based alloys. The systematic evolution of this behavior with carbon incorporation demonstrates that material design approaches focused on dilute alloy engineering provide a powerful route to realizing chiral-anomaly transport signatures in conventional semiconductors. These results establish CGeSn as a CMOS-compatible platform for exploring emergent chiral transport phenomena and motivate the development of a microscopic theory capable of explaining their origin.",
-      "score": 8,
+      "summary": "Rapid advances in large language models (LLMs) and AI agents offer new opportunities to accelerate semiconductor research by linking experiments directly to modeling and analysis. In this work, we present Semiconductor agent Harness for Automated Research and Physics (SHARP), an LLM-based agent harness that integrates multi-agent collaboration, expert-defined protocols, and programmable instruments to automate semiconductor device characterization and analysis. Three cases on oxide semiconductor transistors demonstrate its capabilities. First, SHARP measured the current-voltage and capacitance-voltage characteristics of an oxide semiconductor transistor and used the data to construct a SPICE-compatible compact model. Second, it autonomously selected complementary electrical measurements to extract and analyze dielectric defect distributions and channel defect distributions in oxide semiconductor transistors. Third, it characterized and modeled positive bias temperature instability to evaluate the degradation mechanisms. In all three studies, SHARP substantially shortened the time required for the tasks compared with conventional expert-driven workflows. These results demonstrate the potential of LLM-based agent harness to accelerate semiconductor device research, from electrical measurement to circuit model development and physical mechanisms.",
+      "score": 12,
       "priority": 0,
       "highlights": [
         "semiconductor"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体方向，围绕“Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semico…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看可靠性与稳定性、接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体方向，围绕“Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semico…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看可靠性与稳定性、接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 半导体.\nWhat to check: 可靠性与稳定性、接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor.",
-      "reading_notes": "Focus: 半导体.\nWhat to check: 可靠性与稳定性、接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体方向，围绕“Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modelin…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体方向，围绕“Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modelin…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 半导体.\nWhat to check: 可靠性与稳定性、与既有工艺平台的集成价值.\nContext: Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis.",
+      "reading_notes": "Focus: 半导体.\nWhat to check: 可靠性与稳定性、与既有工艺平台的集成价值.\nContext: Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis."
+    },
+    {
+      "source": "Nature Electronics",
+      "uid": "Nature Electronics:10.1038/s41928-026-01749-3",
+      "title": "An automated transfer platform for two-dimensional device integration",
+      "url": "https://www.nature.com/articles/s41928-026-01749-3",
+      "published": "2026-12-17",
+      "authors": [],
+      "summary": "Nature Electronics, Published online: 17 December 2026; doi:10.1038/s41928-026-01749-3 A fully automated transfer platform that uses a robotic arm and an ultrathin polymer interfacial layer can be used to fabricate wafer-scale integrated circuits based on two-dimensional semiconductors.",
+      "score": 7,
+      "priority": 0,
+      "highlights": [],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“An automated transfer platform for two-dimensional device integration”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“An automated transfer platform for two-dimensional device integration”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 与既有工艺平台的集成价值.\nContext: An automated transfer platform for two-dimensional device integration.",
+      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 与既有工艺平台的集成价值.\nContext: An automated transfer platform for two-dimensional device integration."
     },
     {
       "source": "arXiv",
@@ -195,11 +175,32 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注铁电材料方向，围绕“Texture Control for Uniform Ferroelectric Switching at the Nanoscale”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: 铁电材料.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Texture Control for Uniform Ferroelectric Switching at the Nanoscale.",
       "reading_notes": "Focus: 铁电材料.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Texture Control for Uniform Ferroelectric Switching at the Nanoscale."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.22539v2",
+      "title": "Spatial Wave Coherence in the AlN Space Layer of AlGaN/GaN HEMTs: Present in the Wave Field but Weak in the Net Spreading Resistance",
+      "url": "https://arxiv.org/abs/2612.22539v2",
+      "published": "2026-12-14",
+      "authors": [
+        "Daosheng Tang",
+        "Rui Hu"
+      ],
+      "summary": "The ultrathin AlN layer at the AlGaN/GaN interface of a high-electron-mobility transistor (HEMT) adjoins the narrow electron channel whose thermal resistance is dominated by lateral heat spreading. Using atomistic Green's functions with Buttiker probes that switch phase, we combine one- and two-dimensional models. A single AlN cavity lowers the coherence indicator from near unity to about 0.3 through Fabry-Perot interference, and two-dimensional wave-field diagnostics confirm genuine spatial coherence that vanishes under phase randomization. The net spreading resistance, however, changes by only -5.9%, the small residual of opposing absorption and reinjection effects. As a trace over frequencies and internal degrees of freedom, it is insensitive to off-diagonal phase, and anharmonic anchors alter it by less than 2%. Spatial wave coherence is real in the AlN monolayer but does not control net lateral spreading, leaving the AlN shunt intact.",
+      "score": 6,
+      "priority": 0,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Spatial Wave Coherence in the AlN Space Layer of AlGaN/GaN HEMTs: Present in th…”展开。摘要显示，文章重点涉及机理分析或模型解释，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Spatial Wave Coherence in the AlN Space Layer of AlGaN/GaN HEMTs: Present in th…”展开。摘要显示，文章重点涉及机理分析或模型解释，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 接触/互连相关指标.\nContext: Spatial Wave Coherence in the AlN Space Layer of AlGaN/GaN HEMTs: Present in the Wave Field but….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 接触/互连相关指标.\nContext: Spatial Wave Coherence in the AlN Space Layer of AlGaN/GaN HEMTs: Present in the Wave Field but…."
     }
   ],
   "errors": [],
   "report_url": "/index.html",
   "report_url_pc": "/desktop.html",
   "report_url_mobile": "/mobile.html",
-  "generated_at": "2026-12-17T00:30:00+00:00"
+  "generated_at": "2026-12-18T00:30:00+00:00"
 }
