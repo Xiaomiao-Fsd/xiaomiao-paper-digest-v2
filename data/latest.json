@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "new_count": 6,
+  "new_count": 3,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-18）\nSources: arXiv / Science Advances / Nature Electronics / Nature Materials / IEEE EDL / PRL\n命中 6 篇；Intel/TSMC 重点 0 篇\n1. [Nature Electronics] A five-core CMOS-based Ising computing chip\n   关键词：CMOS\n   日期：2026-12-17\n   https://www.nature.com/articles/s41928-026-01744-8\n2. [arXiv] Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analy…\n   关键词：semiconductor\n   日期：2026-12-16\n   Authors: Liankai Zheng, Haowen Zhang, Gangping Yan 等\n   https://arxiv.org/abs/2612.26161v1\n3. [Nature Electronics] An automated transfer platform for two-dimensional device integration\n   日期：2026-12-17\n   https://www.nature.com/articles/s41928-026-01749-3\n4. [arXiv] Spatial Wave Coherence in the AlN Space Layer of AlGaN/GaN HEMTs: Present in the Wave Field…\n   关键词：GaN\n   日期：2026-12-14\n   Authors: Daosheng Tang, Rui Hu\n   https://arxiv.org/abs/2612.22539v2\n5. [arXiv] Electronic Screening, Interfacial Bond Softening, and Thermal Transport in Al(111)/AlN(0001…\n   关键词：SiC\n   日期：2026-12-16\n   Authors: Raid Mohammed, Michael R. von Spakovsky, William T. Reynolds\n   https://arxiv.org/abs/2612.25720v1\n6. [arXiv] Epitaxial heterostructures combining 2D and 3D chalcogenides\n   日期：2026-12-16\n   Authors: A. K. Szczerba, B. Tronowicz, J. Kucharek 等\n   https://arxiv.org/abs/2612.26216v1",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-19）\nSources: arXiv / Science Advances / Nature Electronics / Nature Materials / IEEE EDL / PRL\n命中 3 篇；Intel/TSMC 重点 0 篇\n1. [arXiv] N-Polar AlGaN/GaN HBT with High Current Gain ~ 285\n   关键词：GaN\n   日期：2026-12-17\n   Authors: Md Saklain Morshed, John Cobbinah, Zane J. -Eddine 等\n   https://arxiv.org/abs/2612.28544v1\n2. [Nature Materials] Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor\n   日期：2026-12-18\n   https://www.nature.com/articles/s41563-026-02833-x\n3. [arXiv] Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces\n   关键词：SiC\n   日期：2026-12-16\n   Authors: Bryant Yuhao Liu, Shengfeng Yang\n   https://arxiv.org/abs/2612.27316v1",
   "papers": [
     {
       "source": "Nature Electronics",
@@ -48,31 +48,6 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalab…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: 晶体管.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalable Graphene Fiel….",
       "reading_notes": "Focus: 晶体管.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalable Graphene Fiel…."
-    },
-    {
-      "source": "Science Advances",
-      "uid": "doi:10.1126/sciadv.adw1292",
-      "title": "A 10-pl autonomous CMOS mote for intracellular bioelectronics",
-      "url": "https://doi.org/10.1126/sciadv.adw1292",
-      "published": "2026-12-16",
-      "authors": [
-        "Girish Ramakrishnan",
-        "Filipe Cardoso",
-        "William Stoy",
-        "Victoria Andino-Pavlovsky",
-        "Joaquim Goes",
-        "Kenneth Shepard"
-      ],
-      "summary": "Integrating autonomous electronics within single cells has remained beyond the reach of modern bioelectronics. Miniaturization at this scale could transform our ability to study and actuate biological processes at the cellular level, complementing existing molecular and fluorescent approaches. As these devices approach the sub–100-micrometer length scale, volumetric constraints demand fundamentally new approaches to power delivery and telemetry. Here, we report an optically powered 10-picoliter complementary metal oxide semiconductor (CMOS) mote that operates with a power density of 1 picowatt per picoliter, comparable to the metabolic rate of cellular systems. These fully CMOS motes can be manufactured at scale yielding 1000 motes from a 4–square- millimeter silicon die. Multiple motes can be simultaneously powered and interrogated within a single optical field of view using epifluorescence microscopy. We demonstrate intracellular implantation of these motes within the giant single-celled mixotrophic dinoflagellate Noctiluca scintillans with negligible cytoplasmic displacement, pushing the boundaries of active CMOS bioelectronics to the intracellular domain and establishing a next generation of truly cell-scale bioelectronic interfaces.",
-      "score": 10,
-      "priority": 1,
-      "highlights": [
-        "CMOS"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS方向，围绕“A 10-pl autonomous CMOS mote for intracellular bioelectronics”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS方向，围绕“A 10-pl autonomous CMOS mote for intracellular bioelectronics”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: CMOS.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A 10-pl autonomous CMOS mote for intracellular bioelectronics.",
-      "reading_notes": "Focus: CMOS.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A 10-pl autonomous CMOS mote for intracellular bioelectronics."
     },
     {
       "source": "arXiv",
@@ -150,31 +125,30 @@
     },
     {
       "source": "arXiv",
-      "uid": "arxiv:2612.19466v1",
-      "title": "Texture Control for Uniform Ferroelectric Switching at the Nanoscale",
-      "url": "https://arxiv.org/abs/2612.19466v1",
-      "published": "2026-12-12",
+      "uid": "arxiv:2612.28544v1",
+      "title": "N-Polar AlGaN/GaN HBT with High Current Gain ~ 285",
+      "url": "https://arxiv.org/abs/2612.28544v1",
+      "published": "2026-12-17",
       "authors": [
-        "Zoe Y. Jacobs",
-        "Áshildur Friðriksdóttir",
-        "JeongWoo Jeon",
-        "Cristian E. Ruano Arens",
-        "Jimin Kang",
-        "H. -S. Philip Wong",
-        "John D. Baniecki",
-        "Colin Ophus",
-        "Paul C. McIntyre"
+        "Md Saklain Morshed",
+        "John Cobbinah",
+        "Zane J. -Eddine",
+        "Ijaas Mohamed",
+        "Jonathan Pratt",
+        "Akilesh Srikanth",
+        "Chandan Joishi",
+        "Siddharth Rajan"
       ],
-      "summary": "The programmable polarization of ferroelectric thin films has been widely investigated to enable nonvolatile, low-power memory in integrated circuits. However, shrinking ferroelectric memory devices to the nanoscale dimensions required for leading edge applications produces unacceptable device-to-device variability. A major contributor is the anisotropy of the ferroelectric polarization itself and the use of polycrystalline thin films with uncontrolled crystallographic texture in silicon-compatible integration. Here, we produce a strongly preferred crystalline orientation, with polarization axis orthogonal to the film plane, in Hf0.5Zr0.5O2 (HZO) ferroelectric thin films by electric-field assisted crystallization at modest fields and temperatures. The resulting texture produces a greatly enhanced remanent polarization compared to conventionally processed HZO films and a much narrower coercive field distribution. Scanning transmission electron microscopy resolves the atomic-scale phase and lattice orientation of individual grains in a local region, while synchrotron X-ray diffraction provides statistics over a macroscopic film area. Both methods independently verify the control of crystallographic texture of the HZO thin film that underlies the improvements in ferroelectric behavior. Significantly, this crystallographic control enables abrupt polarization switching across a wide range of device sizes, including nanoscale ferroelectric field effect transistors. This work establishes a pathway to uniform and reliable ferroelectric switching in nanoscale devices for advanced integrated circuits.",
-      "score": 7,
+      "summary": "III-nitride heterojunction bipolar transistors (HBTs) are promising for high-power and high-frequency applications. Unlike lateral AlGaN/GaN HEMTs, they are less affected by trap-related dispersion and field crowding. However, III-nitride HBTs still exhibit lower performance due to the limitations of p-type GaN. Limitations include inefficient minority-carrier transport and low hole concentration. In this work, we demonstrate an N-polar AlGaN/GaN HBT with a compositionally graded base. The graded base introduces distributive negative polarization charge that enhances polarization-induced hole accumulation in the base. Graded base also offers quasi-electric field which assists minority-electron transport through drift, in addition to diffusion. Consequently, the fabricated device achieves a state-of-the-art peak current gain of ~285 and a peak differential current gain of ~380 for N polarity. The HBT also delivers a maximum emitter-area-normalized current density of 20 kA/cm^2 for a 10 x 10 um^2 emitter, 0.44mΩ.cm^2 specific on resistance, an open-base and open-emitter breakdown voltages of 57 V and 70 V, respectively, for a 300 nm collector. These results demonstrate the potential of polarization and band engineering to enhance III-nitride HBT performance.",
+      "score": 6,
       "priority": 0,
       "highlights": [
-        "ferroelectric"
+        "GaN"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注铁电材料方向，围绕“Texture Control for Uniform Ferroelectric Switching at the Nanoscale”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注铁电材料方向，围绕“Texture Control for Uniform Ferroelectric Switching at the Nanoscale”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 铁电材料.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Texture Control for Uniform Ferroelectric Switching at the Nanoscale.",
-      "reading_notes": "Focus: 铁电材料.\nWhat to check: 性能提升、与既有工艺平台的集成价值.\nContext: Texture Control for Uniform Ferroelectric Switching at the Nanoscale."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“N-Polar AlGaN/GaN HBT with High Current Gain ~ 285”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“N-Polar AlGaN/GaN HBT with High Current Gain ~ 285”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: N-Polar AlGaN/GaN HBT with High Current Gain ~ 285.",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: N-Polar AlGaN/GaN HBT with High Current Gain ~ 285."
     },
     {
       "source": "arXiv",
@@ -196,11 +170,27 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Spatial Wave Coherence in the AlN Space Layer of AlGaN/GaN HEMTs: Present in th…”展开。摘要显示，文章重点涉及机理分析或模型解释，建议阅读时优先查看接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: GaN.\nWhat to check: 接触/互连相关指标.\nContext: Spatial Wave Coherence in the AlN Space Layer of AlGaN/GaN HEMTs: Present in the Wave Field but….",
       "reading_notes": "Focus: GaN.\nWhat to check: 接触/互连相关指标.\nContext: Spatial Wave Coherence in the AlN Space Layer of AlGaN/GaN HEMTs: Present in the Wave Field but…."
+    },
+    {
+      "source": "Nature Materials",
+      "uid": "Nature Materials:10.1038/s41563-026-02833-x",
+      "title": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor",
+      "url": "https://www.nature.com/articles/s41563-026-02833-x",
+      "published": "2026-12-18",
+      "authors": [],
+      "summary": "Nature Materials, Published online: 18 December 2026; doi:10.1038/s41563-026-02833-x Detecting biomarkers at ultralow concentrations remains challenging with conventional biosensing approaches. A biosensor integrating spray-coated MXene nanosheets with a non-Hermitian platform detects exosomes derived from human gastric carcinoma and gastric epithelial cells at concentrations as low as 103 particles per millilitre.",
+      "score": 5,
+      "priority": 0,
+      "highlights": [],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biose…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biose…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 先进尺度下的可扩展性.\nContext: Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor.",
+      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 先进尺度下的可扩展性.\nContext: Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor."
     }
   ],
   "errors": [],
   "report_url": "/index.html",
   "report_url_pc": "/desktop.html",
   "report_url_mobile": "/mobile.html",
-  "generated_at": "2026-12-18T00:30:00+00:00"
+  "generated_at": "2026-12-19T00:30:00+00:00"
 }
