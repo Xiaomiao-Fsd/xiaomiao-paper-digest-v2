@@ -1,127 +1,96 @@
 {
   "ok": true,
-  "new_count": 3,
+  "new_count": 0,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-19）\nSources: arXiv / Science Advances / Nature Electronics / Nature Materials / IEEE EDL / PRL\n命中 3 篇；Intel/TSMC 重点 0 篇\n1. [arXiv] N-Polar AlGaN/GaN HBT with High Current Gain ~ 285\n   关键词：GaN\n   日期：2026-12-17\n   Authors: Md Saklain Morshed, John Cobbinah, Zane J. -Eddine 等\n   https://arxiv.org/abs/2612.28544v1\n2. [Nature Materials] Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor\n   日期：2026-12-18\n   https://www.nature.com/articles/s41563-026-02833-x\n3. [arXiv] Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces\n   关键词：SiC\n   日期：2026-12-16\n   Authors: Bryant Yuhao Liu, Shengfeng Yang\n   https://arxiv.org/abs/2612.27316v1",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-20）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 7 篇\n1. [Applied Physics Letters] Ultrathin YAlN-barrier GaN-channel high electron mobility transistors\n   关键词：transistor, GaN\n   日期：2026-12-14\n   Authors: Juncheng Xiong, Md Mehedi Hasan Tanim, Jiangnan Liu 等\n   https://doi.org/10.1063/5.0352088\n2. [Applied Physics Letters] Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interfaces by crystal…\n   关键词：wafer, GaN\n   日期：2026-12-14\n   Authors: Justin F. Melkun, Keith Markham, Mohammad Rabbani 等\n   https://doi.org/10.1063/5.0359992\n3. [Applied Physics Letters] Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrystalline diam…\n   关键词：epitaxy, GaN\n   日期：2026-12-14\n   Authors: Yisen Luo, Haidi Wu, Ke Qin 等\n   https://doi.org/10.1063/5.0353834\n4. [arXiv] N-Polar AlGaN/GaN HBT with High Current Gain ~ 285\n   关键词：GaN\n   日期：2026-12-17\n   Authors: Md Saklain Morshed, John Cobbinah, Zane J. -Eddine 等\n   https://arxiv.org/abs/2612.28544v1\n5. [arXiv] Spatial Wave Coherence in the AlN Space Layer of AlGaN/GaN HEMTs: Present in the Wave Field…\n   关键词：GaN\n   日期：2026-12-14\n   Authors: Daosheng Tang, Rui Hu\n   https://arxiv.org/abs/2612.22539v2\n6. [Applied Physics Letters] TMAH crystallographic etching: A post-lithographic geometry-engineering method for high-per…\n   关键词：GaN\n   日期：2026-12-14\n   Authors: Amirhossein Esteghamat, Mohammad Rezaei, Mounir Driss Mensi 等\n   https://doi.org/10.1063/5.0358190\n7. [Applied Physics Letters] A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne detector wit…\n   关键词：GaN\n   日期：2026-12-14\n   Authors: Chenyang Qin, Lanyong Xiang, Zhu You 等\n   https://doi.org/10.1063/5.0354904\n8. [Nature Electronics] A five-core CMOS-based Ising computing chip\n   关键词：CMOS\n   日期：2026-12-17\n   https://www.nature.com/articles/s41928-026-01744-8",
   "papers": [
     {
-      "source": "Nature Electronics",
-      "uid": "Nature Electronics:10.1038/s41928-026-01744-8",
-      "title": "A five-core CMOS-based Ising computing chip",
-      "url": "https://www.nature.com/articles/s41928-026-01744-8",
-      "published": "2026-12-17",
-      "authors": [],
-      "summary": "Nature Electronics, Published online: 17 December 2026; doi:10.1038/s41928-026-01744-8 An Ising solver chip that is based on complementary metal–oxide–semiconductor oscillators and contains five independent Ising cores with 46 all-to-all coupled oscillators per core can solve a random 45-spin problem in approximately 0.3 ms.",
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0352088",
+      "title": "Ultrathin YAlN-barrier GaN-channel high electron mobility transistors",
+      "url": "https://doi.org/10.1063/5.0352088",
+      "published": "2026-12-14",
+      "authors": [
+        "Juncheng Xiong",
+        "Md Mehedi Hasan Tanim",
+        "Jiangnan Liu",
+        "Yu-En Jeng",
+        "Rui Shen",
+        "Weitong Tian",
+        "Wesley Turner",
+        "Pengcheng Xu",
+        "Weifeng Wu",
+        "Zetian Mi",
+        "Patrick Fay"
+      ],
+      "summary": "YAlN has been investigated as a promising ultrawide-bandgap III-nitride barrier material for gallium nitride (GaN)-based high electron mobility transistors. In this work, we report YAlN/AlN/GaN high electron mobility transistors (HEMTs) grown by plasma-assisted molecular beam epitaxy with an ultrathin 3 nm YAlN barrier. The heterostructure exhibits a smooth as-grown surface morphology with a root mean square roughness of 0.4 nm. Fabricated devices with a 100 nm gate length show a threshold voltage of approximately −2 V, a peak extrinsic transconductance of 290 mS/mm, and a saturation current density of 1.05 A/mm. These extrinsic values were limited by the Ohmic contacts; much higher intrinsic performance is supported by the YAlN/AlN/GaN structure. Temperature-dependent measurements from 298 to 473 K show that the devices offer excellent Vth stability and maintain an extrinsic saturation current density of 0.90 A/mm and a peak transconductance of 260 mS/mm at 473 K. These results demonstrate the potential of epitaxial YAlN barriers for GaN-based HEMTs in high-temperature environments.",
+      "score": 15,
+      "priority": 3,
+      "highlights": [
+        "transistor",
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、GaN方向，围绕“Ultrathin YAlN-barrier GaN-channel high electron mobility transistors”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、GaN方向，围绕“Ultrathin YAlN-barrier GaN-channel high electron mobility transistors”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 晶体管、GaN.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Ultrathin YAlN-barrier GaN-channel high electron mobility transistors.",
+      "reading_notes": "Focus: 晶体管、GaN.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Ultrathin YAlN-barrier GaN-channel high electron mobility transistors."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0359992",
+      "title": "Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interfaces by crystal heterogeneous integration (CHI)",
+      "url": "https://doi.org/10.1063/5.0359992",
+      "published": "2026-12-14",
+      "authors": [
+        "Justin F. Melkun",
+        "Keith Markham",
+        "Mohammad Rabbani",
+        "Brian Little",
+        "Fu-Chen Hsiao",
+        "Dennis C. DeFevere",
+        "Dave A. Vanderwater",
+        "Chris R. Winkler",
+        "Jonathan J. Wierer",
+        "Fred Kish"
+      ],
+      "summary": "Crystal heterogeneous integration (CHI) is a recently developed advanced direct wafer bonding technique, where a column V overpressure is provided in addition to elevated temperature and pressure during bonding. CHI has demonstrated substantially improved capability for direct wafer bonding of a variety of III–V compound semiconductors, including III-nitrides. In this paper, the CHI technique is employed to realize low-resistance n-type GaN–GaN bonded interfaces. Additionally, the impact of crystal polarity and misalignment on the electrical properties of these interfaces is reported. N-type GaN–GaN bonded interfaces with Ga–Ga and Ga–N interfacial polarities are demonstrated with wafer-bonded interfacial resistivities of 1 × 10−4 and 4 × 10−5 Ω cm2, respectively.",
+      "score": 13,
+      "priority": 2,
+      "highlights": [
+        "wafer",
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注wafer、GaN方向，围绕“Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interface…”展开。摘要显示，文章重点涉及制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注wafer、GaN方向，围绕“Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interface…”展开。摘要显示，文章重点涉及制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: wafer、GaN.\nWhat to check: 性能提升、接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interfaces by crystal het….",
+      "reading_notes": "Focus: wafer、GaN.\nWhat to check: 性能提升、接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Low-resistance Ohmic conduction across direct wafer-bonded n-type GaN interfaces by crystal het…."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0353834",
+      "title": "Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrystalline diamond",
+      "url": "https://doi.org/10.1063/5.0353834",
+      "published": "2026-12-14",
+      "authors": [
+        "Yisen Luo",
+        "Haidi Wu",
+        "Ke Qin",
+        "Lechen Zhang",
+        "Zizhi Ban",
+        "Dong Wang",
+        "Jing Ning"
+      ],
+      "summary": "Polycrystalline diamond is an ideal substrate for GaN-based power devices owing to its high thermal conductivity. However, the large lattice mismatch between GaN and diamond, together with the random crystallographic orientations of polycrystalline diamond, leads to critical challenges in GaN epitaxy. This study proposes a van der Waals-enhanced AlN nucleation strategy that utilizes the characteristic of two-dimensional materials without dangling bonds to shield the influence of polycrystalline substrates, facilitating ordered and uniform nucleation of AlN and improving the crystalline quality of the epitaxially grown GaN thin films. Results reveal that when four layers of h-BN are inserted on a polycrystalline diamond substrate, it can facilitate the ordered nucleation of AlN along the c-axis. The surface roughness is reduced from 40.3 nm for direct epitaxy to 3.96 nm, and the full width at half maximum of the XRD rocking curve for the AlN (002) plane is only 1.52°, substantially suppressing dislocation defects within the nucleation layer. Finally, a single-crystalline GaN thin film was epitaxially grown on this nucleation layer, with an internal biaxial stress of merely 0.078 GPa and full widths at half maximum of 0.86° and 1.27° for the (002) and (102) XRD rocking curves, respectively. This strategy breaks through the inherent limitations of polycrystalline diamond substrates for GaN epitaxy, providing a novel technical route for the scalable fabrication of high-performance GaN-on-diamond devices.",
       "score": 11,
-      "priority": 1,
+      "priority": 2,
       "highlights": [
-        "CMOS"
+        "epitaxy",
+        "GaN"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS方向，围绕“A five-core CMOS-based Ising computing chip”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS方向，围绕“A five-core CMOS-based Ising computing chip”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: CMOS.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A five-core CMOS-based Ising computing chip.",
-      "reading_notes": "Focus: CMOS.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A five-core CMOS-based Ising computing chip."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.24362v1",
-      "title": "Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalable Graphene Field-Effect Transistor Fabrication",
-      "url": "https://arxiv.org/abs/2612.24362v1",
-      "published": "2026-12-15",
-      "authors": [
-        "Anni Virta",
-        "Miika Soikkeli",
-        "Anton Murros",
-        "Leire Morillo",
-        "Alba Centeno",
-        "Amaia Rebollo",
-        "Amaia Zurutuza",
-        "Olli-Pekka Kilpi"
-      ],
-      "summary": "Graphene field-effect transistors (GFETs) are highly sensitive to surface adsorbates, making device performance susceptible to extrinsic doping, hysteresis, and carrier mobility degradation. While encapsulation can mitigate the influence of these adsorbates, the chemically inert surface of graphene limits dielectric nucleation, complicating the deposition and often requiring surface modification. Here, we present a systematic comparison of atomic layer deposited (ALD) Al2O3 encapsulation strategies, investigating the impact of metal seeding and pre-deposition annealing on the electrical performance of GFETs. Three distinct encapsulation approaches are applied on an identical device platform, allowing for a statistical analysis of Dirac voltage, hysteresis, and carrier mobility. Metal-seeded encapsulation yields near-zero Dirac voltages (~0.2 V) with reduced device-to-device variability and significantly decreased hysteresis compared to direct ALD. The improved electrical performance, however, is accompanied by reduced carrier mobility likely due to increased graphene-dielectric interface scattering. An additional annealing step restores the carrier mobility while preserving the improved charge-neutrality-point stability offered by metal seeding. Mobilities exceeding 2000 cm2 V-1 s-1 are maintained across all encapsulation strategies. These findings provide quantitative insight into scalable GFET encapsulation strategies.",
-      "score": 11,
-      "priority": 1,
-      "highlights": [
-        "transistor"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalab…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalab…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 晶体管.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalable Graphene Fiel….",
-      "reading_notes": "Focus: 晶体管.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalable Graphene Fiel…."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.19609v1",
-      "title": "A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Transistors",
-      "url": "https://arxiv.org/abs/2612.19609v1",
-      "published": "2026-12-12",
-      "authors": [
-        "Shaan Sidhwani",
-        "Utkarsh Misra",
-        "Philip Varkey",
-        "Deji Akinwande",
-        "Jean Anne C. Incorvia"
-      ],
-      "summary": "Ionically gated graphene electrochemical random-access memory (ECRAM) devices are in development as synaptic elements for neuromorphic computing and biosensing, but their integration into larger circuits requires compact models that capture their transient, history-dependent conductance. Existing graphene field-effect transistor and ECRAM models are quasi-static and do not address pulse-driven potentiation, depression, and retention. In this work, we develop an equivalent electrical model for graphene-ionic ECRAM synaptic elements and validate it against experimentally measured device behavior. A physics-based compact circuit model is implemented in Keysight Advanced Design System, and model parameters are fit to devices fabricated using two ionic polymer membranes of different thickness to validate the model's ability to reproduce thickness-dependent changes in conductance modulation and temporal response. Rather than explicitly modeling ion transport at the microscopic or atomistic level, the model provides an electrical equivalent of the experimentally observed device dynamics. These results establish a practical framework for incorporating graphene-ionic synaptic devices into circuit simulations and evaluating their integration into larger computing and sensing architectures. In addition to enabling system level analysis of the synaptic elements, the model also provides design guidance by predicting how changes in device geometry affect conductance modulation during programming.",
-      "score": 8,
-      "priority": 1,
-      "highlights": [
-        "transistor"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artifici…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artifici…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 晶体管.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Tran….",
-      "reading_notes": "Focus: 晶体管.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Tran…."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.26161v1",
-      "title": "Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis",
-      "url": "https://arxiv.org/abs/2612.26161v1",
-      "published": "2026-12-16",
-      "authors": [
-        "Liankai Zheng",
-        "Haowen Zhang",
-        "Gangping Yan",
-        "Zikang Mei",
-        "Yu Huang",
-        "Yaoxu Meng",
-        "Kai Jiang",
-        "Haoran Zhao",
-        "Zhiyu Lin",
-        "Xiuyan Li",
-        "Xueli Ma",
-        "Guilei Wang",
-        "Hao Meng",
-        "Xiaojun Guo",
-        "Mengwei Si"
-      ],
-      "summary": "Rapid advances in large language models (LLMs) and AI agents offer new opportunities to accelerate semiconductor research by linking experiments directly to modeling and analysis. In this work, we present Semiconductor agent Harness for Automated Research and Physics (SHARP), an LLM-based agent harness that integrates multi-agent collaboration, expert-defined protocols, and programmable instruments to automate semiconductor device characterization and analysis. Three cases on oxide semiconductor transistors demonstrate its capabilities. First, SHARP measured the current-voltage and capacitance-voltage characteristics of an oxide semiconductor transistor and used the data to construct a SPICE-compatible compact model. Second, it autonomously selected complementary electrical measurements to extract and analyze dielectric defect distributions and channel defect distributions in oxide semiconductor transistors. Third, it characterized and modeled positive bias temperature instability to evaluate the degradation mechanisms. In all three studies, SHARP substantially shortened the time required for the tasks compared with conventional expert-driven workflows. These results demonstrate the potential of LLM-based agent harness to accelerate semiconductor device research, from electrical measurement to circuit model development and physical mechanisms.",
-      "score": 12,
-      "priority": 0,
-      "highlights": [
-        "semiconductor"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体方向，围绕“Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modelin…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体方向，围绕“Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modelin…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 半导体.\nWhat to check: 可靠性与稳定性、与既有工艺平台的集成价值.\nContext: Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis.",
-      "reading_notes": "Focus: 半导体.\nWhat to check: 可靠性与稳定性、与既有工艺平台的集成价值.\nContext: Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis."
-    },
-    {
-      "source": "Nature Electronics",
-      "uid": "Nature Electronics:10.1038/s41928-026-01749-3",
-      "title": "An automated transfer platform for two-dimensional device integration",
-      "url": "https://www.nature.com/articles/s41928-026-01749-3",
-      "published": "2026-12-17",
-      "authors": [],
-      "summary": "Nature Electronics, Published online: 17 December 2026; doi:10.1038/s41928-026-01749-3 A fully automated transfer platform that uses a robotic arm and an ultrathin polymer interfacial layer can be used to fabricate wafer-scale integrated circuits based on two-dimensional semiconductors.",
-      "score": 7,
-      "priority": 0,
-      "highlights": [],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“An automated transfer platform for two-dimensional device integration”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“An automated transfer platform for two-dimensional device integration”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 与既有工艺平台的集成价值.\nContext: An automated transfer platform for two-dimensional device integration.",
-      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 与既有工艺平台的集成价值.\nContext: An automated transfer platform for two-dimensional device integration."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy、GaN方向，围绕“Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrys…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy、GaN方向，围绕“Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrys…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: epitaxy、GaN.\nWhat to check: 性能提升.\nContext: Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrystalline diamond.",
+      "reading_notes": "Focus: epitaxy、GaN.\nWhat to check: 性能提升.\nContext: Van der Waals-enhanced AlN nucleation via h-BN for GaN film epitaxy on polycrystalline diamond."
     },
     {
       "source": "arXiv",
@@ -140,8 +109,8 @@
         "Siddharth Rajan"
       ],
       "summary": "III-nitride heterojunction bipolar transistors (HBTs) are promising for high-power and high-frequency applications. Unlike lateral AlGaN/GaN HEMTs, they are less affected by trap-related dispersion and field crowding. However, III-nitride HBTs still exhibit lower performance due to the limitations of p-type GaN. Limitations include inefficient minority-carrier transport and low hole concentration. In this work, we demonstrate an N-polar AlGaN/GaN HBT with a compositionally graded base. The graded base introduces distributive negative polarization charge that enhances polarization-induced hole accumulation in the base. Graded base also offers quasi-electric field which assists minority-electron transport through drift, in addition to diffusion. Consequently, the fabricated device achieves a state-of-the-art peak current gain of ~285 and a peak differential current gain of ~380 for N polarity. The HBT also delivers a maximum emitter-area-normalized current density of 20 kA/cm^2 for a 10 x 10 um^2 emitter, 0.44mΩ.cm^2 specific on resistance, an open-base and open-emitter breakdown voltages of 57 V and 70 V, respectively, for a 300 nm collector. These results demonstrate the potential of polarization and band engineering to enhance III-nitride HBT performance.",
-      "score": 6,
-      "priority": 0,
+      "score": 8,
+      "priority": 2,
       "highlights": [
         "GaN"
       ],
@@ -161,8 +130,8 @@
         "Rui Hu"
       ],
       "summary": "The ultrathin AlN layer at the AlGaN/GaN interface of a high-electron-mobility transistor (HEMT) adjoins the narrow electron channel whose thermal resistance is dominated by lateral heat spreading. Using atomistic Green's functions with Buttiker probes that switch phase, we combine one- and two-dimensional models. A single AlN cavity lowers the coherence indicator from near unity to about 0.3 through Fabry-Perot interference, and two-dimensional wave-field diagnostics confirm genuine spatial coherence that vanishes under phase randomization. The net spreading resistance, however, changes by only -5.9%, the small residual of opposing absorption and reinjection effects. As a trace over frequencies and internal degrees of freedom, it is insensitive to off-diagonal phase, and anharmonic anchors alter it by less than 2%. Spatial wave coherence is real in the AlN monolayer but does not control net lateral spreading, leaving the AlN shunt intact.",
-      "score": 6,
-      "priority": 0,
+      "score": 8,
+      "priority": 2,
       "highlights": [
         "GaN"
       ],
@@ -172,25 +141,81 @@
       "reading_notes": "Focus: GaN.\nWhat to check: 接触/互连相关指标.\nContext: Spatial Wave Coherence in the AlN Space Layer of AlGaN/GaN HEMTs: Present in the Wave Field but…."
     },
     {
-      "source": "Nature Materials",
-      "uid": "Nature Materials:10.1038/s41563-026-02833-x",
-      "title": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor",
-      "url": "https://www.nature.com/articles/s41563-026-02833-x",
-      "published": "2026-12-18",
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0358190",
+      "title": "TMAH crystallographic etching: A post-lithographic geometry-engineering method for high-performance GaN devices",
+      "url": "https://doi.org/10.1063/5.0358190",
+      "published": "2026-12-14",
+      "authors": [
+        "Amirhossein Esteghamat",
+        "Mohammad Rezaei",
+        "Mounir Driss Mensi",
+        "Elison Matioli"
+      ],
+      "summary": "Tetramethylammonium hydroxide (TMAH) has been widely employed in GaN processing for surface treatment, plasma-damage removal, and crystallographically selective etching, but its application to post-lithographic geometry engineering of complex three-dimensional GaN devices has not been systematically investigated. In this work, we investigate the crystallographic etching behavior of TMAH on GaN and establish the influence of crystallographic orientation, temperature, and transport-limited etching on the geometry evolution of nanoscale GaN structures. Transmission electron microscopy and x-ray photoelectron spectroscopy further reveal the formation of a thin Ga–O(N)-rich interfacial layer during TMAH treatment, demonstrating that the crystallographic etching process simultaneously provides self-passivation of the newly formed GaN surfaces. The practical utility of the developed methodology is demonstrated through the fabrication of enhancement-mode multichannel GaN HEMTs, starting from lithographically defined fin widths substantially larger than those required by the final device geometry and crystallographically trimming them to the dimensions required for E-mode operation. This approach preserves low on-resistance and high breakdown voltage, providing a more manufacturable route toward next-generation multichannel GaN power HEMTs. In addition, the simultaneous self-passivation of the evolved fins results in a subthreshold swing of 60 mV/dec and negligible threshold-voltage hysteresis of 0.05 V. These results establish TMAH as a deterministic post-lithographic geometry- and interface-engineering methodology for advanced GaN device fabrication.",
+      "score": 8,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“TMAH crystallographic etching: A post-lithographic geometry-engineering method …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“TMAH crystallographic etching: A post-lithographic geometry-engineering method …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: TMAH crystallographic etching: A post-lithographic geometry-engineering method for high-perform….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: TMAH crystallographic etching: A post-lithographic geometry-engineering method for high-perform…."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0354904",
+      "title": "A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne detector with 40-GHz intermediate-frequency bandwidth",
+      "url": "https://doi.org/10.1063/5.0354904",
+      "published": "2026-12-14",
+      "authors": [
+        "Chenyang Qin",
+        "Lanyong Xiang",
+        "Zhu You",
+        "Boyang Xu",
+        "Shang Jiao",
+        "Xinxing Li",
+        "Dong Li",
+        "Lu Liu",
+        "Yang Shangguan",
+        "Lele Wang",
+        "Jiandong Sun",
+        "Hua Qin"
+      ],
+      "summary": "We establish a nonlinear transmission line (NLTL) mixing model that quantifies local-oscillator-induced capacitance modulation in heterojunction Schottky barrier diodes (SBDs) and the resulting distributed radio-frequency-to-intermediate-frequency (IF) conversion. A quasi-one-dimensional SBD structure is introduced to address the key challenge of simultaneously achieving high-sensitivity detection and wideband IF output in capacitive diodes. Furthermore, the characteristic impedance of the NLTL is engineered to approximately 50 Ω for broadband IF power delivery, while an efficient waveguide-coupling structure is employed to enhance terahertz coupling efficiency for high-sensitivity detection. Then, we develop an AlGaN/GaN NLTL detector that achieves a noise-equivalent power of −154 dBm/Hz at 110.88 GHz and exhibits a single-sideband IF bandwidth of 40 GHz at room temperature. These results offer a promising route toward high-sensitivity heterodyne receivers with wide IF bandwidth.",
+      "score": 8,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne …”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看性能提升、效率/耦合表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne …”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看性能提升、效率/耦合表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现.\nContext: A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne detector with 40….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、效率/耦合表现.\nContext: A waveguide-coupled terahertz AlGaN/GaN nonlinear transmission line heterodyne detector with 40…."
+    },
+    {
+      "source": "Nature Electronics",
+      "uid": "Nature Electronics:10.1038/s41928-026-01744-8",
+      "title": "A five-core CMOS-based Ising computing chip",
+      "url": "https://www.nature.com/articles/s41928-026-01744-8",
+      "published": "2026-12-17",
       "authors": [],
-      "summary": "Nature Materials, Published online: 18 December 2026; doi:10.1038/s41563-026-02833-x Detecting biomarkers at ultralow concentrations remains challenging with conventional biosensing approaches. A biosensor integrating spray-coated MXene nanosheets with a non-Hermitian platform detects exosomes derived from human gastric carcinoma and gastric epithelial cells at concentrations as low as 103 particles per millilitre.",
-      "score": 5,
-      "priority": 0,
-      "highlights": [],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biose…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biose…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 先进尺度下的可扩展性.\nContext: Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor.",
-      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 先进尺度下的可扩展性.\nContext: Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor."
+      "summary": "Nature Electronics, Published online: 17 December 2026; doi:10.1038/s41928-026-01744-8 An Ising solver chip that is based on complementary metal–oxide–semiconductor oscillators and contains five independent Ising cores with 46 all-to-all coupled oscillators per core can solve a random 45-spin problem in approximately 0.3 ms.",
+      "score": 11,
+      "priority": 1,
+      "highlights": [
+        "CMOS"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS方向，围绕“A five-core CMOS-based Ising computing chip”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS方向，围绕“A five-core CMOS-based Ising computing chip”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: CMOS.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A five-core CMOS-based Ising computing chip.",
+      "reading_notes": "Focus: CMOS.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A five-core CMOS-based Ising computing chip."
     }
   ],
   "errors": [],
-  "report_url": "/index.html",
-  "report_url_pc": "/desktop.html",
-  "report_url_mobile": "/mobile.html",
-  "generated_at": "2026-12-19T00:30:00+00:00"
+  "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
+  "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
+  "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
+  "generated_at": "2026-12-20T00:30:00+00:00"
 }
