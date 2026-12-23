@@ -1,9 +1,133 @@
 {
   "ok": true,
-  "new_count": 1,
+  "new_count": 13,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-22）\nSources: arXiv / Science Advances / Nature Electronics / Nature Materials / IEEE EDL / PRL\n命中 1 篇；Intel/TSMC 重点 0 篇\n1. [arXiv] Cryogenic subthreshold spectroscopy of defect states in monolayer MoS2 transistors\n   关键词：transistor\n   日期：2026-12-18\n   Authors: Anna Bethke, Jing Xie, Umberto Celano 等\n   https://arxiv.org/abs/2612.29599v1",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-23）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 2 篇\n1. [arXiv] AC Contact Resistance of Metal-Semiconductor Interface at THz Frequency for Thin-Film Trans…\n   关键词：transistor, semiconductor, contact resistance\n   日期：2026-12-20\n   Authors: M. A. Faisal, Chun Yun Kee, Peng Zhang 等\n   https://arxiv.org/abs/2612.32468v1\n2. [arXiv] Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs\n   关键词：GaN\n   日期：2026-12-21\n   Authors: Erfan Shabani, Tanmay Chavan, Sorena Shadzinavaz 等\n   https://arxiv.org/abs/2612.33536v1\n3. [arXiv] Oxygen Penetration and Transport Kinetics in Al1-xScxN Thin Films\n   关键词：GaN\n   日期：2026-12-19\n   Authors: Yinuo Zhang, Giovanni Esteves, Craig Moe 等\n   https://arxiv.org/abs/2612.31682v1\n4. [arXiv] SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport…\n   日期：2026-12-22\n   Authors: Mincheol Shin\n   https://arxiv.org/abs/2612.35181v1\n5. [arXiv] Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations\n   日期：2026-12-22\n   Authors: Adway Gupta, Cody Milne, Arunima K. Singh\n   https://arxiv.org/abs/2612.35400v1\n6. [arXiv] Multigap superconductivity and direct Rashba in proximitized Ge\n   日期：2026-12-21\n   Authors: Florinda Viñas Boström, Karsten Flensberg\n   https://arxiv.org/abs/2612.34921v1\n7. [arXiv] Spatial Oscillations of Temperature-Modulation Amplitude in Periodically Heated Semiconduct…\n   关键词：semiconductor\n   日期：2026-12-21\n   Authors: Milad Mozafarifard, Milad Nasiri, Lei Cao 等\n   https://arxiv.org/abs/2612.33742v1\n8. [arXiv] Generalized Bicycle Codes and Logical Gates on Spin-Qubit Railways\n   日期：2026-12-20\n   Authors: Arun John Moncy, Reza Dastbasteh, Josu Etxezarreta Martinez 等\n   https://arxiv.org/abs/2612.32961v1",
   "papers": [
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.32468v1",
+      "title": "AC Contact Resistance of Metal-Semiconductor Interface at THz Frequency for Thin-Film Transistors",
+      "url": "https://arxiv.org/abs/2612.32468v1",
+      "published": "2026-12-20",
+      "authors": [
+        "M. A. Faisal",
+        "Chun Yun Kee",
+        "Peng Zhang",
+        "L. K. Ang"
+      ],
+      "summary": "Minimizing contact resistance at metal-semiconductor or metal-oxide interfaces is important for charge injection and the performance of electronics. In this work, we identify an abnormal phenomenon at THz frequency that the total contact resistance of the interface can be lower than the summation of resistance from individual contact materials, yielding an effective negative AC contact resistance. Such a negative value corresponds to lower power dissipation in the metal-semiconductor heterostructure than the bulk reference. Using metal-oxide contacts from thin-film transistors (TFT) as examples, we determine the operating conditions for this abnormal regime for both edge (lateral) and top/bottom (vertical) contacts at the sub-100 nm scale, which are highly sensitive on the electrical properties of the materials and size of the contacts (length, width, and thickness). For more complicated geometries, the numerically simulated electric fields can be applied to our model to calculate the AC contact resistance. Our model provides a useful tool to minimize AC contact resistance by using suitable materials (a-Si, IGZO, ITO, ZnO, and other widely used oxides) and optimizing device geometries for next-generation high frequency THz electronics.",
+      "score": 12,
+      "priority": 2,
+      "highlights": [
+        "transistor",
+        "semiconductor",
+        "contact resistance"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、半导体、接触电阻方向，围绕“AC Contact Resistance of Metal-Semiconductor Interface at THz Frequency for Thi…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、半导体、接触电阻方向，围绕“AC Contact Resistance of Metal-Semiconductor Interface at THz Frequency for Thi…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 晶体管、半导体、接触电阻.\nWhat to check: 性能提升、先进尺度下的可扩展性、接触/互连相关指标.\nContext: AC Contact Resistance of Metal-Semiconductor Interface at THz Frequency for Thin-Film Transisto….",
+      "reading_notes": "Focus: 晶体管、半导体、接触电阻.\nWhat to check: 性能提升、先进尺度下的可扩展性、接触/互连相关指标.\nContext: AC Contact Resistance of Metal-Semiconductor Interface at THz Frequency for Thin-Film Transisto…."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0362777",
+      "title": "Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by metalorganic vapor phase epitaxy",
+      "url": "https://doi.org/10.1063/5.0362777",
+      "published": "2026-12-21",
+      "authors": [
+        "Atsuhisa Izumi",
+        "Yoichi Kawakami",
+        "Mitsuru Funato"
+      ],
+      "summary": "Far-UVC LEDs based on isolated monolayer (ML) GaN quantum wells (QWs), rather than short-period superlattices, are proposed, and their feasibility is demonstrated. LEDs incorporating 1-ML GaN/Al(Ga)N QWs are fabricated using the industrially important technique of metalorganic vapor phase epitaxy. The room-temperature electroluminescence spectra exhibit single-peak emissions at 228 nm from the LED with 1-ML GaN/AlN QWs and at 243 nm from the LED with 1-ML GaN/AlGaN QWs. The emission wavelengths remain relatively stable against variations in injection current, which may result from strong carrier confinement in ultrathin QWs suppressing the quantum-confined Stark effect.",
+      "score": 11,
+      "priority": 2,
+      "highlights": [
+        "epitaxy",
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy、GaN方向，围绕“Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by met…”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看效率/耦合表现、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy、GaN方向，围绕“Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by met…”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看效率/耦合表现、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: epitaxy、GaN.\nWhat to check: 效率/耦合表现、可靠性与稳定性.\nContext: Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by metalorganic vapor ….",
+      "reading_notes": "Focus: epitaxy、GaN.\nWhat to check: 效率/耦合表现、可靠性与稳定性.\nContext: Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by metalorganic vapor …."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0352098",
+      "title": "Bonding-induced interfacial disorder selectively suppresses elastic phonon transport across GaN/Si interfaces",
+      "url": "https://doi.org/10.1063/5.0352098",
+      "published": "2026-12-21",
+      "authors": [
+        "Chen Luo",
+        "Rui Huang",
+        "Chenglong Jiang",
+        "Shiqian Hu",
+        "Junhao Chu",
+        "Xing Wu"
+      ],
+      "summary": "Direct GaN/Si integration by surface-activated bonding avoids the high-temperature growth and thick buffer layers required for heteroepitaxy, but the bonding-induced amorphous interlayer can impede heat dissipation. Here, we combine interfacial characterization, finite-element analysis, and nonequilibrium molecular dynamics to clarify how this interlayer affects mechanical integrity and spectral phonon transport. Transmission electron microscopy reveals a continuous amorphous layer at the bonded interface. The bonding strength reaches 10.5 MPa after annealing at 500 °C, whereas higher-temperature annealing produces edge-localized stress and interfacial delamination. As the disordered interfacial region thickens, the spectral interfacial thermal conductance decreases by more than 50%. This reduction is dominated by the suppression of elastic phonon transmission below the approximate Si cutoff frequency of 16 THz, while the inelastic contribution above this cutoff changes only weakly. These results identify bonding-induced interfacial disorder, rather than the intrinsic phonon-spectrum mismatch, as the dominant source of thermal resistance in bonded GaN/Si heterostructures.",
+      "score": 8,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Bonding-induced interfacial disorder selectively suppresses elastic phonon tran…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Bonding-induced interfacial disorder selectively suppresses elastic phonon tran…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Bonding-induced interfacial disorder selectively suppresses elastic phonon transport across GaN….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Bonding-induced interfacial disorder selectively suppresses elastic phonon transport across GaN…."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.28544v1",
+      "title": "N-Polar AlGaN/GaN HBT with High Current Gain ~ 285",
+      "url": "https://arxiv.org/abs/2612.28544v1",
+      "published": "2026-12-17",
+      "authors": [
+        "Md Saklain Morshed",
+        "John Cobbinah",
+        "Zane J. -Eddine",
+        "Ijaas Mohamed",
+        "Jonathan Pratt",
+        "Akilesh Srikanth",
+        "Chandan Joishi",
+        "Siddharth Rajan"
+      ],
+      "summary": "III-nitride heterojunction bipolar transistors (HBTs) are promising for high-power and high-frequency applications. Unlike lateral AlGaN/GaN HEMTs, they are less affected by trap-related dispersion and field crowding. However, III-nitride HBTs still exhibit lower performance due to the limitations of p-type GaN. Limitations include inefficient minority-carrier transport and low hole concentration. In this work, we demonstrate an N-polar AlGaN/GaN HBT with a compositionally graded base. The graded base introduces distributive negative polarization charge that enhances polarization-induced hole accumulation in the base. Graded base also offers quasi-electric field which assists minority-electron transport through drift, in addition to diffusion. Consequently, the fabricated device achieves a state-of-the-art peak current gain of ~285 and a peak differential current gain of ~380 for N polarity. The HBT also delivers a maximum emitter-area-normalized current density of 20 kA/cm^2 for a 10 x 10 um^2 emitter, 0.44mΩ.cm^2 specific on resistance, an open-base and open-emitter breakdown voltages of 57 V and 70 V, respectively, for a 300 nm collector. These results demonstrate the potential of polarization and band engineering to enhance III-nitride HBT performance.",
+      "score": 8,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“N-Polar AlGaN/GaN HBT with High Current Gain ~ 285”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“N-Polar AlGaN/GaN HBT with High Current Gain ~ 285”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: N-Polar AlGaN/GaN HBT with High Current Gain ~ 285.",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: N-Polar AlGaN/GaN HBT with High Current Gain ~ 285."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.33536v1",
+      "title": "Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs",
+      "url": "https://arxiv.org/abs/2612.33536v1",
+      "published": "2026-12-21",
+      "authors": [
+        "Erfan Shabani",
+        "Tanmay Chavan",
+        "Sorena Shadzinavaz",
+        "Umesh K. Mishra",
+        "Elaheh Ahmadi"
+      ],
+      "summary": "An accurate fit to the S-parameters does not guarantee that the elements of a small-signal equivalent circuit are physically meaningful. This paper presents a modified small-signal equivalent circuit for GaN HEMTs in which the four capacitances of the intrinsic two-port network are the derivatives of the gate and drain charges (charge consistency) and each delay corresponds to an identified physical process (delay consistency). A distributed-channel analysis shows that the negative drain-source capacitance commonly reported in the triode region is a channel delay interpreted as a capacitance. The modified circuit adds three current sources that represent the transit charge of the velocity-saturated channel, with the transit time as the only new parameter. The method is verified on a simulated N-polar deep-recess GaN HEMT, for which the terminal charges, the potential, and the electron density are known at every bias. The proposed circuit makes the drain capacitances consistent with the simulated drain-side charge, decomposes the transconductance delay into identified contributions, and reproduces the S-parameters with a median residual of 0.004% from 1 to 50 GHz over 775 bias points.",
+      "score": 5,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看器件性能、实验结果和潜在应用价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看器件性能、实验结果和潜在应用价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 器件性能、实验结果和潜在应用价值.\nContext: Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs.",
+      "reading_notes": "Focus: GaN.\nWhat to check: 器件性能、实验结果和潜在应用价值.\nContext: Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs."
+    },
     {
       "source": "Nature Electronics",
       "uid": "Nature Electronics:10.1038/s41928-026-01744-8",
@@ -21,33 +145,6 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS方向，围绕“A five-core CMOS-based Ising computing chip”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: CMOS.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A five-core CMOS-based Ising computing chip.",
       "reading_notes": "Focus: CMOS.\nWhat to check: 与既有工艺平台的集成价值.\nContext: A five-core CMOS-based Ising computing chip."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.24362v1",
-      "title": "Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalable Graphene Field-Effect Transistor Fabrication",
-      "url": "https://arxiv.org/abs/2612.24362v1",
-      "published": "2026-12-15",
-      "authors": [
-        "Anni Virta",
-        "Miika Soikkeli",
-        "Anton Murros",
-        "Leire Morillo",
-        "Alba Centeno",
-        "Amaia Rebollo",
-        "Amaia Zurutuza",
-        "Olli-Pekka Kilpi"
-      ],
-      "summary": "Graphene field-effect transistors (GFETs) are highly sensitive to surface adsorbates, making device performance susceptible to extrinsic doping, hysteresis, and carrier mobility degradation. While encapsulation can mitigate the influence of these adsorbates, the chemically inert surface of graphene limits dielectric nucleation, complicating the deposition and often requiring surface modification. Here, we present a systematic comparison of atomic layer deposited (ALD) Al2O3 encapsulation strategies, investigating the impact of metal seeding and pre-deposition annealing on the electrical performance of GFETs. Three distinct encapsulation approaches are applied on an identical device platform, allowing for a statistical analysis of Dirac voltage, hysteresis, and carrier mobility. Metal-seeded encapsulation yields near-zero Dirac voltages (~0.2 V) with reduced device-to-device variability and significantly decreased hysteresis compared to direct ALD. The improved electrical performance, however, is accompanied by reduced carrier mobility likely due to increased graphene-dielectric interface scattering. An additional annealing step restores the carrier mobility while preserving the improved charge-neutrality-point stability offered by metal seeding. Mobilities exceeding 2000 cm2 V-1 s-1 are maintained across all encapsulation strategies. These findings provide quantitative insight into scalable GFET encapsulation strategies.",
-      "score": 11,
-      "priority": 1,
-      "highlights": [
-        "transistor"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalab…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalab…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 晶体管.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalable Graphene Fiel….",
-      "reading_notes": "Focus: 晶体管.\nWhat to check: 性能提升、可靠性与稳定性.\nContext: Systematic Evaluation of Metal-Seeded Al2O3 Encapsulation Strategies for Scalable Graphene Fiel…."
     },
     {
       "source": "arXiv",
@@ -75,122 +172,33 @@
     },
     {
       "source": "arXiv",
-      "uid": "arxiv:2612.26161v1",
-      "title": "Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis",
-      "url": "https://arxiv.org/abs/2612.26161v1",
-      "published": "2026-12-16",
+      "uid": "arxiv:2612.31682v1",
+      "title": "Oxygen Penetration and Transport Kinetics in Al1-xScxN Thin Films",
+      "url": "https://arxiv.org/abs/2612.31682v1",
+      "published": "2026-12-19",
       "authors": [
-        "Liankai Zheng",
-        "Haowen Zhang",
-        "Gangping Yan",
-        "Zikang Mei",
-        "Yu Huang",
-        "Yaoxu Meng",
-        "Kai Jiang",
-        "Haoran Zhao",
-        "Zhiyu Lin",
-        "Xiuyan Li",
-        "Xueli Ma",
-        "Guilei Wang",
-        "Hao Meng",
-        "Xiaojun Guo",
-        "Mengwei Si"
+        "Yinuo Zhang",
+        "Giovanni Esteves",
+        "Craig Moe",
+        "Jamie Ford",
+        "Roy H. Olsson",
+        "Eric A. Stach"
       ],
-      "summary": "Rapid advances in large language models (LLMs) and AI agents offer new opportunities to accelerate semiconductor research by linking experiments directly to modeling and analysis. In this work, we present Semiconductor agent Harness for Automated Research and Physics (SHARP), an LLM-based agent harness that integrates multi-agent collaboration, expert-defined protocols, and programmable instruments to automate semiconductor device characterization and analysis. Three cases on oxide semiconductor transistors demonstrate its capabilities. First, SHARP measured the current-voltage and capacitance-voltage characteristics of an oxide semiconductor transistor and used the data to construct a SPICE-compatible compact model. Second, it autonomously selected complementary electrical measurements to extract and analyze dielectric defect distributions and channel defect distributions in oxide semiconductor transistors. Third, it characterized and modeled positive bias temperature instability to evaluate the degradation mechanisms. In all three studies, SHARP substantially shortened the time required for the tasks compared with conventional expert-driven workflows. These results demonstrate the potential of LLM-based agent harness to accelerate semiconductor device research, from electrical measurement to circuit model development and physical mechanisms.",
-      "score": 12,
-      "priority": 0,
-      "highlights": [
-        "semiconductor"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体方向，围绕“Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modelin…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体方向，围绕“Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modelin…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 半导体.\nWhat to check: 可靠性与稳定性、与既有工艺平台的集成价值.\nContext: Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis.",
-      "reading_notes": "Focus: 半导体.\nWhat to check: 可靠性与稳定性、与既有工艺平台的集成价值.\nContext: Toward Autonomous Semiconductor Device Research: AI-Driven Measurement, Modeling, and Analysis."
-    },
-    {
-      "source": "Nature Electronics",
-      "uid": "Nature Electronics:10.1038/s41928-026-01749-3",
-      "title": "An automated transfer platform for two-dimensional device integration",
-      "url": "https://www.nature.com/articles/s41928-026-01749-3",
-      "published": "2026-12-17",
-      "authors": [],
-      "summary": "Nature Electronics, Published online: 17 December 2026; doi:10.1038/s41928-026-01749-3 A fully automated transfer platform that uses a robotic arm and an ultrathin polymer interfacial layer can be used to fabricate wafer-scale integrated circuits based on two-dimensional semiconductors.",
-      "score": 7,
-      "priority": 0,
-      "highlights": [],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“An automated transfer platform for two-dimensional device integration”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“An automated transfer platform for two-dimensional device integration”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 与既有工艺平台的集成价值.\nContext: An automated transfer platform for two-dimensional device integration.",
-      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 与既有工艺平台的集成价值.\nContext: An automated transfer platform for two-dimensional device integration."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.28544v1",
-      "title": "N-Polar AlGaN/GaN HBT with High Current Gain ~ 285",
-      "url": "https://arxiv.org/abs/2612.28544v1",
-      "published": "2026-12-17",
-      "authors": [
-        "Md Saklain Morshed",
-        "John Cobbinah",
-        "Zane J. -Eddine",
-        "Ijaas Mohamed",
-        "Jonathan Pratt",
-        "Akilesh Srikanth",
-        "Chandan Joishi",
-        "Siddharth Rajan"
-      ],
-      "summary": "III-nitride heterojunction bipolar transistors (HBTs) are promising for high-power and high-frequency applications. Unlike lateral AlGaN/GaN HEMTs, they are less affected by trap-related dispersion and field crowding. However, III-nitride HBTs still exhibit lower performance due to the limitations of p-type GaN. Limitations include inefficient minority-carrier transport and low hole concentration. In this work, we demonstrate an N-polar AlGaN/GaN HBT with a compositionally graded base. The graded base introduces distributive negative polarization charge that enhances polarization-induced hole accumulation in the base. Graded base also offers quasi-electric field which assists minority-electron transport through drift, in addition to diffusion. Consequently, the fabricated device achieves a state-of-the-art peak current gain of ~285 and a peak differential current gain of ~380 for N polarity. The HBT also delivers a maximum emitter-area-normalized current density of 20 kA/cm^2 for a 10 x 10 um^2 emitter, 0.44mΩ.cm^2 specific on resistance, an open-base and open-emitter breakdown voltages of 57 V and 70 V, respectively, for a 300 nm collector. These results demonstrate the potential of polarization and band engineering to enhance III-nitride HBT performance.",
-      "score": 6,
-      "priority": 0,
+      "summary": "Oxidation can influence the chemical stability and functionality of AlScN-based devices, but its dependence on growth and microstructure remains insufficiently understood. Here, Al1-xScxN films grown by metal organic chemical vapor deposition and co-sputtering are compared using secondary ion mass spectrometry after air exposure at room temperature and after annealing at 373 to 773 K. The film deposited by metal organic chemical vapor exhibits little change in characteristic penetration depth over several months, with changes after annealing largely confined to the region near the surface. In contrast, sputtered films exhibit more pronounced subsurface oxygen diffusion with exposure time and annealing temperature, consistent with a contribution from grain boundary transport. Utilizing a Harrison diffusion kinetics analysis, we find diffusion coefficients of approximately 10^-17 to 10^-15 cm2/s and activation energies of 0.04 to 0.11 eV. Films with higher Sc contents exhibit larger diffusivities. At similar Sc contents, a film grown on Pt (111) also exhibits larger values than one from on GaN (002), although composition, thickness, and microstructural contributions remain coupled. These findings highlight the importance of growth conditions and microstructure in evaluating oxygen diffusion and the environmental stability of AlScN thin films. Furthermore, the result also suggests that protective capping layers is particularly important for ultrathin Al1-xScxN devices especially during thermal processing or under air exposure.",
+      "score": 5,
+      "priority": 1,
       "highlights": [
         "GaN"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“N-Polar AlGaN/GaN HBT with High Current Gain ~ 285”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“N-Polar AlGaN/GaN HBT with High Current Gain ~ 285”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: N-Polar AlGaN/GaN HBT with High Current Gain ~ 285.",
-      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: N-Polar AlGaN/GaN HBT with High Current Gain ~ 285."
-    },
-    {
-      "source": "Nature Materials",
-      "uid": "Nature Materials:10.1038/s41563-026-02833-x",
-      "title": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor",
-      "url": "https://www.nature.com/articles/s41563-026-02833-x",
-      "published": "2026-12-18",
-      "authors": [],
-      "summary": "Nature Materials, Published online: 18 December 2026; doi:10.1038/s41563-026-02833-x Detecting biomarkers at ultralow concentrations remains challenging with conventional biosensing approaches. A biosensor integrating spray-coated MXene nanosheets with a non-Hermitian platform detects exosomes derived from human gastric carcinoma and gastric epithelial cells at concentrations as low as 103 particles per millilitre.",
-      "score": 5,
-      "priority": 0,
-      "highlights": [],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biose…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biose…”展开。摘要显示，文章重点涉及背景问题、方案设计、结果验证和应用讨论，建议阅读时优先查看先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 先进尺度下的可扩展性.\nContext: Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor.",
-      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 先进尺度下的可扩展性.\nContext: Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.27316v1",
-      "title": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
-      "url": "https://arxiv.org/abs/2612.27316v1",
-      "published": "2026-12-16",
-      "authors": [
-        "Bryant Yuhao Liu",
-        "Shengfeng Yang"
-      ],
-      "summary": "Silicon carbide (SiC) bonding is critical to the fabrication of advanced power and high-temperature electronics, yet predicting fracture at bonded SiC-SiC interfaces under repeated loading remains prohibitively expensive with molecular dynamics (MD). We develop a diffusion-based generative machine learning framework that predicts atomic-scale crack evolution in polycrystalline SiC-SiC bonded structures under cyclic tensile loading, conditioned solely on an image of the initial microstructure. A dataset of 100 MD models, comprising 10 grain structures each with 10 void placements, was simulated over four loading cycles between 0 and 0.12 strain. An image-processing tool was developed to convert atomic configurations into images that distinguish grains, grain boundaries and cracks. Trained on these images, the diffusion model generates all 17 frames of the loading history in a single pass. On held-out test models, it reproduces the opening of interfacial cracks at peak strain, their closure upon unloading and the progressive broadening of grain boundary regions over successive cycles, with an overall mean structural similarity index (SSIM) of approximately 0.77 and a mean squared error (MSE) of approximately 0.023 relative to MD. Prediction error is largest at peak-strain frames, where crack opening is greatest. These results demonstrate that generative diffusion models can serve as a rapid surrogate for atomistic simulation when screening microstructures of bonded wide-bandgap semiconductor interfaces.",
-      "score": 5,
-      "priority": 0,
-      "highlights": [
-        "SiC"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注SiC方向，围绕“Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、机理分析或模型解释，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注SiC方向，围绕“Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、机理分析或模型解释，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: SiC.\nWhat to check: 与既有工艺平台的集成价值.\nContext: Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces.",
-      "reading_notes": "Focus: SiC.\nWhat to check: 与既有工艺平台的集成价值.\nContext: Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Oxygen Penetration and Transport Kinetics in Al1-xScxN Thin Films”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Oxygen Penetration and Transport Kinetics in Al1-xScxN Thin Films”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 可靠性与稳定性.\nContext: Oxygen Penetration and Transport Kinetics in Al1-xScxN Thin Films.",
+      "reading_notes": "Focus: GaN.\nWhat to check: 可靠性与稳定性.\nContext: Oxygen Penetration and Transport Kinetics in Al1-xScxN Thin Films."
     }
   ],
   "errors": [],
-  "report_url": "/index.html",
-  "report_url_pc": "/desktop.html",
-  "report_url_mobile": "/mobile.html",
-  "generated_at": "2026-12-22T00:30:00+00:00"
+  "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
+  "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
+  "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
+  "generated_at": "2026-12-23T00:30:00+00:00"
 }
