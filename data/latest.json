@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "new_count": 22,
+  "new_count": 2,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-25）\nSources: arXiv / Science Advances / Nature Electronics / Nature Materials / IEEE EDL / PRL\n命中 8 篇；Intel/TSMC 重点 0 篇\n1. [arXiv] AC Contact Resistance of Metal-Semiconductor Interface at THz Frequency for Thin-Film Trans…\n   关键词：transistor, semiconductor, contact resistance\n   日期：2026-12-20\n   Authors: M. A. Faisal, Chun Yun Kee, Peng Zhang 等\n   https://arxiv.org/abs/2612.32468v1\n2. [arXiv] Electrical Control of Ultrafast Trion Dynamics in Single-Layer Transition Metal Dichalcogen…\n   关键词：transistor\n   日期：2026-12-23\n   Authors: Irantzu Landa, Charles J. Sayers, Francesco Gucci 等\n   https://arxiv.org/abs/2612.37862v1\n3. [arXiv] SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport…\n   日期：2026-12-22\n   Authors: Mincheol Shin\n   https://arxiv.org/abs/2612.35181v1\n4. [arXiv] Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Ena…\n   关键词：GaN\n   日期：2026-12-22\n   Authors: Shumeng Yan, Jia Wang, Simone L. Longato 等\n   https://arxiv.org/abs/2612.36320v1\n5. [arXiv] Readout error and readout-induced leakage for semiconductor spin qubits with a micromagnet\n   关键词：semiconductor\n   日期：2026-12-23\n   Authors: Sudipto Das, Domonkos Svastits, Aritra Sen 等\n   https://arxiv.org/abs/2612.37412v1\n6. [arXiv] Thermomechanical Anisotropy in Megluminium-Silicate Hybrid Bragg Stacks\n   日期：2026-12-22\n   Authors: Simon Freund, Ingmar Pietsch, Durgesh Karajgaonkar 等\n   https://arxiv.org/abs/2612.36021v1\n7. [arXiv] Degradation mechanisms of annealed GaAsPBi films grown by molecular beam epitaxy\n   关键词：epitaxy\n   日期：2026-12-23\n   Authors: C. Himwas, T. Wongpinij, S. Kijamnajsuk 等\n   https://arxiv.org/abs/2612.38212v1\n8. [arXiv] Ferroelectric hysteresis measurements: the good, the bad, the ugly\n   关键词：ferroelectric\n   日期：2026-12-23\n   Authors: Donald M. Evans, Julian B. Walker, Philipp Fahler-Münzer 等\n   https://arxiv.org/abs/2612.37576v1\n注：以下源本次抓取失败：Nature Electronics、Nature Materials",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-26）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 2 篇；Intel/TSMC 重点 0 篇；GaN 关键词 0 篇\n1. [arXiv] Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS…\n   关键词：CMOS, SiC\n   日期：2026-12-25\n   Authors: Md Majharul Islam, Aireen Amir Jalal, Priyam Saha 等\n   https://arxiv.org/abs/2612.41289v1\n2. [arXiv] Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits\n   关键词：transistor\n   日期：2026-12-24\n   Authors: Yuya Nishio, Donglai Zhong, Rohith Soman 等\n   https://arxiv.org/abs/2612.40218v1\n注：以下源本次抓取失败：Nature Electronics、Nature Materials、Nature Physics",
   "papers": [
     {
       "source": "arXiv",
@@ -28,6 +28,172 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管、半导体、接触电阻方向，围绕“AC Contact Resistance of Metal-Semiconductor Interface at THz Frequency for Thi…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升、先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: 晶体管、半导体、接触电阻.\nWhat to check: 性能提升、先进尺度下的可扩展性、接触/互连相关指标.\nContext: AC Contact Resistance of Metal-Semiconductor Interface at THz Frequency for Thin-Film Transisto….",
       "reading_notes": "Focus: 晶体管、半导体、接触电阻.\nWhat to check: 性能提升、先进尺度下的可扩展性、接触/互连相关指标.\nContext: AC Contact Resistance of Metal-Semiconductor Interface at THz Frequency for Thin-Film Transisto…."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0362777",
+      "title": "Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by metalorganic vapor phase epitaxy",
+      "url": "https://doi.org/10.1063/5.0362777",
+      "published": "2026-12-21",
+      "authors": [
+        "Atsuhisa Izumi",
+        "Yoichi Kawakami",
+        "Mitsuru Funato"
+      ],
+      "summary": "Far-UVC LEDs based on isolated monolayer (ML) GaN quantum wells (QWs), rather than short-period superlattices, are proposed, and their feasibility is demonstrated. LEDs incorporating 1-ML GaN/Al(Ga)N QWs are fabricated using the industrially important technique of metalorganic vapor phase epitaxy. The room-temperature electroluminescence spectra exhibit single-peak emissions at 228 nm from the LED with 1-ML GaN/AlN QWs and at 243 nm from the LED with 1-ML GaN/AlGaN QWs. The emission wavelengths remain relatively stable against variations in injection current, which may result from strong carrier confinement in ultrathin QWs suppressing the quantum-confined Stark effect.",
+      "score": 11,
+      "priority": 2,
+      "highlights": [
+        "epitaxy",
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy、GaN方向，围绕“Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by met…”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看效率/耦合表现、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy、GaN方向，围绕“Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by met…”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看效率/耦合表现、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: epitaxy、GaN.\nWhat to check: 效率/耦合表现、可靠性与稳定性.\nContext: Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by metalorganic vapor ….",
+      "reading_notes": "Focus: epitaxy、GaN.\nWhat to check: 效率/耦合表现、可靠性与稳定性.\nContext: Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by metalorganic vapor …."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.41289v1",
+      "title": "Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Processes",
+      "url": "https://arxiv.org/abs/2612.41289v1",
+      "published": "2026-12-25",
+      "authors": [
+        "Md Majharul Islam",
+        "Aireen Amir Jalal",
+        "Priyam Saha",
+        "Kevin Chen",
+        "Zakia Sultana",
+        "Abu Shahir Md Khalid Hasan",
+        "Peter Reid Wilson",
+        "Homer A. Mantooth"
+      ],
+      "summary": "The metal-oxide-semiconductor capacitor (MOSCAP) is one of the most extensively studied and well-understood devices in semiconductor physics, especially for silicon (Si). However, practical MOSCAPs, especially non-silicon ones often exhibit non-ideal behaviors due to fabrication processes, oxide interfaces, material properties, measurement-related anomalies, interface trapping, and material defects etc are still not explored thoroughly. Efforts have been made to model MOSCAP for both Silicon and SiC based devices which generally ignore non-ideal scenarios. In this study, A surface potential based analytical model has been developed to accommodate different non-ideal effects. This study illustrates how interface trap density, fixed oxide charge, terminal impedance, and minority carrier generation lifetime influence capacitance-voltage (C-V) characteristics and overall device behavior. An interactive visualization tool has been developed to simulate the model. The visualization tool provides valuable insights into the impact of these non-ideal effects and can aid in the analysis, design, and optimization of SiC-based MOS devices",
+      "score": 10,
+      "priority": 2,
+      "highlights": [
+        "CMOS",
+        "SiC"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS、SiC方向，围绕“Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注CMOS、SiC方向，围绕“Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects …”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: CMOS、SiC.\nWhat to check: 与既有工艺平台的集成价值.\nContext: Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Pro….",
+      "reading_notes": "Focus: CMOS、SiC.\nWhat to check: 与既有工艺平台的集成价值.\nContext: Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Pro…."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.36320v1",
+      "title": "Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing",
+      "url": "https://arxiv.org/abs/2612.36320v1",
+      "published": "2026-12-22",
+      "authors": [
+        "Shumeng Yan",
+        "Jia Wang",
+        "Simone L. Longato",
+        "Haitao Wang",
+        "Xiujian Sun",
+        "Xin Chen",
+        "Xigen Li",
+        "Peirong Yu",
+        "Yingying Lin",
+        "Kevin J. Chen",
+        "Matteo Meneghini",
+        "Qian Sun",
+        "Hiroshi Amano"
+      ],
+      "summary": "We demonstrate regrowth-free vertical GaN heterojunction bipolar transistors (HBTs) for high-voltage power switching. Selective ex situ annealing with a thin metallic Mg film improves the ohmic contact to the dry-etched p-InGaN base and suppresses surface recombination. The specific contact resistivity after Mg annealing is $3.7 \\times 10^{-4}\\,Ω\\cdot\\mathrm{cm}^{2}$. For GaN-on-GaN HBTs with $100 \\times 100\\,μ\\mathrm{m}^{2}$ emitters, the peak current gain ($β$) increases from 632 to 783. The base-emitter turn-on voltage ($V_{\\mathrm{th}}$) is 3.1 V at a collector current density of $1\\,\\mathrm{A/cm}^{2}$. The open-emitter and open-base breakdown voltages are 1200 and 1006 V, respectively. A device with a $40 \\times 40\\,μ\\mathrm{m}^{2}$ emitter achieves a differential specific on-resistance ($R_{\\mathrm{on,sp}}$) of $0.85\\,\\mathrm{m}Ω\\cdot\\mathrm{cm}^{2}$. Combining this value with the open-emitter breakdown voltage yields a Baliga figure of merit (BFOM) of $1.7\\,\\mathrm{GW/cm}^{2}$. At 423 K, $V_{\\mathrm{th}}$ remains above 2.5 V and the peak $β$ exceeds 200. These results demonstrate kilovolt-class blocking and high current gain in normally off vertical GaN HBTs without a gate dielectric.",
+      "score": 10,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Te…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Te…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled…."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0352098",
+      "title": "Bonding-induced interfacial disorder selectively suppresses elastic phonon transport across GaN/Si interfaces",
+      "url": "https://doi.org/10.1063/5.0352098",
+      "published": "2026-12-21",
+      "authors": [
+        "Chen Luo",
+        "Rui Huang",
+        "Chenglong Jiang",
+        "Shiqian Hu",
+        "Junhao Chu",
+        "Xing Wu"
+      ],
+      "summary": "Direct GaN/Si integration by surface-activated bonding avoids the high-temperature growth and thick buffer layers required for heteroepitaxy, but the bonding-induced amorphous interlayer can impede heat dissipation. Here, we combine interfacial characterization, finite-element analysis, and nonequilibrium molecular dynamics to clarify how this interlayer affects mechanical integrity and spectral phonon transport. Transmission electron microscopy reveals a continuous amorphous layer at the bonded interface. The bonding strength reaches 10.5 MPa after annealing at 500 °C, whereas higher-temperature annealing produces edge-localized stress and interfacial delamination. As the disordered interfacial region thickens, the spectral interfacial thermal conductance decreases by more than 50%. This reduction is dominated by the suppression of elastic phonon transmission below the approximate Si cutoff frequency of 16 THz, while the inelastic contribution above this cutoff changes only weakly. These results identify bonding-induced interfacial disorder, rather than the intrinsic phonon-spectrum mismatch, as the dominant source of thermal resistance in bonded GaN/Si heterostructures.",
+      "score": 8,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Bonding-induced interfacial disorder selectively suppresses elastic phonon tran…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Bonding-induced interfacial disorder selectively suppresses elastic phonon tran…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Bonding-induced interfacial disorder selectively suppresses elastic phonon transport across GaN….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Bonding-induced interfacial disorder selectively suppresses elastic phonon transport across GaN…."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.33536v1",
+      "title": "Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs",
+      "url": "https://arxiv.org/abs/2612.33536v1",
+      "published": "2026-12-21",
+      "authors": [
+        "Erfan Shabani",
+        "Tanmay Chavan",
+        "Sorena Shadzinavaz",
+        "Umesh K. Mishra",
+        "Elaheh Ahmadi"
+      ],
+      "summary": "An accurate fit to the S-parameters does not guarantee that the elements of a small-signal equivalent circuit are physically meaningful. This paper presents a modified small-signal equivalent circuit for GaN HEMTs in which the four capacitances of the intrinsic two-port network are the derivatives of the gate and drain charges (charge consistency) and each delay corresponds to an identified physical process (delay consistency). A distributed-channel analysis shows that the negative drain-source capacitance commonly reported in the triode region is a channel delay interpreted as a capacitance. The modified circuit adds three current sources that represent the transit charge of the velocity-saturated channel, with the transit time as the only new parameter. The method is verified on a simulated N-polar deep-recess GaN HEMT, for which the terminal charges, the potential, and the electron density are known at every bias. The proposed circuit makes the drain capacitances consistent with the simulated drain-side charge, decomposes the transconductance delay into identified contributions, and reproduces the S-parameters with a median residual of 0.004% from 1 to 50 GHz over 775 bias points.",
+      "score": 5,
+      "priority": 2,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看器件性能、实验结果和潜在应用价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看器件性能、实验结果和潜在应用价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 器件性能、实验结果和潜在应用价值.\nContext: Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs.",
+      "reading_notes": "Focus: GaN.\nWhat to check: 器件性能、实验结果和潜在应用价值.\nContext: Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.40218v1",
+      "title": "Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits",
+      "url": "https://arxiv.org/abs/2612.40218v1",
+      "published": "2026-12-24",
+      "authors": [
+        "Yuya Nishio",
+        "Donglai Zhong",
+        "Rohith Soman",
+        "Jaeyong Ahn",
+        "Kyun Kyu Kim",
+        "Jeong-kyu Kim",
+        "Jerika Chiong",
+        "Hao Lyu",
+        "Hyukmin Kweon",
+        "Myeong-ho Kim",
+        "Muhammad Khatib",
+        "Jeffrey B. -H. Tok",
+        "Srabanti Chowdhury",
+        "Boris Murmann",
+        "Zhenan Bao"
+      ],
+      "summary": "Energy-efficient, wireless skin electronics that integrate with biological tissues are critical for health monitoring, neural interfaces, and soft robotics. However, rigid electronics are mechanically incompatible with soft systems, whereas intrinsically stretchable devices have shown orders-of-magnitude lower performance. Here we report the first intrinsically stretchable transistors and integrated circuits operating in both ultra-low-power subthreshold and radiofrequency regimes. Enabled by materials and process design that realizes a dual-gate transistor architecture with improved electrostatic control and reduced contact resistance, our transistors are shifted from a contact-resistance-dominated to a channel-resistance-dominated regime, fully unlocking the channel scaling power down to submicron. These advances enable 110-mV picowatt-level logics, ring oscillators with 26.3-MHz switching frequencies meeting RFID requirements, and the first stretchable radiofrequency transistors with extrinsic/intrinsic cutoff frequencies beyond 536 MHz/1.2 GHz.",
+      "score": 10,
+      "priority": 1,
+      "highlights": [
+        "transistor"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Intrinsically stretchable radiofrequency carbon nanotube transistors and integr…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、先进尺度下的可扩展性、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Intrinsically stretchable radiofrequency carbon nanotube transistors and integr…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、先进尺度下的可扩展性、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 晶体管.\nWhat to check: 性能提升、先进尺度下的可扩展性、功耗或能效表现.\nContext: Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits.",
+      "reading_notes": "Focus: 晶体管.\nWhat to check: 性能提升、先进尺度下的可扩展性、功耗或能效表现.\nContext: Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits."
     },
     {
       "source": "arXiv",
@@ -65,166 +231,15 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Electrical Control of Ultrafast Trion Dynamics in Single-Layer Transition Metal…”展开。摘要显示，文章重点涉及制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: 晶体管.\nWhat to check: 可靠性与稳定性.\nContext: Electrical Control of Ultrafast Trion Dynamics in Single-Layer Transition Metal Dichalcogenide ….",
       "reading_notes": "Focus: 晶体管.\nWhat to check: 可靠性与稳定性.\nContext: Electrical Control of Ultrafast Trion Dynamics in Single-Layer Transition Metal Dichalcogenide …."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.35181v1",
-      "title": "SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport simulation of complex three-dimensional systems",
-      "url": "https://arxiv.org/abs/2612.35181v1",
-      "published": "2026-12-22",
-      "authors": [
-        "Mincheol Shin"
-      ],
-      "summary": "In this work, we introduce the supercell mode-space (SuperMS) method as a novel approach for quantum transport simulations of nanoscale semiconductor devices using the non-equilibrium Green's function formalism. SuperMS offers the accuracy and versatility of the real-space method while achieving orders-of-magnitude gains in computational efficiency. Although SuperMS inherits its name from the mode-space (MS) method, it is fundamentally distinct from conventional MS. Whereas conventional MS builds the global device representation from local modes of a periodic unit cell, SuperMS constructs local modes from the global physical states of the entire device. This fundamental distinction gives rise to the intrinsic flexibility and automatic adaptability of SuperMS, allowing arbitrary partitioning of the simulation domain while ensuring a minimal number of modes in each partition. Devices with complex geometries and current paths, which have generally necessitated real-space formulations, can now be simulated with the computational efficiency of the MS method, as can problems with rapidly varying potential profiles. By eliminating all the intrinsic limitations of conventional MS, SuperMS breaks the computational barrier to large-scale quantum transport simulations. We demonstrate its capabilities through computationally demanding problems, such as the calculation of gate leakage currents in gate-all-around nanowire transistors and full quantum transport simulations of five-stack nanosheet field-effect transistors with top contacts.",
-      "score": 9,
-      "priority": 0,
-      "highlights": [],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“SuperMS: Supercell mode-space method for efficient, real-space-equivalent quant…”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看效率/耦合表现、先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“SuperMS: Supercell mode-space method for efficient, real-space-equivalent quant…”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看效率/耦合表现、先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 效率/耦合表现、先进尺度下的可扩展性.\nContext: SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport sim….",
-      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 效率/耦合表现、先进尺度下的可扩展性.\nContext: SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport sim…."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.36320v1",
-      "title": "Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled by Mg Annealing",
-      "url": "https://arxiv.org/abs/2612.36320v1",
-      "published": "2026-12-22",
-      "authors": [
-        "Shumeng Yan",
-        "Jia Wang",
-        "Simone L. Longato",
-        "Haitao Wang",
-        "Xiujian Sun",
-        "Xin Chen",
-        "Xigen Li",
-        "Peirong Yu",
-        "Yingying Lin",
-        "Kevin J. Chen",
-        "Matteo Meneghini",
-        "Qian Sun",
-        "Hiroshi Amano"
-      ],
-      "summary": "We demonstrate regrowth-free vertical GaN heterojunction bipolar transistors (HBTs) for high-voltage power switching. Selective ex situ annealing with a thin metallic Mg film improves the ohmic contact to the dry-etched p-InGaN base and suppresses surface recombination. The specific contact resistivity after Mg annealing is $3.7 \\times 10^{-4}\\,Ω\\cdot\\mathrm{cm}^{2}$. For GaN-on-GaN HBTs with $100 \\times 100\\,μ\\mathrm{m}^{2}$ emitters, the peak current gain ($β$) increases from 632 to 783. The base-emitter turn-on voltage ($V_{\\mathrm{th}}$) is 3.1 V at a collector current density of $1\\,\\mathrm{A/cm}^{2}$. The open-emitter and open-base breakdown voltages are 1200 and 1006 V, respectively. A device with a $40 \\times 40\\,μ\\mathrm{m}^{2}$ emitter achieves a differential specific on-resistance ($R_{\\mathrm{on,sp}}$) of $0.85\\,\\mathrm{m}Ω\\cdot\\mathrm{cm}^{2}$. Combining this value with the open-emitter breakdown voltage yields a Baliga figure of merit (BFOM) of $1.7\\,\\mathrm{GW/cm}^{2}$. At 423 K, $V_{\\mathrm{th}}$ remains above 2.5 V and the peak $β$ exceeds 200. These results demonstrate kilovolt-class blocking and high current gain in normally off vertical GaN HBTs without a gate dielectric.",
-      "score": 8,
-      "priority": 0,
-      "highlights": [
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Te…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Te…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled….",
-      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled…."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.37412v1",
-      "title": "Readout error and readout-induced leakage for semiconductor spin qubits with a micromagnet",
-      "url": "https://arxiv.org/abs/2612.37412v1",
-      "published": "2026-12-23",
-      "authors": [
-        "Sudipto Das",
-        "Domonkos Svastits",
-        "Aritra Sen",
-        "András Pályi"
-      ],
-      "summary": "Electron spin states confined in semiconductor quantum dots constitute a promising physical platform for the realization of a scalable, universal quantum computing architecture. In such devices, readout is typically achieved by Pauli-blockade spin-to-charge conversion in a double quantum dot (DQD) and subsequent charge sensing using a nearby quantum point contact (QPC) or single-electron transistor. Often, micromagnets are used to provide a magnetic-field gradient enabling single-qubit gates with electric drive. In this work, we investigate two different mechanisms during charge sensing with a QPC that can cause unwanted back-action. Firstly, a finite residual tunneling amplitude inside the DQD can lead to leakage and reduced readout fidelity. Secondly, due to the magnetic field gradient and the fluctuating electric field caused by the QPC electrons, the spins feel a fluctuating magnetic field. This can lead to leakage from the computational subspace even when tunneling between the dots of the DQD is completely switched off. The latter mechanism is `hidden', i.e., leakage has no effect on the charge sensor's signal. We further quantify how instrumental noise and QPC charge noise influence the quality of the readout and alter the optimal integration time. Our results show that leakage due to measurement back-action can be a dominant error source in the presence of a micromagnet, and we suggest possible practical strategies for its mitigation.",
-      "score": 6,
-      "priority": 0,
-      "highlights": [
-        "semiconductor"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体方向，围绕“Readout error and readout-induced leakage for semiconductor spin qubits with a …”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注半导体方向，围绕“Readout error and readout-induced leakage for semiconductor spin qubits with a …”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 半导体.\nWhat to check: 与既有工艺平台的集成价值.\nContext: Readout error and readout-induced leakage for semiconductor spin qubits with a micromagnet.",
-      "reading_notes": "Focus: 半导体.\nWhat to check: 与既有工艺平台的集成价值.\nContext: Readout error and readout-induced leakage for semiconductor spin qubits with a micromagnet."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.36021v1",
-      "title": "Thermomechanical Anisotropy in Megluminium-Silicate Hybrid Bragg Stacks",
-      "url": "https://arxiv.org/abs/2612.36021v1",
-      "published": "2026-12-22",
-      "authors": [
-        "Simon Freund",
-        "Ingmar Pietsch",
-        "Durgesh Karajgaonkar",
-        "Daniel Friedrich",
-        "Sabine Rosenfeldt",
-        "Eva M. Herzig",
-        "Bartlomiej Graczykowski",
-        "Josef Breu",
-        "Markus Retsch"
-      ],
-      "summary": "Nanosheet-based materials have attracted increasing interest for thermal management applications owing to their highly anisotropic heat transport properties. However, disentangling the contributions of intrinsic nanosheet conductivity and interfacial thermal resistance remains a key challenge in understanding and controlling thermal transport. Here, we systematically investigate the thermal conductivity anisotropy and acoustic phonon velocities of highly ordered Bragg stack films assembled from three layered silicates - Ilerite, Kenyaite, and Hectorite - with megluminium as a common organic interlayer cation. Prepared through gentle delamination via one-dimensional dissolution, these dense, homogeneous films with well-defined periodic stacking provide an ideal model system for elucidating structure--property relationships in nanosheet assemblies. The measured thermal conductivity anisotropies vary substantially, ranging from 20.6 for Hectorite to 2.7 for Ilerite. We demonstrate that in-plane thermal conductivity follows a parallel-resistor effective medium model driven by heat transport within the nanosheets, as evidenced by acoustic phonon velocity measurements. In contrast, cross-plane thermal transport is additionally governed by thermal resistances at the nanosheet--interlayer interfaces, which depend strongly on the nanosheet surface chemistry. While pronounced interfacial resistances suppress cross-plane conductivity in Hectorite Bragg stacks, this contribution becomes negligible in Ilerite Bragg stacks. These findings establish the combined roles of intrinsic phonon transport and interfacial interactions in determining thermal anisotropy and highlight nanosheet selection and surface chemistry as effective parameters for tailoring directional heat transport in layered materials.",
-      "score": 6,
-      "priority": 0,
-      "highlights": [],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Thermomechanical Anisotropy in Megluminium-Silicate Hybrid Bragg Stacks”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“Thermomechanical Anisotropy in Megluminium-Silicate Hybrid Bragg Stacks”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看先进尺度下的可扩展性、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 先进尺度下的可扩展性、接触/互连相关指标.\nContext: Thermomechanical Anisotropy in Megluminium-Silicate Hybrid Bragg Stacks.",
-      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 先进尺度下的可扩展性、接触/互连相关指标.\nContext: Thermomechanical Anisotropy in Megluminium-Silicate Hybrid Bragg Stacks."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.38212v1",
-      "title": "Degradation mechanisms of annealed GaAsPBi films grown by molecular beam epitaxy",
-      "url": "https://arxiv.org/abs/2612.38212v1",
-      "published": "2026-12-23",
-      "authors": [
-        "C. Himwas",
-        "T. Wongpinij",
-        "S. Kijamnajsuk",
-        "C. Euaruksakul",
-        "P. Photongkam",
-        "M. Tchernycheva",
-        "W. Pumee",
-        "S. Panyakeow",
-        "S. Kanjanachuchai"
-      ],
-      "summary": "GaAsPBi is a novel semiconductor that can broaden the bandgap range of III-V compounds, but its growth on GaAs(001) by molecular beam epitaxy is complicated by the presence of Bi. To avoid the nucleation of Bi droplets, the growth temperature must be low (<400°C), resulting in GaAsPBi films with poor photoluminescent yields. It is shown here that while post-growth annealing of GaAsPBi improves its optical quality, the GaAsPBi surface and the underlying GaAsPBi/GaAs interface undergo structural and chemical changes that limit the usefulness of annealing. Using synchrotron radiation-based spectromicroscopy, morphological and chemical changes on the surface are followed in situ, allowing the temperature limit to be estimated at ~510°C. Beyond this, the GaAsPBi film degrades, first by the nucleation of interfacial dislocations at ~520°C, then by the desorption of surface oxides at ~580°C, and by congruent sublimation of the film itself at ~670°C. The damages are spatially correlated and inhomogeneous, with areas above the dislocations being the preferential damage sites. These in situ observed events provide critical insights to the mechanisms and chronology of surface and interfacial degradation during high-temperature processing of GaAsPBi/GaAs structure, with implications for the process and device designs of heteroepitaxial III-V films prevalence in optoelectronics.",
-      "score": 5,
-      "priority": 0,
-      "highlights": [
-        "epitaxy"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy方向，围绕“Degradation mechanisms of annealed GaAsPBi films grown by molecular beam epitaxy”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy方向，围绕“Degradation mechanisms of annealed GaAsPBi films grown by molecular beam epitaxy”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: epitaxy.\nWhat to check: 性能提升.\nContext: Degradation mechanisms of annealed GaAsPBi films grown by molecular beam epitaxy.",
-      "reading_notes": "Focus: epitaxy.\nWhat to check: 性能提升.\nContext: Degradation mechanisms of annealed GaAsPBi films grown by molecular beam epitaxy."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.37576v1",
-      "title": "Ferroelectric hysteresis measurements: the good, the bad, the ugly",
-      "url": "https://arxiv.org/abs/2612.37576v1",
-      "published": "2026-12-23",
-      "authors": [
-        "Donald M. Evans",
-        "Julian B. Walker",
-        "Philipp Fahler-Münzer",
-        "Raymond G. P. McQuaid",
-        "J. Marty Gregg",
-        "Marin Alexe"
-      ],
-      "summary": "Ferroelectric materials have been studied for over a century and now form the active elements in a broad range of sensors, actuators and electronic devices. A large and vibrant community continues to explore ferroelectricity in new materials and for new applications, and this depends on identifying ferroelectricity correctly. The most common test is to measure polarization as a function of electric field, the P(E) loop. However, many common physical effects can mimic a ferroelectric loop, and misidentification remains a frequent problem. This work provides an accessible introduction to interpreting P(E) loops correctly. We first show how the key features of a loop follow directly from Landau-Ginzburg theory, as an experimental picture of the double-well energy landscape. We then explain how leaky dielectrics, electrets and measurement artifacts can produce loops with hysteresis and an apparent remanent polarization, and ways they can be distinguished. In particular, we highlight the self-limiting switching step, the corresponding switching-current peaks, and the frequency dependence. We illustrate these ideas with measurements on real ferroelectrics and on clear non-ferroelectrics, including a banana skin and a simple electrical circuit, and conclude with a practical checklist for measuring and interpreting P(E) loops.",
-      "score": 5,
-      "priority": 0,
-      "highlights": [
-        "ferroelectric"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注铁电材料方向，围绕“Ferroelectric hysteresis measurements: the good, the bad, the ugly”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果，建议阅读时优先查看功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注铁电材料方向，围绕“Ferroelectric hysteresis measurements: the good, the bad, the ugly”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果，建议阅读时优先查看功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 铁电材料.\nWhat to check: 功耗或能效表现.\nContext: Ferroelectric hysteresis measurements: the good, the bad, the ugly.",
-      "reading_notes": "Focus: 铁电材料.\nWhat to check: 功耗或能效表现.\nContext: Ferroelectric hysteresis measurements: the good, the bad, the ugly."
     }
   ],
   "errors": [
     "Nature Electronics",
-    "Nature Materials"
+    "Nature Materials",
+    "Nature Physics"
   ],
-  "report_url": "/index.html",
-  "report_url_pc": "/desktop.html",
-  "report_url_mobile": "/mobile.html",
-  "generated_at": "2026-12-25T00:30:00+00:00"
+  "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
+  "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
+  "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
+  "generated_at": "2026-12-26T00:30:00+00:00"
 }
