@@ -2,31 +2,8 @@
   "ok": true,
   "new_count": 0,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-27）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 5 篇\n1. [Applied Physics Letters] Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by metalorganic va…\n   关键词：epitaxy, GaN\n   日期：2026-12-21\n   Authors: Atsuhisa Izumi, Yoichi Kawakami, Mitsuru Funato\n   https://doi.org/10.1063/5.0362777\n2. [arXiv] Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS…\n   关键词：CMOS, SiC\n   日期：2026-12-25\n   Authors: Md Majharul Islam, Aireen Amir Jalal, Priyam Saha 等\n   https://arxiv.org/abs/2612.41289v1\n3. [arXiv] Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Ena…\n   关键词：GaN\n   日期：2026-12-22\n   Authors: Shumeng Yan, Jia Wang, Simone L. Longato 等\n   https://arxiv.org/abs/2612.36320v1\n4. [Applied Physics Letters] Bonding-induced interfacial disorder selectively suppresses elastic phonon transport across…\n   关键词：GaN\n   日期：2026-12-21\n   Authors: Chen Luo, Rui Huang, Chenglong Jiang 等\n   https://doi.org/10.1063/5.0352098\n5. [arXiv] Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs\n   关键词：GaN\n   日期：2026-12-21\n   Authors: Erfan Shabani, Tanmay Chavan, Sorena Shadzinavaz 等\n   https://arxiv.org/abs/2612.33536v1\n6. [arXiv] Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits\n   关键词：transistor\n   日期：2026-12-24\n   Authors: Yuya Nishio, Donglai Zhong, Rohith Soman 等\n   https://arxiv.org/abs/2612.40218v1\n7. [arXiv] Electrical Control of Ultrafast Trion Dynamics in Single-Layer Transition Metal Dichalcogen…\n   关键词：transistor\n   日期：2026-12-23\n   Authors: Irantzu Landa, Charles J. Sayers, Francesco Gucci 等\n   https://arxiv.org/abs/2612.37862v1\n8. [Physical Review B] Investigation of the lattice dynamics of CaWO <mml:math xmlns:mml=\"http://www.w3.org/1998/M…\n   关键词：GaN\n   日期：2026-12-24\n   Authors: Mikhael T. Sayat, Federico Pisani, Hin Lok Chang 等\n   https://doi.org/10.1103/pf8h-3q8b\n注：以下源本次抓取失败：Nature Electronics、Nature Materials、Nature Physics",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-28）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 4 篇\n1. [arXiv] Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS…\n   关键词：CMOS, SiC\n   日期：2026-12-25\n   Authors: Md Majharul Islam, Aireen Amir Jalal, Priyam Saha 等\n   https://arxiv.org/abs/2612.41289v1\n2. [arXiv] Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Ena…\n   关键词：GaN\n   日期：2026-12-22\n   Authors: Shumeng Yan, Jia Wang, Simone L. Longato 等\n   https://arxiv.org/abs/2612.36320v1\n3. [arXiv] Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits\n   关键词：transistor\n   日期：2026-12-24\n   Authors: Yuya Nishio, Donglai Zhong, Rohith Soman 等\n   https://arxiv.org/abs/2612.40218v1\n4. [arXiv] Electrical Control of Ultrafast Trion Dynamics in Single-Layer Transition Metal Dichalcogen…\n   关键词：transistor\n   日期：2026-12-23\n   Authors: Irantzu Landa, Charles J. Sayers, Francesco Gucci 等\n   https://arxiv.org/abs/2612.37862v1\n5. [Physical Review B] Investigation of the lattice dynamics of CaWO <mml:math xmlns:mml=\"http://www.w3.org/1998/M…\n   关键词：GaN\n   日期：2026-12-24\n   Authors: Mikhael T. Sayat, Federico Pisani, Hin Lok Chang 等\n   https://doi.org/10.1103/pf8h-3q8b\n6. [arXiv] Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation\n   关键词：GaN\n   日期：2026-12-22\n   Authors: Lin Yao, Han Yang, Mingwei Gao 等\n   https://arxiv.org/abs/2612.36897v1\n7. [arXiv] Electron-tomography-informed super-resolved X-ray nanotomography of hierarchical porous mat…\n   关键词：GaN\n   日期：2026-12-22\n   Authors: Dominik Drobek, Tom Kirstein, Niklas Eiermann 等\n   https://arxiv.org/abs/2612.35677v1\n8. [arXiv] SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport…\n   日期：2026-12-22\n   Authors: Mincheol Shin\n   https://arxiv.org/abs/2612.35181v1\n注：以下源本次抓取失败：Nature Electronics、Nature Materials、Nature Physics",
   "papers": [
-    {
-      "source": "Applied Physics Letters",
-      "uid": "doi:10.1063/5.0362777",
-      "title": "Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by metalorganic vapor phase epitaxy",
-      "url": "https://doi.org/10.1063/5.0362777",
-      "published": "2026-12-21",
-      "authors": [
-        "Atsuhisa Izumi",
-        "Yoichi Kawakami",
-        "Mitsuru Funato"
-      ],
-      "summary": "Far-UVC LEDs based on isolated monolayer (ML) GaN quantum wells (QWs), rather than short-period superlattices, are proposed, and their feasibility is demonstrated. LEDs incorporating 1-ML GaN/Al(Ga)N QWs are fabricated using the industrially important technique of metalorganic vapor phase epitaxy. The room-temperature electroluminescence spectra exhibit single-peak emissions at 228 nm from the LED with 1-ML GaN/AlN QWs and at 243 nm from the LED with 1-ML GaN/AlGaN QWs. The emission wavelengths remain relatively stable against variations in injection current, which may result from strong carrier confinement in ultrathin QWs suppressing the quantum-confined Stark effect.",
-      "score": 11,
-      "priority": 2,
-      "highlights": [
-        "epitaxy",
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy、GaN方向，围绕“Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by met…”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看效率/耦合表现、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注epitaxy、GaN方向，围绕“Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by met…”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看效率/耦合表现、可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: epitaxy、GaN.\nWhat to check: 效率/耦合表现、可靠性与稳定性.\nContext: Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by metalorganic vapor ….",
-      "reading_notes": "Focus: epitaxy、GaN.\nWhat to check: 效率/耦合表现、可靠性与稳定性.\nContext: Far-UVC LEDs based on monolayer GaN/Al(Ga)N multiple quantum wells grown by metalorganic vapor …."
-    },
     {
       "source": "arXiv",
       "uid": "arxiv:2612.41289v1",
@@ -86,55 +63,6 @@
       "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Te…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升、接触/互连相关指标。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
       "overview_cn": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled….",
       "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled…."
-    },
-    {
-      "source": "Applied Physics Letters",
-      "uid": "doi:10.1063/5.0352098",
-      "title": "Bonding-induced interfacial disorder selectively suppresses elastic phonon transport across GaN/Si interfaces",
-      "url": "https://doi.org/10.1063/5.0352098",
-      "published": "2026-12-21",
-      "authors": [
-        "Chen Luo",
-        "Rui Huang",
-        "Chenglong Jiang",
-        "Shiqian Hu",
-        "Junhao Chu",
-        "Xing Wu"
-      ],
-      "summary": "Direct GaN/Si integration by surface-activated bonding avoids the high-temperature growth and thick buffer layers required for heteroepitaxy, but the bonding-induced amorphous interlayer can impede heat dissipation. Here, we combine interfacial characterization, finite-element analysis, and nonequilibrium molecular dynamics to clarify how this interlayer affects mechanical integrity and spectral phonon transport. Transmission electron microscopy reveals a continuous amorphous layer at the bonded interface. The bonding strength reaches 10.5 MPa after annealing at 500 °C, whereas higher-temperature annealing produces edge-localized stress and interfacial delamination. As the disordered interfacial region thickens, the spectral interfacial thermal conductance decreases by more than 50%. This reduction is dominated by the suppression of elastic phonon transmission below the approximate Si cutoff frequency of 16 THz, while the inelastic contribution above this cutoff changes only weakly. These results identify bonding-induced interfacial disorder, rather than the intrinsic phonon-spectrum mismatch, as the dominant source of thermal resistance in bonded GaN/Si heterostructures.",
-      "score": 8,
-      "priority": 2,
-      "highlights": [
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Bonding-induced interfacial disorder selectively suppresses elastic phonon tran…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Bonding-induced interfacial disorder selectively suppresses elastic phonon tran…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看接触/互连相关指标、与既有工艺平台的集成价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Bonding-induced interfacial disorder selectively suppresses elastic phonon transport across GaN….",
-      "reading_notes": "Focus: GaN.\nWhat to check: 接触/互连相关指标、与既有工艺平台的集成价值.\nContext: Bonding-induced interfacial disorder selectively suppresses elastic phonon transport across GaN…."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.33536v1",
-      "title": "Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs",
-      "url": "https://arxiv.org/abs/2612.33536v1",
-      "published": "2026-12-21",
-      "authors": [
-        "Erfan Shabani",
-        "Tanmay Chavan",
-        "Sorena Shadzinavaz",
-        "Umesh K. Mishra",
-        "Elaheh Ahmadi"
-      ],
-      "summary": "An accurate fit to the S-parameters does not guarantee that the elements of a small-signal equivalent circuit are physically meaningful. This paper presents a modified small-signal equivalent circuit for GaN HEMTs in which the four capacitances of the intrinsic two-port network are the derivatives of the gate and drain charges (charge consistency) and each delay corresponds to an identified physical process (delay consistency). A distributed-channel analysis shows that the negative drain-source capacitance commonly reported in the triode region is a channel delay interpreted as a capacitance. The modified circuit adds three current sources that represent the transit charge of the velocity-saturated channel, with the transit time as the only new parameter. The method is verified on a simulated N-polar deep-recess GaN HEMT, for which the terminal charges, the potential, and the electron density are known at every bias. The proposed circuit makes the drain capacitances consistent with the simulated drain-side charge, decomposes the transconductance delay into identified contributions, and reproduces the S-parameters with a median residual of 0.004% from 1 to 50 GHz over 775 bias points.",
-      "score": 5,
-      "priority": 2,
-      "highlights": [
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看器件性能、实验结果和潜在应用价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs”展开。摘要显示，文章重点涉及制备流程与工艺条件，建议阅读时优先查看器件性能、实验结果和潜在应用价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 器件性能、实验结果和潜在应用价值.\nContext: Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs.",
-      "reading_notes": "Focus: GaN.\nWhat to check: 器件性能、实验结果和潜在应用价值.\nContext: Charge- and Delay-Consistent Small-Signal Equivalent Circuit of GaN HEMTs."
     },
     {
       "source": "arXiv",
@@ -236,6 +164,89 @@
       "abstract_zh": "该来源未提供英文摘要，因此暂时无法生成中文概述。",
       "overview_cn": "Focus: GaN.\nNote: no abstract available; infer from title only.",
       "reading_notes": "Focus: GaN.\nNote: no abstract available; infer from title only."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.36897v1",
+      "title": "Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation",
+      "url": "https://arxiv.org/abs/2612.36897v1",
+      "published": "2026-12-22",
+      "authors": [
+        "Lin Yao",
+        "Han Yang",
+        "Mingwei Gao",
+        "Xuelin Yang",
+        "Yuanyuan Xue",
+        "Zhenghao Chen",
+        "Faquan Wu",
+        "Yingming Song",
+        "Beile Chen",
+        "Guangxu Ju",
+        "Fujun Xu",
+        "Ning Tang",
+        "Xinqiang Wang",
+        "Wei Chen",
+        "Bing Huang",
+        "Bo Shen"
+      ],
+      "summary": "Dislocation cores govern multiple properties of covalent crystals. However, configurations accessible from growth or deformation remain limited to near-equilibrium states, restricting the ability to multi-degree-of-freedom control. We introduce a targeted knock-on (TKO) strategy, delivering a focused electron beam to selected sites of a dislocation core, thereby switching among distinct configurations at will. Applied to mixed dislocations in gallium nitride, TKO enables bidirectional control of the dissociated state, expanding it from an equilibrium width of 1.8 nm to 6.6 nm and subsequently collapsing it into an undissociated core. Furthermore, steering the irradiation site yields kinked cores with various stacking sequences. Energetic modeling indicates that beam-induced vacancy supersaturation supplies the driving force for accessing these metastable configurations. This work provides a general route to atomic-scale defect engineering.",
+      "score": 4,
+      "priority": 1,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 可靠性与稳定性.\nContext: Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation.",
+      "reading_notes": "Focus: GaN.\nWhat to check: 可靠性与稳定性.\nContext: Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.35677v1",
+      "title": "Electron-tomography-informed super-resolved X-ray nanotomography of hierarchical porous materials",
+      "url": "https://arxiv.org/abs/2612.35677v1",
+      "published": "2026-12-22",
+      "authors": [
+        "Dominik Drobek",
+        "Tom Kirstein",
+        "Niklas Eiermann",
+        "Allison Götz",
+        "Moritz Buwen",
+        "Orkun Furat",
+        "Umair Bleyer-Sultan",
+        "Nicolas Vogel",
+        "Erdmann Spiecker",
+        "Volker Schmidt",
+        "Benjamin Apeleo Zubiri"
+      ],
+      "summary": "Correlative, scale-bridging nanotomography is essential to link process, structure, and properties in hierarchical porous materials, but individual imaging modalities face a trade-off between field of view and spatial resolution. In X-ray nanotomography (nano-CT), Zernike phase-contrast effects further hinder quantification. This study introduces electron-tomography-informed nano-CT (ETiCT), a two-part strategy that uses high-resolution electron tomography (ET) to improve lower-resolution nano-CT images of larger volumes. A needle-shaped, pyramidal specimen fabricated by laser ablation and focused ion beam milling enables both modalities to image the same region. Within this shared volume, 360°-ET provides a missing-wedge-free, high-resolution 3D experimental reference. First, co-registered ET annotations guide supervised nano-CT segmentation, reducing the influence of Zernike halo and shade-off effects and improving pore delineation and pore-size estimates relative to uninformed thresholding. Second, a generative adversarial network (GAN) trained on paired grayscale nano-CT inputs and high-resolution ET targets produces super-resolved 2D images with ET-like contrast, reduced halos, and sharper pore-material interfaces. Mesopore-like textures below the resolving power of nano-CT reflect learned microstructural priors rather than experimentally verified features. Together, these ETiCT workflows improve segmentation fidelity and interface sharpness, supporting quantitative, scale-bridging 3D characterization of hierarchical porous and particulate materials.",
+      "score": 4,
+      "priority": 1,
+      "highlights": [
+        "GaN"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Electron-tomography-informed super-resolved X-ray nanotomography of hierarchica…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Electron-tomography-informed super-resolved X-ray nanotomography of hierarchica…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升.\nContext: Electron-tomography-informed super-resolved X-ray nanotomography of hierarchical porous materia….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升.\nContext: Electron-tomography-informed super-resolved X-ray nanotomography of hierarchical porous materia…."
+    },
+    {
+      "source": "arXiv",
+      "uid": "arxiv:2612.35181v1",
+      "title": "SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport simulation of complex three-dimensional systems",
+      "url": "https://arxiv.org/abs/2612.35181v1",
+      "published": "2026-12-22",
+      "authors": [
+        "Mincheol Shin"
+      ],
+      "summary": "In this work, we introduce the supercell mode-space (SuperMS) method as a novel approach for quantum transport simulations of nanoscale semiconductor devices using the non-equilibrium Green's function formalism. SuperMS offers the accuracy and versatility of the real-space method while achieving orders-of-magnitude gains in computational efficiency. Although SuperMS inherits its name from the mode-space (MS) method, it is fundamentally distinct from conventional MS. Whereas conventional MS builds the global device representation from local modes of a periodic unit cell, SuperMS constructs local modes from the global physical states of the entire device. This fundamental distinction gives rise to the intrinsic flexibility and automatic adaptability of SuperMS, allowing arbitrary partitioning of the simulation domain while ensuring a minimal number of modes in each partition. Devices with complex geometries and current paths, which have generally necessitated real-space formulations, can now be simulated with the computational efficiency of the MS method, as can problems with rapidly varying potential profiles. By eliminating all the intrinsic limitations of conventional MS, SuperMS breaks the computational barrier to large-scale quantum transport simulations. We demonstrate its capabilities through computationally demanding problems, such as the calculation of gate leakage currents in gate-all-around nanowire transistors and full quantum transport simulations of five-stack nanosheet field-effect transistors with top contacts.",
+      "score": 9,
+      "priority": 0,
+      "highlights": [],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“SuperMS: Supercell mode-space method for efficient, real-space-equivalent quant…”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看效率/耦合表现、先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“SuperMS: Supercell mode-space method for efficient, real-space-equivalent quant…”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看效率/耦合表现、先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 效率/耦合表现、先进尺度下的可扩展性.\nContext: SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport sim….",
+      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 效率/耦合表现、先进尺度下的可扩展性.\nContext: SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport sim…."
     }
   ],
   "errors": [
@@ -246,5 +257,5 @@
   "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
   "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
   "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
-  "generated_at": "2026-12-27T00:30:00+00:00"
+  "generated_at": "2026-12-28T00:30:00+00:00"
 }
