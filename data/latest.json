@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "new_count": 0,
+  "new_count": 8,
   "selected_count": 8,
-  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-28）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 4 篇\n1. [arXiv] Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS…\n   关键词：CMOS, SiC\n   日期：2026-12-25\n   Authors: Md Majharul Islam, Aireen Amir Jalal, Priyam Saha 等\n   https://arxiv.org/abs/2612.41289v1\n2. [arXiv] Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Ena…\n   关键词：GaN\n   日期：2026-12-22\n   Authors: Shumeng Yan, Jia Wang, Simone L. Longato 等\n   https://arxiv.org/abs/2612.36320v1\n3. [arXiv] Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits\n   关键词：transistor\n   日期：2026-12-24\n   Authors: Yuya Nishio, Donglai Zhong, Rohith Soman 等\n   https://arxiv.org/abs/2612.40218v1\n4. [arXiv] Electrical Control of Ultrafast Trion Dynamics in Single-Layer Transition Metal Dichalcogen…\n   关键词：transistor\n   日期：2026-12-23\n   Authors: Irantzu Landa, Charles J. Sayers, Francesco Gucci 等\n   https://arxiv.org/abs/2612.37862v1\n5. [Physical Review B] Investigation of the lattice dynamics of CaWO <mml:math xmlns:mml=\"http://www.w3.org/1998/M…\n   关键词：GaN\n   日期：2026-12-24\n   Authors: Mikhael T. Sayat, Federico Pisani, Hin Lok Chang 等\n   https://doi.org/10.1103/pf8h-3q8b\n6. [arXiv] Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation\n   关键词：GaN\n   日期：2026-12-22\n   Authors: Lin Yao, Han Yang, Mingwei Gao 等\n   https://arxiv.org/abs/2612.36897v1\n7. [arXiv] Electron-tomography-informed super-resolved X-ray nanotomography of hierarchical porous mat…\n   关键词：GaN\n   日期：2026-12-22\n   Authors: Dominik Drobek, Tom Kirstein, Niklas Eiermann 等\n   https://arxiv.org/abs/2612.35677v1\n8. [arXiv] SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport…\n   日期：2026-12-22\n   Authors: Mincheol Shin\n   https://arxiv.org/abs/2612.35181v1\n注：以下源本次抓取失败：Nature Electronics、Nature Materials、Nature Physics",
+  "message": "论文晨报｜微电子材料 / 晶体管（2026-12-29）\nSources: arXiv / Science Advances / Applied Physics Letters (APL) / Nature Electronics / Nature Materials / Nature Physics (NP) / IEEE EDL / IEEE Transactions on Electron Devices (TED) / IEEE Journal of the Electron Devices Society (JEDS) / PRL / Physical Review B (PRB)\n命中 8 篇；Intel/TSMC 重点 0 篇；GaN 关键词 1 篇\n1. [Applied Physics Letters] Interface engineering enables MoTe2 memristors for symmetric threshold switching and comple…\n   关键词：transistor\n   日期：2026-12-28\n   Authors: Enzi Chen, Kun Chen, Hongdie Chen 等\n   https://doi.org/10.1063/5.0361210\n2. [Applied Physics Letters] Non-monotonic threshold voltage transient under negative bias stress in H-terminated diamon…\n   关键词：MOSFET\n   日期：2026-12-28\n   Authors: Lingxue Meng, Xu Ma, Yuner Luo 等\n   https://doi.org/10.1063/5.0347781\n3. [Applied Physics Letters] Current enhancement in corrugated IGZO transistors enabled by bias-sputtered SiO2 passivati…\n   关键词：transistor\n   日期：2026-12-28\n   Authors: Taewon Seo, Seongmin Bae, Seongmin Park 等\n   https://doi.org/10.1063/5.0361835\n4. [Applied Physics Letters] Non-destructive optical charge-pumping characterization of neutron-irradiation effects on s…\n   关键词：transistor\n   日期：2026-12-28\n   Authors: Junhui Park, Hongseung Lee, Jaewook Yoo 等\n   https://doi.org/10.1063/5.0355651\n5. [Applied Physics Letters] Room-temperature current-injection lasing in AlGaN UV-B laser diodes with wide-bandgap p-Al…\n   关键词：GaN\n   日期：2026-12-28\n   Authors: Takumu Saito, Rintaro Miyake, Seiya Kato 等\n   https://doi.org/10.1063/5.0356847\n6. [Applied Physics Letters] Study of photodegradation in 2,6-DPA OFET photodetectors with antioxidant encapsulation for…\n   日期：2026-12-28\n   Authors: Arulkannan Kandhasamy, Sankaran Kamatchi Jothiramalingam, Kanagasekaran T.\n   https://doi.org/10.1063/5.0350368\n7. [Applied Physics Letters] Over 109 PDCR amorphous-Ga2O3 photodetectors via PEALD for solar-blind imaging\n   日期：2026-12-28\n   Authors: Titao Li, Cheng Yuan, Zhenjie Zheng 等\n   https://doi.org/10.1063/5.0356094\n8. [Physical Review B] Lattice-stabilized high negative charge states of interstitial impurities in <mml:math xmln…\n   日期：2026-12-28\n   Authors: Isaac J. Mackley, Jack Strand, David Z. Gao 等\n   https://doi.org/10.1103/hwfn-868d\n注：以下源本次抓取失败：Nature Electronics、Nature Materials、Nature Physics",
   "papers": [
     {
       "source": "arXiv",
@@ -65,6 +65,88 @@
       "reading_notes": "Focus: GaN.\nWhat to check: 性能提升、接触/互连相关指标.\nContext: Ultrahigh Gain ($β\\approx800$) 1200-V GaN-on-GaN HBTs Using Base-Enhancement Techniques Enabled…."
     },
     {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0361210",
+      "title": "Interface engineering enables MoTe2 memristors for symmetric threshold switching and complementary sub-5 mV dec−1 steep-slope transistors",
+      "url": "https://doi.org/10.1063/5.0361210",
+      "published": "2026-12-28",
+      "authors": [
+        "Enzi Chen",
+        "Kun Chen",
+        "Hongdie Chen",
+        "Peidong Wang",
+        "Chuan Yu",
+        "Xiaoying Wang",
+        "Xiaotong Zheng",
+        "Runze Zhan",
+        "Xi Wan",
+        "Shaozhi Deng"
+      ],
+      "summary": "Memristors based on two-dimensional (2D) materials are promising candidates for next-generation nonvolatile memory and neuromorphic computing owing to their low power consumption, scalability, and compatibility with complementary metal–oxide–semiconductor (CMOS) technology. Among 2D transition metal dichalcogenides, MoTe2 is particularly attractive because of its narrow bandgap and low energy barrier for the 2H–1T′ phase transition. However, the performance of MoTe2 memristors remains inferior to that of conventional filamentary devices, while the thermionic subthreshold swing (SS) limit of 60 mV dec−1 in conventional metal–oxide–semiconductor field-effect transistors (FETs) continues to impede further voltage scaling and energy-efficient operation. Here, we demonstrate Au/2H-MoTe2/Ag memristors exhibiting both analog and digital resistive-switching behaviors. The digital switching devices show ultralow average set and reset voltages of 0.17 and −0.11 V, respectively. By introducing an ultrathin 5 nm HfO2 interfacial layer through atomic layer deposition, the device operation is transformed into highly symmetric threshold switching (TS) with threshold voltages of 0.6–0.8 V, accompanied by a four-orders-of-magnitude enhancement in the ON/OFF resistance ratio. Leveraging this TS behavior, we integrate the TS device in series with a single 2H-MoTe2 FET to form TS-FETs. Using this configuration with either an n-type or a p-type FET, we achieve exceptionally steep switching characteristics with SS values as low as 4 mV dec−1 for the n-type TS-FET and 5 mV dec−1 for the p-type TS-FET, far below the Boltzmann limit. These results highlight the critical role of interface engineering in tailoring the switching mechanism of 2D memristors and establish a viable pathway toward steep-slope electronics and ultralow-power CMOS-compatible devices.",
+      "score": 17,
+      "priority": 1,
+      "highlights": [
+        "transistor"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Interface engineering enables MoTe2 memristors for symmetric threshold switchin…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、机理分析或模型解释，建议阅读时优先查看性能提升、先进尺度下的可扩展性、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Interface engineering enables MoTe2 memristors for symmetric threshold switchin…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、机理分析或模型解释，建议阅读时优先查看性能提升、先进尺度下的可扩展性、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 晶体管.\nWhat to check: 性能提升、先进尺度下的可扩展性、功耗或能效表现.\nContext: Interface engineering enables MoTe2 memristors for symmetric threshold switching and complement….",
+      "reading_notes": "Focus: 晶体管.\nWhat to check: 性能提升、先进尺度下的可扩展性、功耗或能效表现.\nContext: Interface engineering enables MoTe2 memristors for symmetric threshold switching and complement…."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0347781",
+      "title": "Non-monotonic threshold voltage transient under negative bias stress in H-terminated diamond MOSFETs with dual-temperature Al2O3",
+      "url": "https://doi.org/10.1063/5.0347781",
+      "published": "2026-12-28",
+      "authors": [
+        "Lingxue Meng",
+        "Xu Ma",
+        "Yuner Luo",
+        "Jiali Zhou",
+        "Xiang Chen",
+        "Chunlei Li",
+        "Xiaoying Zheng",
+        "Linhai Guo",
+        "Li Tian"
+      ],
+      "summary": "In this Letter, we report the observation of a non-monotonic threshold voltage (VTH) transient during negative bias stress in hydrogen-terminated single-crystal diamond metal-oxide semiconductor field-effect transistors (MOSFETs) with a dual-temperature atomic layer deposition Al2O3 gate dielectric (4 nm at 120 °C followed by 12 nm at 250 °C). As the stress voltage increases, ΔVTH(t) evolves from a quasi-stable response to partial recovery at −2 V and predominantly negative drift at stronger bias. The absence of a discernible positive overshoot after stress removal is consistent with relaxation of the effective contribution of trapped positive charge. A comparative investigation of Al2O3, HfO2, and Al2O3/HfO2 gate stacks (all 16 nm) reveals that the low-temperature Al2O3 interfacial layer suppresses hysteresis to 0.28 V [more than an order of magnitude lower than that of HfO2 (3.72 V)]. These findings provide an experimentally constrained electrostatic interpretation of bias stress transients in diamond MOSFET gate stacks.",
+      "score": 17,
+      "priority": 1,
+      "highlights": [
+        "MOSFET"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注MOSFET方向，围绕“Non-monotonic threshold voltage transient under negative bias stress in H-termi…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注MOSFET方向，围绕“Non-monotonic threshold voltage transient under negative bias stress in H-termi…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: MOSFET.\nWhat to check: 可靠性与稳定性.\nContext: Non-monotonic threshold voltage transient under negative bias stress in H-terminated diamond MO….",
+      "reading_notes": "Focus: MOSFET.\nWhat to check: 可靠性与稳定性.\nContext: Non-monotonic threshold voltage transient under negative bias stress in H-terminated diamond MO…."
+    },
+    {
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0361835",
+      "title": "Current enhancement in corrugated IGZO transistors enabled by bias-sputtered SiO2 passivation",
+      "url": "https://doi.org/10.1063/5.0361835",
+      "published": "2026-12-28",
+      "authors": [
+        "Taewon Seo",
+        "Seongmin Bae",
+        "Seongmin Park",
+        "Junpyo Lee",
+        "Dae-Hwan Kang",
+        "Yoonyoung Chung"
+      ],
+      "summary": "Increasing the drain current of amorphous In–Ga–Zn–O (IGZO) transistors without enlarging the device footprint is important for high-density integrated electronics. Here, we demonstrate corrugated IGZO transistors fabricated by directly etching an insulating quartz substrate and passivating the etched surface with an ultrathin SiO2 layer deposited by substrate bias-assisted sputtering. This approach eliminates the need for a separately patterned structural layer, while the passivation substantially reduces the etch-induced surface roughness and improves the insulation characteristics. The 4 μm-deep corrugated transistors exhibit approximately 1.8 times the drain current of planar transistors within the same footprint, consistent with the geometric increase in effective channel width. The corrugated transistors show field-effect mobilities and threshold voltages similar to those of planar transistors, with a modest increase in subthreshold swing. Under positive and negative bias stress at gate-dielectric electric fields of 1.0–2.0 MV/cm for 1,000 s, the corrugated and planar transistors exhibit similar mean threshold-voltage shifts. These results demonstrate that direct substrate corrugation combined with bias-sputtered SiO2 passivation provides an effective route for current enhancement in oxide-semiconductor transistors.",
+      "score": 13,
+      "priority": 1,
+      "highlights": [
+        "transistor"
+      ],
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Current enhancement in corrugated IGZO transistors enabled by bias-sputtered Si…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Current enhancement in corrugated IGZO transistors enabled by bias-sputtered Si…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 晶体管.\nWhat to check: 性能提升.\nContext: Current enhancement in corrugated IGZO transistors enabled by bias-sputtered SiO2 passivation.",
+      "reading_notes": "Focus: 晶体管.\nWhat to check: 性能提升.\nContext: Current enhancement in corrugated IGZO transistors enabled by bias-sputtered SiO2 passivation."
+    },
+    {
       "source": "arXiv",
       "uid": "arxiv:2612.40218v1",
       "title": "Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits",
@@ -99,154 +181,76 @@
       "reading_notes": "Focus: 晶体管.\nWhat to check: 性能提升、先进尺度下的可扩展性、功耗或能效表现.\nContext: Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits."
     },
     {
-      "source": "arXiv",
-      "uid": "arxiv:2612.37862v1",
-      "title": "Electrical Control of Ultrafast Trion Dynamics in Single-Layer Transition Metal Dichalcogenide Transistors",
-      "url": "https://arxiv.org/abs/2612.37862v1",
-      "published": "2026-12-23",
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0355651",
+      "title": "Non-destructive optical charge-pumping characterization of neutron-irradiation effects on subgap DOS in In2O3 transistors",
+      "url": "https://doi.org/10.1063/5.0355651",
+      "published": "2026-12-28",
       "authors": [
-        "Irantzu Landa",
-        "Charles J. Sayers",
-        "Francesco Gucci",
-        "Armando Genco",
-        "Nikil Paithankar",
-        "Luca Anzi",
-        "Roman Sordan",
-        "James A. Kerfoot",
-        "Alisson R. Cadore",
-        "Barbara L. T. Rosa",
-        "Evgeny M. Alexeev",
-        "K. Watanabe",
-        "T. Taniguchi",
-        "S. Tongay",
-        "Andrea C. Ferrari",
-        "Christoph Gadermaier",
-        "Giulio Cerullo",
-        "Stefano Dal Conte"
+        "Junhui Park",
+        "Hongseung Lee",
+        "Jaewook Yoo",
+        "Sojin Jung",
+        "Seongbin Lim",
+        "Minah Park",
+        "Seohyeon Park",
+        "Donghyeon Lee",
+        "Soohyun Lim",
+        "Dongsun Shin",
+        "Sieun Lee",
+        "Useong Jeong",
+        "Keun Heo",
+        "Jin-Ha Hwang",
+        "Kiyoung Lee",
+        "Sung Hun Jin",
+        "TaeWan Kim",
+        "Hagyoul Bae"
       ],
-      "summary": "In two-dimensional semiconducting transition metal dichalcogenides (TMDs), strong quantum confinement and reduced dielectric screening lead to tightly bound excitons and robust many-body physics including excitonic complexes, such as trions. Understanding the temporal evolution of such complexes following optical excitation and their response to external stimuli is essential for realizing their potential in optoelectronic applications. Here, we use broadband femtosecond transient absorption microscopy to investigate the influence of electrostatic doping via the field-effect on the ultrafast dynamics of trions in single-layer WS$_2$ and WSe$_2$. Near charge neutrality, we observe the transient all-optical formation of trions which manifests as a photoinduced absorption that builds up on a femtosecond timescale. For increasing electron doping densities however, we demonstrate a continuously tunable rise time of the trion signal from the picosecond to the femtosecond regime as a result of the competition between the photoinduced trion formation and increased bleaching of the trion ground-state absorption. Our findings elucidate the processes that govern the out-of-equilibrium optical response of excitons and trions in TMDs, providing insights into the fundamental properties of these materials on ultrafast timescales.",
-      "score": 7,
+      "summary": "This work reports neutron-induced electrical and defect-state modifications in In2O3 thin-film transistors (TFTs). Following 2.45 MeV fast-neutron irradiation at a fluence of 1.69 × 109 n/cm2, the devices exhibited a negative threshold-voltage (VT) shift, subthreshold swing degradation, and a negative shift of the capacitance–voltage (C–V) characteristics. Energy-resolved donor-like and acceptor-like subgap density of states [gD(E) and gA(E)] were non-destructively extracted from the difference between the dark and photo-assisted C–V characteristics measured under sub-bandgap illumination. Both gD(E) and gA(E) increased after irradiation. X-ray photoelectron spectroscopy O 1s analysis revealed changes in the relative contributions of oxygen-related spectral components. These results demonstrate the utility of photo-assisted C–V analysis for evaluating irradiation-induced changes in defect states in In2O3 TFTs.",
+      "score": 8,
       "priority": 1,
       "highlights": [
         "transistor"
       ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Electrical Control of Ultrafast Trion Dynamics in Single-Layer Transition Metal…”展开。摘要显示，文章重点涉及制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Electrical Control of Ultrafast Trion Dynamics in Single-Layer Transition Metal…”展开。摘要显示，文章重点涉及制备流程与工艺条件、电学/光学表征与测试结果、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 晶体管.\nWhat to check: 可靠性与稳定性.\nContext: Electrical Control of Ultrafast Trion Dynamics in Single-Layer Transition Metal Dichalcogenide ….",
-      "reading_notes": "Focus: 晶体管.\nWhat to check: 可靠性与稳定性.\nContext: Electrical Control of Ultrafast Trion Dynamics in Single-Layer Transition Metal Dichalcogenide …."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Non-destructive optical charge-pumping characterization of neutron-irradiation …”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果，建议阅读时优先查看先进尺度下的可扩展性、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注晶体管方向，围绕“Non-destructive optical charge-pumping characterization of neutron-irradiation …”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果，建议阅读时优先查看先进尺度下的可扩展性、功耗或能效表现。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: 晶体管.\nWhat to check: 先进尺度下的可扩展性、功耗或能效表现.\nContext: Non-destructive optical charge-pumping characterization of neutron-irradiation effects on subga….",
+      "reading_notes": "Focus: 晶体管.\nWhat to check: 先进尺度下的可扩展性、功耗或能效表现.\nContext: Non-destructive optical charge-pumping characterization of neutron-irradiation effects on subga…."
     },
     {
-      "source": "Physical Review B",
-      "uid": "doi:10.1103/pf8h-3q8b",
-      "title": "Investigation of the lattice dynamics of CaWO <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"> <mml:msub> <mml:mi/> <mml:mn>4</mml:mn> </mml:msub> </mml:math> through inelastic neutron scattering and density functional perturbation theory",
-      "url": "https://doi.org/10.1103/pf8h-3q8b",
-      "published": "2026-12-24",
+      "source": "Applied Physics Letters",
+      "uid": "doi:10.1063/5.0356847",
+      "title": "Room-temperature current-injection lasing in AlGaN UV-B laser diodes with wide-bandgap p-AlGaN contact layers",
+      "url": "https://doi.org/10.1063/5.0356847",
+      "published": "2026-12-28",
       "authors": [
-        "Mikhael T. Sayat",
-        "Federico Pisani",
-        "Hin Lok Chang",
-        "Yaroslav Zhumagulov",
-        "Kirrily C. Rule",
-        "Tom Fennell",
-        "Jakob Nunnendorf",
-        "Chee Kwan Gan",
-        "Oleg V. Yazyev",
-        "Ping Koy Lam",
-        "Jian-Rui Soh"
+        "Takumu Saito",
+        "Rintaro Miyake",
+        "Seiya Kato",
+        "Naoki Kitta",
+        "Ryota Watanabe",
+        "Tomoya Tanikawa",
+        "Yuma Miyamoto",
+        "Shion Kamiya",
+        "Rintaro Kobayashi",
+        "Kenta Kitagawa",
+        "Sho Iwayama",
+        "Hideto Miyake",
+        "Masaru Kuramoto",
+        "Satoshi Kamiyama",
+        "Tetsuya Takeuchi",
+        "Motoaki Iwaya"
       ],
-      "summary": "",
-      "score": 6,
+      "summary": "Conventional AlGaN-based ultraviolet (UV) laser diodes (LDs) employ a p-GaN contact layer, whose strong interband absorption at UV wavelengths constrains the optical design of the p-side structure. Here, we demonstrate room-temperature pulsed lasing near 298 nm in AlGaN UV-B LDs incorporating a 10-nm-thick Mg-doped p-Al0.45Ga0.55N contact layer and a 240-nm-thick 1st p-AlGaN cladding layer. The reference design employed a p-GaN contact and a 320-nm-thick 1st p-AlGaN cladding layer. Optical waveguide calculations show that the wide-bandgap contact design suppresses direct interband absorption in the p-side layers as the 1st p-AlGaN cladding layer is thinned. For three devices of each design with a cavity length of 700 μm and a p-electrode width of 5.5 μm, the threshold current densities were 5.4–6.2 kA/cm2 for the p-AlGaN-contact devices and 5.7–6.5 kA/cm2 for the p-GaN-contact devices. Both sets of devices exhibited threshold voltages of 12–13 V. These results demonstrate that a wide-bandgap p-AlGaN contact can be integrated into UV-B LDs with a thinner 1st p-AlGaN cladding layer while maintaining threshold voltages comparable to those of the reference devices.",
+      "score": 7,
       "priority": 1,
       "highlights": [
         "GaN"
       ],
-      "abstract_cn": "该来源未提供英文摘要，因此暂时无法生成中文概述。",
-      "abstract_zh": "该来源未提供英文摘要，因此暂时无法生成中文概述。",
-      "overview_cn": "Focus: GaN.\nNote: no abstract available; infer from title only.",
-      "reading_notes": "Focus: GaN.\nNote: no abstract available; infer from title only."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.36897v1",
-      "title": "Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation",
-      "url": "https://arxiv.org/abs/2612.36897v1",
-      "published": "2026-12-22",
-      "authors": [
-        "Lin Yao",
-        "Han Yang",
-        "Mingwei Gao",
-        "Xuelin Yang",
-        "Yuanyuan Xue",
-        "Zhenghao Chen",
-        "Faquan Wu",
-        "Yingming Song",
-        "Beile Chen",
-        "Guangxu Ju",
-        "Fujun Xu",
-        "Ning Tang",
-        "Xinqiang Wang",
-        "Wei Chen",
-        "Bing Huang",
-        "Bo Shen"
-      ],
-      "summary": "Dislocation cores govern multiple properties of covalent crystals. However, configurations accessible from growth or deformation remain limited to near-equilibrium states, restricting the ability to multi-degree-of-freedom control. We introduce a targeted knock-on (TKO) strategy, delivering a focused electron beam to selected sites of a dislocation core, thereby switching among distinct configurations at will. Applied to mixed dislocations in gallium nitride, TKO enables bidirectional control of the dissociated state, expanding it from an equilibrium width of 1.8 nm to 6.6 nm and subsequently collapsing it into an undissociated core. Furthermore, steering the irradiation site yields kinked cores with various stacking sequences. Energetic modeling indicates that beam-induced vacancy supersaturation supplies the driving force for accessing these metastable configurations. This work provides a general route to atomic-scale defect engineering.",
-      "score": 4,
-      "priority": 1,
-      "highlights": [
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看可靠性与稳定性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 可靠性与稳定性.\nContext: Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation.",
-      "reading_notes": "Focus: GaN.\nWhat to check: 可靠性与稳定性.\nContext: Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.35677v1",
-      "title": "Electron-tomography-informed super-resolved X-ray nanotomography of hierarchical porous materials",
-      "url": "https://arxiv.org/abs/2612.35677v1",
-      "published": "2026-12-22",
-      "authors": [
-        "Dominik Drobek",
-        "Tom Kirstein",
-        "Niklas Eiermann",
-        "Allison Götz",
-        "Moritz Buwen",
-        "Orkun Furat",
-        "Umair Bleyer-Sultan",
-        "Nicolas Vogel",
-        "Erdmann Spiecker",
-        "Volker Schmidt",
-        "Benjamin Apeleo Zubiri"
-      ],
-      "summary": "Correlative, scale-bridging nanotomography is essential to link process, structure, and properties in hierarchical porous materials, but individual imaging modalities face a trade-off between field of view and spatial resolution. In X-ray nanotomography (nano-CT), Zernike phase-contrast effects further hinder quantification. This study introduces electron-tomography-informed nano-CT (ETiCT), a two-part strategy that uses high-resolution electron tomography (ET) to improve lower-resolution nano-CT images of larger volumes. A needle-shaped, pyramidal specimen fabricated by laser ablation and focused ion beam milling enables both modalities to image the same region. Within this shared volume, 360°-ET provides a missing-wedge-free, high-resolution 3D experimental reference. First, co-registered ET annotations guide supervised nano-CT segmentation, reducing the influence of Zernike halo and shade-off effects and improving pore delineation and pore-size estimates relative to uninformed thresholding. Second, a generative adversarial network (GAN) trained on paired grayscale nano-CT inputs and high-resolution ET targets produces super-resolved 2D images with ET-like contrast, reduced halos, and sharper pore-material interfaces. Mesopore-like textures below the resolving power of nano-CT reflect learned microstructural priors rather than experimentally verified features. Together, these ETiCT workflows improve segmentation fidelity and interface sharpness, supporting quantitative, scale-bridging 3D characterization of hierarchical porous and particulate materials.",
-      "score": 4,
-      "priority": 1,
-      "highlights": [
-        "GaN"
-      ],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Electron-tomography-informed super-resolved X-ray nanotomography of hierarchica…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Electron-tomography-informed super-resolved X-ray nanotomography of hierarchica…”展开。摘要显示，文章重点涉及器件结构与设计思路、制备流程与工艺条件、电学/光学表征与测试结果，建议阅读时优先查看性能提升。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: GaN.\nWhat to check: 性能提升.\nContext: Electron-tomography-informed super-resolved X-ray nanotomography of hierarchical porous materia….",
-      "reading_notes": "Focus: GaN.\nWhat to check: 性能提升.\nContext: Electron-tomography-informed super-resolved X-ray nanotomography of hierarchical porous materia…."
-    },
-    {
-      "source": "arXiv",
-      "uid": "arxiv:2612.35181v1",
-      "title": "SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport simulation of complex three-dimensional systems",
-      "url": "https://arxiv.org/abs/2612.35181v1",
-      "published": "2026-12-22",
-      "authors": [
-        "Mincheol Shin"
-      ],
-      "summary": "In this work, we introduce the supercell mode-space (SuperMS) method as a novel approach for quantum transport simulations of nanoscale semiconductor devices using the non-equilibrium Green's function formalism. SuperMS offers the accuracy and versatility of the real-space method while achieving orders-of-magnitude gains in computational efficiency. Although SuperMS inherits its name from the mode-space (MS) method, it is fundamentally distinct from conventional MS. Whereas conventional MS builds the global device representation from local modes of a periodic unit cell, SuperMS constructs local modes from the global physical states of the entire device. This fundamental distinction gives rise to the intrinsic flexibility and automatic adaptability of SuperMS, allowing arbitrary partitioning of the simulation domain while ensuring a minimal number of modes in each partition. Devices with complex geometries and current paths, which have generally necessitated real-space formulations, can now be simulated with the computational efficiency of the MS method, as can problems with rapidly varying potential profiles. By eliminating all the intrinsic limitations of conventional MS, SuperMS breaks the computational barrier to large-scale quantum transport simulations. We demonstrate its capabilities through computationally demanding problems, such as the calculation of gate leakage currents in gate-all-around nanowire transistors and full quantum transport simulations of five-stack nanosheet field-effect transistors with top contacts.",
-      "score": 9,
-      "priority": 0,
-      "highlights": [],
-      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“SuperMS: Supercell mode-space method for efficient, real-space-equivalent quant…”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看效率/耦合表现、先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注微电子器件与材料方向，围绕“SuperMS: Supercell mode-space method for efficient, real-space-equivalent quant…”展开。摘要显示，文章重点涉及器件结构与设计思路、机理分析或模型解释，建议阅读时优先查看效率/耦合表现、先进尺度下的可扩展性。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
-      "overview_cn": "Focus: 微电子器件与材料.\nWhat to check: 效率/耦合表现、先进尺度下的可扩展性.\nContext: SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport sim….",
-      "reading_notes": "Focus: 微电子器件与材料.\nWhat to check: 效率/耦合表现、先进尺度下的可扩展性.\nContext: SuperMS: Supercell mode-space method for efficient, real-space-equivalent quantum transport sim…."
+      "abstract_cn": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Room-temperature current-injection lasing in AlGaN UV-B laser diodes with wide-…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果，建议阅读时优先查看器件性能、实验结果和潜在应用价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "abstract_zh": "【中文概述（基于英文摘要自动提炼）】\n这篇论文关注GaN方向，围绕“Room-temperature current-injection lasing in AlGaN UV-B laser diodes with wide-…”展开。摘要显示，文章重点涉及器件结构与设计思路、电学/光学表征与测试结果，建议阅读时优先查看器件性能、实验结果和潜在应用价值。如需逐句中文翻译，可在后续生成流程中接入专门的翻译模型。",
+      "overview_cn": "Focus: GaN.\nWhat to check: 器件性能、实验结果和潜在应用价值.\nContext: Room-temperature current-injection lasing in AlGaN UV-B laser diodes with wide-bandgap p-AlGaN ….",
+      "reading_notes": "Focus: GaN.\nWhat to check: 器件性能、实验结果和潜在应用价值.\nContext: Room-temperature current-injection lasing in AlGaN UV-B laser diodes with wide-bandgap p-AlGaN …."
     }
   ],
   "errors": [
@@ -257,5 +261,5 @@
   "report_url": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/",
   "report_url_pc": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/desktop.html",
   "report_url_mobile": "https://xiaomiao-fsd.github.io/xiaomiao-paper-digest-v2/mobile.html",
-  "generated_at": "2026-12-28T00:30:00+00:00"
+  "generated_at": "2026-12-29T00:30:00+00:00"
 }
